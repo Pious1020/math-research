@@ -1,0 +1,8 @@
+raw_sol=34 orbits=27 total_tracezero_solutions=287
+SUM mode=1 p=13 D=4 total_solutions=287 orbits=27 orbit_size_sum=287
+raw_sol=89 orbits=74 total_tracezero_solutions=1184
+SUM mode=1 p=17 D=4 total_solutions=1184 orbits=74 orbit_size_sum=1184
+raw_sol=177 orbits=129 total_tracezero_solutions=1511
+SUM mode=1 p=13 D=6 total_solutions=1511 orbits=129 orbit_size_sum=1511
+raw_sol=479 orbits=392 total_tracezero_solutions=6244
+SUM mode=1 p=17 D=6 total_solutions=6244 orbits=392 orbit_size_sum=6244

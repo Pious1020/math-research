@@ -1,0 +1,11 @@
+(1) exact charpoly identity: 178 random H (h=1..8, n=5..12) OK
+(2) additivity D_k(G(H)) = f(n-2) + D_(k-2)(H): 6300 (H,k) pairs, max abs err 1.14e-13 OK
+(3) exact spectrum of explicit family G_(n,k): 136 graphs (n=5..20) OK
+(4) numeric explicit family: 2926 graphs (n=5..80), max rel err 3.81e-07, all nonthreshold OK
+(5) iterated gadget D_k(G(G(H))) = f(n-2)+f(n-6)+D_(k-4)(H): 1120 cases, max err 3.91e-14 OK
+
+window check n=12 (deficits D_k of G_(12,5)=G(K_4 U 4K_1), k=0..12):
+[2.5000000e+01 1.4900980e+01 6.0020010e+00 3.0020010e+00 1.0020010e+00
+ 2.0010000e-03 4.0020010e+00 9.0020010e+00 1.5002001e+01 2.2002001e+01
+ 3.0900980e+01 4.1000000e+01 5.3000000e+01]  f(10) = 0.002001001
+D_k(G_(n,k)) / f(n-2) for n=40, k=2..37 : [np.float64(1.0)] (all 1.0)

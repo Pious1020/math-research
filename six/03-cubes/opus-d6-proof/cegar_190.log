@@ -1,0 +1,2 @@
+m=190: NONE: master min 33 > 31 (= ceil(m/6)-1) after 1 iters, rows=186, 1.6s
+RESULT m=190 (33, None) 1.6

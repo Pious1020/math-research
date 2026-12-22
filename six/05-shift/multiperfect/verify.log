@@ -1,0 +1,25 @@
+verified h 1 k 3 digits of n 11
+verified h 1 k 4 digits of n 10
+verified h 1 k 5 digits of n 11
+verified h 1 k 6 digits of n 35
+verified h 1 k 7 digits of n 81
+verified h 1 k 8 digits of n 159
+verified h 1 k 9 digits of n 378
+verified h 1 k 10 digits of n 888
+verified h 2 k 6 digits of n 370
+verified h 3 k 6 digits of n 180
+verified h 6 k 4 digits of n 175
+verified h 6 k 5 digits of n 912
+verified h 10 k 5 digits of n 345
+verified h 15 k 5 digits of n 168
+verified h 24 k 4 digits of n 759
+verified h 28 k 4 digits of n 167
+verified h 28 k 5 digits of n 906
+verified h 40 k 4 digits of n 420
+excluded primes 206 density lower endpoint 92816883343 / 10^12
+excluded primes 375 density lower endpoint 84244506434 / 10^12
+Direct examples 18 additional families 14
+Extra pairs in the 64 by 6 grid 23 of which direct examples 10
+New by k [(4, 8), (5, 6), (6, 9)]
+Total families 270 total explicit pairs 257
+PASS

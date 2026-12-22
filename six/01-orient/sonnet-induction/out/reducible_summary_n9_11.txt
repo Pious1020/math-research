@@ -1,0 +1,24 @@
+n=9 total=3210 reducible=1781
+  |L|=0 mindeg=4 : total 1707 reducible 827
+  |L|=0 mindeg=5 : total 210 reducible 96
+  |L|=1 mindeg=2 : total 220 reducible 160
+  |L|=1 mindeg=3 : total 950 reducible 607
+  |L|=2 mindeg=2 : total 24 reducible 21
+  |L|=2 mindeg=3 : total 99 reducible 70
+n=10 total=34548 reducible=17467
+  |L|=0 mindeg=4 : total 15225 reducible 7863
+  |L|=0 mindeg=5 : total 13533 reducible 5723
+  |L|=0 mindeg=6 : total 441 reducible 182
+  |L|=1 mindeg=2 : total 788 reducible 588
+  |L|=1 mindeg=3 : total 4428 reducible 2996
+  |L|=2 mindeg=2 : total 24 reducible 23
+  |L|=2 mindeg=3 : total 109 reducible 92
+n=11 total=467472 reducible=214882
+  |L|=0 mindeg=4 : total 93475 reducible 53066
+  |L|=0 mindeg=5 : total 235640 reducible 102282
+  |L|=0 mindeg=6 : total 115647 reducible 43572
+  |L|=0 mindeg=7 : total 728 reducible 253
+  |L|=1 mindeg=2 : total 2784 reducible 2122
+  |L|=1 mindeg=3 : total 19062 reducible 13459
+  |L|=2 mindeg=2 : total 24 reducible 24
+  |L|=2 mindeg=3 : total 112 reducible 104

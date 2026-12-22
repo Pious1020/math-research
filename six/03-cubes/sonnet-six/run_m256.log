@@ -1,0 +1,3 @@
+  it=1 obj=38 rows=1400 (+1146) t=0.0s
+m=256: NONE: master min 43 > 42 (= ceil(m/6)-1) after 5 iters, rows=4828, 148.3s
+RESULT m=256 (43, None) 148.3

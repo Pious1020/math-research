@@ -1,0 +1,9 @@
+{
+ "tested": 53468,
+ "inj_fail": 21745,
+ "simp_surj_fail": 8568,
+ "nonsimp_surj_ok": 0,
+ "nonsimp": 32952,
+ "simp": 20516,
+ "examples": []
+}

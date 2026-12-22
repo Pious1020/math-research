@@ -1,0 +1,324 @@
+{
+  "small": [
+    {
+      "n": 2,
+      "vertices": 0,
+      "edges": 0,
+      "root_colors": 0,
+      "nodes": 1,
+      "prunes": 0,
+      "counterexample": [],
+      "seconds": 1e-05
+    },
+    {
+      "n": 3,
+      "vertices": 1,
+      "edges": 0,
+      "root_colors": 0,
+      "nodes": 1,
+      "prunes": 0,
+      "counterexample": [],
+      "seconds": 1e-05
+    },
+    {
+      "n": 4,
+      "vertices": 3,
+      "edges": 2,
+      "root_colors": 2,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 1e-05
+    },
+    {
+      "n": 5,
+      "vertices": 5,
+      "edges": 7,
+      "root_colors": 3,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 1e-05
+    },
+    {
+      "n": 6,
+      "vertices": 9,
+      "edges": 19,
+      "root_colors": 4,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 2e-05
+    },
+    {
+      "n": 7,
+      "vertices": 11,
+      "edges": 31,
+      "root_colors": 5,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 2e-05
+    },
+    {
+      "n": 8,
+      "vertices": 17,
+      "edges": 61,
+      "root_colors": 6,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 4e-05
+    },
+    {
+      "n": 9,
+      "vertices": 21,
+      "edges": 93,
+      "root_colors": 7,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 5e-05
+    },
+    {
+      "n": 10,
+      "vertices": 27,
+      "edges": 147,
+      "root_colors": 8,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 8e-05
+    },
+    {
+      "n": 11,
+      "vertices": 31,
+      "edges": 201,
+      "root_colors": 9,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 0.00011
+    },
+    {
+      "n": 12,
+      "vertices": 41,
+      "edges": 291,
+      "root_colors": 10,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 0.00018
+    },
+    {
+      "n": 13,
+      "vertices": 45,
+      "edges": 359,
+      "root_colors": 11,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 0.00021
+    },
+    {
+      "n": 14,
+      "vertices": 57,
+      "edges": 491,
+      "root_colors": 12,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 0.00031
+    },
+    {
+      "n": 15,
+      "vertices": 63,
+      "edges": 607,
+      "root_colors": 13,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 0.00039
+    },
+    {
+      "n": 16,
+      "vertices": 71,
+      "edges": 783,
+      "root_colors": 14,
+      "nodes": 1,
+      "prunes": 1,
+      "counterexample": [],
+      "seconds": 0.00049
+    }
+  ],
+  "holes": [
+    {
+      "H": 18,
+      "p": 31,
+      "types": 3,
+      "banned": []
+    },
+    {
+      "H": 26,
+      "p": 47,
+      "types": 3,
+      "banned": []
+    },
+    {
+      "H": 29,
+      "p": 53,
+      "types": 3,
+      "banned": []
+    },
+    {
+      "H": 33,
+      "p": 61,
+      "types": 3,
+      "banned": []
+    },
+    {
+      "H": 48,
+      "p": 89,
+      "types": 4,
+      "banned": []
+    },
+    {
+      "H": 60,
+      "p": 113,
+      "types": 4,
+      "banned": []
+    },
+    {
+      "H": 61,
+      "p": 113,
+      "types": 5,
+      "banned": []
+    },
+    {
+      "H": 62,
+      "p": 113,
+      "types": 6,
+      "banned": []
+    },
+    {
+      "H": 63,
+      "p": 113,
+      "types": 7,
+      "banned": []
+    },
+    {
+      "H": 74,
+      "p": 139,
+      "types": 5,
+      "banned": []
+    },
+    {
+      "H": 95,
+      "p": 181,
+      "types": 5,
+      "banned": []
+    },
+    {
+      "H": 105,
+      "p": 199,
+      "types": 6,
+      "banned": []
+    },
+    {
+      "H": 111,
+      "p": 211,
+      "types": 6,
+      "banned": []
+    },
+    {
+      "H": 153,
+      "p": 293,
+      "types": 7,
+      "banned": []
+    },
+    {
+      "H": 165,
+      "p": 317,
+      "types": 7,
+      "banned": []
+    },
+    {
+      "H": 270,
+      "p": 523,
+      "types": 9,
+      "banned": []
+    },
+    {
+      "H": 677,
+      "p": 1327,
+      "types": 14,
+      "banned": [
+        [
+          650,
+          677,
+          677,
+          [
+            [
+              625,
+              676
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "H": 678,
+      "p": 1327,
+      "types": 15,
+      "banned": [
+        [
+          650,
+          677,
+          677,
+          [
+            [
+              625,
+              676
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "H": 679,
+      "p": 1327,
+      "types": 16,
+      "banned": [
+        [
+          650,
+          677,
+          677,
+          [
+            [
+              625,
+              676
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "H": 680,
+      "p": 1327,
+      "types": 17,
+      "banned": [
+        [
+          650,
+          677,
+          677,
+          [
+            [
+              625,
+              676
+            ]
+          ]
+        ]
+      ]
+    }
+  ]
+}

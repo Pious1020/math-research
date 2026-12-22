@@ -1,0 +1,6 @@
+n=8 total graphs=1214 Lemma-S instances=440
+n=8: lifted orientations with diameter<=4: 440; failures: 0; no d=3 witness (G'' unsolved/skipped): 0
+n=9 total graphs=25390 Lemma-S instances=4565
+n=9: lifted orientations with diameter<=4: 4565; failures: 0; no d=3 witness (G'' unsolved/skipped): 0
+n=10 total graphs=803240 Lemma-S instances=56947
+n=10: lifted orientations with diameter<=4: 56947; failures: 0; no d=3 witness (G'' unsolved/skipped): 0

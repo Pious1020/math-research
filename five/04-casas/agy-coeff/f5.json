@@ -1,0 +1,290 @@
+{
+  "p": 5,
+  "threads": 2,
+  "elapsed_sec": 0.206632,
+  "total_polynomials": 9765625,
+  "total_orbits": 2442200,
+  "passing_orbits": 29,
+  "passing_polynomials": 101,
+  "pure_passing_polynomials": 1,
+  "nonpure_passing_orbits": 28,
+  "nonpure_passing_polynomials": 100,
+  "split_passing_orbits": 5,
+  "split_passing_polynomials": 13,
+  "nonsplit_passing_orbits": 24,
+  "nonsplit_passing_polynomials": 88,
+  "all_k_base_root_orbits": 26,
+  "all_k_base_root_polynomials": 95,
+  "some_k_extension_only_orbits": 3,
+  "some_k_extension_only_polynomials": 6,
+  "nonsplit_all_k_base_root_orbits": 21,
+  "nonsplit_all_k_base_root_polynomials": 82,
+  "nonsplit_some_k_extension_only_orbits": 3,
+  "nonsplit_some_k_extension_only_polynomials": 6,
+  "survived_descending_orbits": {"11": 2442200, "10": 879200, "9": 176075, "8": 35215, "7": 14715, "6": 5846, "5": 2482, "4": 495, "3": 101, "2": 48, "1": 29},
+  "survived_descending_polynomials": {"11": 9765625, "10": 3515625, "9": 703125, "8": 140625, "7": 58625, "6": 23273, "5": 9817, "4": 1957, "3": 381, "2": 177, "1": 101},
+  "examples_count_saved": 29,
+  "examples": [
+    {
+      "coeffs_0_to_12": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1],
+      "orbit_size": 2,
+      "splits_over_fp": true,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [10, 10, 12, 12, 7, 6, 5, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, true, true, true, true, true, true, true, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 1, 12, 12, 1, 1, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 2, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 1, 12, 12, 3, 1, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 0, 0, 0, 2, 1, 0, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [5, 5, 12, 12, 1, 1, 5, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 2, 1, 0, 0, 2, 1, 0, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [5, 5, 12, 12, 1, 1, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 1],
+      "orbit_size": 2,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 2, 12, 12, 1, 2, 2, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 0, 0, 0, 2, 4, 0, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [5, 5, 12, 12, 1, 1, 5, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 3, 1, 0, 0, 2, 4, 0, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [5, 6, 12, 12, 1, 2, 1, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 2, 12, 12, 1, 3, 2, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 3, 4, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 1, 12, 12, 2, 2, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": true,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [10, 10, 12, 12, 2, 2, 1, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, true, true, true, true, true, true, true, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 3, 0, 0, 0, 3, 0, 1, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 2, 12, 12, 1, 2, 1, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 3, 0, 0, 0, 0, 4, 1, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 1, 12, 12, 1, 1, 2, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 2, 0, 0, 0, 1, 4, 1, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 1, 12, 12, 2, 1, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 0, 0, 0, 3, 4, 1, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [5, 5, 12, 12, 1, 1, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 3, 1, 0, 0, 0, 2, 2, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 1, 12, 12, 1, 2, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 2, 1, 0, 0, 1, 2, 2, 0, 0, 1, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [5, 5, 12, 12, 1, 2, 5, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": true,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [11, 10, 12, 12, 7, 6, 5, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, true, true, true, true, true, true, true, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 1, 0, 0, 0, 2, 0, 1, 0, 0, 0, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [2, 1, 12, 12, 1, 3, 2, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 1, 3, 0, 0, 0, 3, 1, 0, 0, 0, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [5, 5, 12, 12, 1, 2, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 3, 3, 0, 0, 3, 3, 1, 0, 0, 0, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [1, 1, 12, 12, 1, 2, 2, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 2, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [5, 5, 12, 12, 1, 1, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 1, 4, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [5, 5, 12, 12, 1, 1, 1, 12, 12, 1, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 1, 0, 0, 2, 1, 0, 0, 0, 0, 0, 1],
+      "orbit_size": 4,
+      "splits_over_fp": false,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [2, 1, 12, 12, 2, 1, 2, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],
+      "orbit_size": 2,
+      "splits_over_fp": true,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [11, 10, 12, 12, 2, 2, 2, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, true, true, true, true, true, true, true, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 1],
+      "orbit_size": 2,
+      "splits_over_fp": false,
+      "all_k_have_base_root": false,
+      "gcd_deg_1_to_11": [10, 10, 12, 12, 7, 6, 5, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, false, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, false, false, false, true, true, false, false, false, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 1],
+      "orbit_size": 2,
+      "splits_over_fp": false,
+      "all_k_have_base_root": false,
+      "gcd_deg_1_to_11": [1, 2, 12, 12, 1, 2, 2, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, false, true, true, true, false, true, true, true, false, true],
+      "gcd_splits_over_fp_1_to_11": [true, false, false, false, true, false, true, false, false, false, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],
+      "orbit_size": 2,
+      "splits_over_fp": false,
+      "all_k_have_base_root": false,
+      "gcd_deg_1_to_11": [11, 10, 12, 12, 2, 2, 2, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, false, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [false, false, false, false, true, true, true, false, false, true, true]
+    },
+    {
+      "coeffs_0_to_12": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],
+      "orbit_size": 1,
+      "splits_over_fp": true,
+      "all_k_have_base_root": true,
+      "gcd_deg_1_to_11": [11, 10, 12, 12, 7, 6, 5, 12, 12, 2, 1],
+      "gcd_has_base_root_1_to_11": [true, true, true, true, true, true, true, true, true, true, true],
+      "gcd_splits_over_fp_1_to_11": [true, true, true, true, true, true, true, true, true, true, true]
+    }
+  ]
+}

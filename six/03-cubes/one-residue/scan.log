@@ -1,0 +1,15 @@
+m 2 packing-free residue multisets 1
+m 3 packing-free residue multisets 4
+m 4 packing-free residue multisets 8
+m 5 packing-free residue multisets 28
+m 6 packing-free residue multisets 24
+m 7 packing-free residue multisets 114
+m 8 packing-free residue multisets 120
+m 9 packing-free residue multisets 270
+m 10 packing-free residue multisets 268
+m 11 packing-free residue multisets 970
+m 12 packing-free residue multisets 556
+m 13 packing-free residue multisets 2340
+m 14 packing-free residue multisets 1632
+m 15 packing-free residue multisets 2984
+PASS {'brute-force': 393, 'aligned': 332, 'obstructed': 67}

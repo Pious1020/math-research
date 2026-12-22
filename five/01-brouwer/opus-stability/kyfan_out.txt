@@ -1,0 +1,6 @@
+4 Delta=3.188e-02 best_edge_bound=-2.236e-01 best_nonedge_bound=-2.236e-01
+6 Delta=9.295e-03 best_edge_bound=-1.581e-01 best_nonedge_bound=-1.581e-01
+10 Delta=2.001e-03 best_edge_bound=-9.806e-02 best_nonedge_bound=-9.806e-02
+20 Delta=2.500e-04 best_edge_bound=-4.975e-02 best_nonedge_bound=-4.975e-02
+40 Delta=3.125e-05 best_edge_bound=-2.497e-02 best_nonedge_bound=-2.497e-02
+2/N^3 < delta_N <= 2/N^3 + 11/N^7 for 3<=N<3000: False

@@ -1,0 +1,80 @@
+certified.json sha256: 28de7ec4f35bd706adf7fa74dfd4eb7c170e0a0d1d183459b12ceb206cc699aa
+runs files: 198
+Python 3.13.7
+numpy 2.4.6 sympy 1.14.0 mpmath 1.3.0
+W_-  : charpoly = x^2 - n x + (n-2)                      OK
+W_+  : charpoly = x (x^2 - n x + n),  (1,1,1) in kernel   OK
+5x5 quotient on (a,u,v,b,H): charpoly = x(x^2-nx+n)(x^2-nx+n-2)   OK
+n=d+2:  n^2-4n+8 = d^2+4,  n^2-4n = d^2-4                OK
+Theorem 2 arithmetic: D_(j+2)(G) = f(n-2) + D_j(H)       OK
+Lemma J: charpoly x(x-h-1) and D_j(K_1 v H) = D_(j-1)(H) OK
+closed form f(d) = 16/((s+t)(d+s)(d+t)) at d=7 (50 digits)  OK
+closed form verified for d in {2,3,5,9,20,100}; d^3 f(d) -> 2     OK
+(1) exact charpoly identity: 178 random H (h=1..8, n=5..12) OK
+(2) additivity D_k(G(H)) = f(n-2) + D_(k-2)(H): 6300 (H,k) pairs, max abs err 1.14e-13 OK
+(3) exact spectrum of explicit family G_(n,k): 136 graphs (n=5..20) OK
+(4) numeric explicit family: 2926 graphs (n=5..80), max rel err 3.81e-07, all nonthreshold OK
+(5) iterated gadget D_k(G(G(H))) = f(n-2)+f(n-6)+D_(k-4)(H): 1120 cases, max err 3.91e-14 OK
+
+window check n=12 (deficits D_k of G_(12,5)=G(K_4 U 4K_1), k=0..12):
+[2.5000000e+01 1.4900980e+01 6.0020010e+00 3.0020010e+00 1.0020010e+00
+ 2.0010000e-03 4.0020010e+00 9.0020010e+00 1.5002001e+01 2.2002001e+01
+ 3.0900980e+01 4.1000000e+01 5.3000000e+01]  f(10) = 0.002001001
+D_k(G_(n,k)) / f(n-2) for n=40, k=2..37 : [np.float64(1.0)] (all 1.0)
+threshold graphs h=2..12: 4094 creation sequences; D_j=0 iff j=c=omega-1; recursions I/J OK
+h=2: tight (H,j) over all degree-sorted labeled graphs: 2; nonthreshold tight: 0  [0.0s]
+h=3: tight (H,j) over all degree-sorted labeled graphs: 4; nonthreshold tight: 0  [0.0s]
+h=4: tight (H,j) over all degree-sorted labeled graphs: 8; nonthreshold tight: 0  [0.0s]
+h=5: tight (H,j) over all degree-sorted labeled graphs: 16; nonthreshold tight: 0  [0.0s]
+h=6: tight (H,j) over all degree-sorted labeled graphs: 32; nonthreshold tight: 0  [0.0s]
+h=7: tight (H,j) over all degree-sorted labeled graphs: 64; nonthreshold tight: 0  [0.2s]
+census: no nonthreshold graph on <=7 vertices is Brouwer-tight at any 0<=j<=h-1
+{'n': 5, 'f': 0.07919037351811031, 'survivors': 84, 'min_deficit_all_k': 0.0, 'min_positive_deficit': 0.07919037351810942, 'min_equals_f': True, 'next_positive_above_f': 0.5188056959079823, 'n_extremal_labeled': 2, 'seconds': 0.0}
+n=5: min positive deficit over ALL graphs = f(n-2): True; 2 extremal labeled (G,k); all are G(H), H threshold, k=c(H)+2; 1 classes = 2^(n-5) = 1; per k {2: 1} = C(n-5,k-2); next positive level 0.518806
+{'n': 6, 'f': 0.031881214931333, 'survivors': 936, 'min_deficit_all_k': -3.552713678800501e-15, 'min_positive_deficit': 0.03188121493133167, 'min_equals_f': True, 'next_positive_above_f': 0.07919037351810942, 'n_extremal_labeled': 4, 'seconds': 0.0}
+n=6: min positive deficit over ALL graphs = f(n-2): True; 4 extremal labeled (G,k); all are G(H), H threshold, k=c(H)+2; 2 classes = 2^(n-5) = 2; per k {2: 1, 3: 1} = C(n-5,k-2); next positive level 0.0791904
+{'n': 7, 'f': 0.016129748954828216, 'survivors': 16758, 'min_deficit_all_k': -1.0658141036401503e-14, 'min_positive_deficit': 0.016129748954817558, 'min_equals_f': True, 'next_positive_above_f': 0.03188121493133167, 'n_extremal_labeled': 8, 'seconds': 0.4}
+n=7: min positive deficit over ALL graphs = f(n-2): True; 8 extremal labeled (G,k); all are G(H), H threshold, k=c(H)+2; 4 classes = 2^(n-5) = 4; per k {2: 1, 3: 2, 4: 1} = C(n-5,k-2); next positive level 0.0318812
+{'n': 8, 'f': 0.009295215085430186, 'survivors': 602544, 'min_deficit_all_k': -1.0658141036401503e-14, 'min_positive_deficit': 0.00929521508542308, 'min_equals_f': True, 'next_positive_above_f': 0.016129748954817558, 'n_extremal_labeled': 16, 'seconds': 21.7}
+n=8: min positive deficit over ALL graphs = f(n-2): True; 16 extremal labeled (G,k); all are G(H), H threshold, k=c(H)+2; 8 classes = 2^(n-5) = 8; per k {2: 1, 3: 3, 4: 3, 5: 1} = C(n-5,k-2); next positive level 0.0161297
+n=11 k=8 j=6 h=7 eH=21  def_G=0.0027455776575  D(n)=0.0027455776575  def_G-D=1.12e-59  def_H(j)=0.0  H tight=True
+    H degrees [6, 6, 6, 6, 6, 6, 6]  creation sequence (first->last) JJJJJJ  c(H)= 6 k=c+2 OK
+n=12 k=9 j=7 h=8 eH=28  def_G=0.00200100084086  D(n)=0.00200100084086  def_G-D=-9.96e-60  def_H(j)=-4.98e-60  H tight=True
+    H degrees [7, 7, 7, 7, 7, 7, 7, 7]  creation sequence (first->last) JJJJJJJ  c(H)= 7 k=c+2 OK
+n=13 k=9 j=7 h=9 eH=34  def_G=0.00150314305454  D(n)=0.00150314305454  def_G-D=-2.49e-60  def_H(j)=0.0  H tight=True
+    H degrees [8, 8, 8, 8, 8, 8, 7, 7, 6]  creation sequence (first->last) JIJJJJJJ  c(H)= 7 k=c+2 OK
+n=14 k=6 j=4 h=10 eH=25  def_G=0.00115768660216  D(n)=0.00115768660216  def_G-D=1.24e-59  def_H(j)=0.0  H tight=True
+    H degrees [9, 8, 8, 6, 4, 4, 4, 3, 3, 1]  creation sequence (first->last) IIJIIJJIJ  c(H)= 4 k=c+2 OK
+n=15 k=11 j=9 h=11 eH=51  def_G=0.000910491684483  D(n)=0.000910491684483  def_G-D=-3.73e-60  def_H(j)=1.99e-59  H tight=True
+    H degrees [10, 10, 10, 10, 10, 10, 9, 9, 9, 9, 6]  creation sequence (first->last) JJJIJJJJJJ  c(H)= 9 k=c+2 OK
+n=16 k=11 j=9 h=12 eH=54  def_G=0.000728957859016  D(n)=0.000728957859016  def_G-D=-1.99e-59  def_H(j)=9.96e-60  H tight=True
+    H degrees [11, 11, 11, 10, 10, 10, 9, 9, 9, 9, 6, 3]  creation sequence (first->last) JJJIJJJIJJJ  c(H)= 9 k=c+2 OK
+ALL SIX certified strict graphs are P4-gadget graphs G(H), H tight at j=k-2, deficit == D(n) to 1e-30
+old snapshot n=11 k=7: G(H), H threshold with creation word JJIJJJ (c=5), deficit 0.002745577657 = f(n-2) = 0.002745577657
+old snapshot n=12 k=6: G(H), H threshold with creation word IJJJIJI (c=4), deficit 0.002001000841 = f(n-2) = 0.002001000841
+old snapshot n=13 k=8: G(H), H threshold with creation word JJIJJJIJ (c=6), deficit 0.001503143055 = f(n-2) = 0.001503143055
+old snapshot n=14 k=3: G(H), H threshold with creation word IIIIIJIII (c=1), deficit 0.001157686602 = f(n-2) = 0.001157686602
+old snapshot n=15 k=6: G(H), H threshold with creation word IJIJIIJJII (c=4), deficit 0.000910491684 = f(n-2) = 0.000910491684
+old snapshot n=16 k=10: G(H), H threshold with creation word JJIJJJIJIJJ (c=8), deficit 0.000728957859 = f(n-2) = 0.000728957859
+OLD SNAPSHOT: all six are P4-gadget graphs over threshold cores, deficit f(n-2)
+files scanned: 198
+n=11: nonthreshold strict records 660; min(deficit - f(n-2)) = -3.20e-14; records at f(n-2): 462 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 45 of 64 possible
+n=12: nonthreshold strict records 726; min(deficit - f(n-2)) = -5.33e-14; records at f(n-2): 522 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 71 of 128 possible
+n=13: nonthreshold strict records 792; min(deficit - f(n-2)) = -4.97e-14; records at f(n-2): 538 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 102 of 256 possible
+n=14: nonthreshold strict records 858; min(deficit - f(n-2)) = -3.73e-14; records at f(n-2): 562 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 150 of 512 possible
+n=15: nonthreshold strict records 924; min(deficit - f(n-2)) = -4.62e-14; records at f(n-2): 608 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 180 of 1024 possible
+n=16: nonthreshold strict records 990; min(deficit - f(n-2)) = -4.80e-14; records at f(n-2): 658 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 226 of 2048 possible
+part 1: spectrum identity verified on 1500 random (Q,S,H), max err 3.20e-14
+part 2: additivity verified on 435 random instances satisfying the separation hypothesis
+part 3: census, cores Q with q<=5 vertices, all S, H=K_(j+1) U isolates (tight at j)
+  n=5: min positive deficit 0.079190374  f(n-2)=0.079190374  equal=True  minimizers 60, all rebuilt as G(H) threshold H: True
+  n=6: min positive deficit 0.031881215  f(n-2)=0.031881215  equal=True  minimizers 384, all rebuilt as G(H) threshold H: True
+  n=7: min positive deficit 0.016129749  f(n-2)=0.016129749  equal=True  minimizers 276, all rebuilt as G(H) threshold H: True
+  n=8: min positive deficit 0.009295215  f(n-2)=0.009295215  equal=True  minimizers 408, all rebuilt as G(H) threshold H: True
+  n=9: min positive deficit 0.005843089  f(n-2)=0.005843089  equal=True  minimizers 540, all rebuilt as G(H) threshold H: True
+  n=10: min positive deficit 0.003911028  f(n-2)=0.003911028  equal=True  minimizers 672, all rebuilt as G(H) threshold H: True
+  n=11: min positive deficit 0.002745578  f(n-2)=0.002745578  equal=True  minimizers 804, all rebuilt as G(H) threshold H: True
+  n=12: min positive deficit 0.002001001  f(n-2)=0.002001001  equal=True  minimizers 936, all rebuilt as G(H) threshold H: True
+  n=13: min positive deficit 0.001503143  f(n-2)=0.001503143  equal=True  minimizers 1068, all rebuilt as G(H) threshold H: True
+  n=14: min positive deficit 0.001157687  f(n-2)=0.001157687  equal=True  minimizers 1200, all rebuilt as G(H) threshold H: True
+ALL CHECKS PASSED

@@ -1,0 +1,12 @@
+Independent nauty geng component generation agrees
+Components 202 retained 33 branch choices 11
+Combinations 352 order at least four 346
+T4 1
+T5 1
+T6 1
+one crossing 33
+short 302
+single contacts 4
+successive crossings 2
+two crossings 2
+All coverage and orientation checks passed

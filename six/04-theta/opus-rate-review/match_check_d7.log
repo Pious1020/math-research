@@ -1,0 +1,2 @@
+d<=7: {'pairs': 13, 'bij': 45607, 'nonmat': 40208, 'mat': 5399, 'mat_theta': 677938, 'surv_rootpres': 1590, 'surv_rootmoved': 9208, 'c1_fail': 0, 'c2_fail': 0, 'c3_fail': 0, 'c4_fail': 0, 'nonsurv_mat': 667140, 'max_c1': {2: np.float64(1.0), 3: np.float64(1.0), 4: np.float64(1.0), 5: np.float64(1.0), 6: np.float64(1.0), 8: np.float64(1.0), 9: np.float64(1.0)}, 'max_c4': {2: np.float64(1.0), 3: np.float64(1.0), 4: np.float64(1.0), 5: np.float64(1.0), 6: np.float64(1.0), 8: np.float64(1.0), 9: np.float64(1.0)}}
+ALL CLAIMS C1-C4 HOLD

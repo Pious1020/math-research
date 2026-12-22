@@ -1,0 +1,38 @@
+Stage 3 high-precision polish & rigorous Rouché certification | dps=80 | margin=1e-30
+a= 0.000000 | cert=True | strict=True | d_lo=0.75983568565133 | R_up-1=-9.72920085 | (1-d/R)/(1-a)=0.240164 | clusters=9 | CE=False
+a= 0.200000 | cert=True | strict=True | d_lo=0.80403270085571 | R_up-1=-1.50399289 | (1-d/R)/(1-a)=0.244959 | clusters=9 | CE=False
+a= 0.400000 | cert=True | strict=True | d_lo=0.86224682452269 | R_up-1=-1.66197381 | (1-d/R)/(1-a)=0.229589 | clusters=9 | CE=False
+a= 0.500000 | cert=True | strict=True | d_lo=0.88971192899884 | R_up-1=-1.53654124 | (1-d/R)/(1-a)=0.220576 | clusters=9 | CE=False
+a= 0.600000 | cert=True | strict=True | d_lo=0.91535238093790 | R_up-1=-1.71095243 | (1-d/R)/(1-a)=0.211619 | clusters=9 | CE=False
+a= 0.650000 | cert=True | strict=True | d_lo=0.92420930225872 | R_up-1=-1.00305704 | (1-d/R)/(1-a)=0.216545 | clusters=9 | CE=False
+a= 0.700000 | cert=True | strict=True | d_lo=0.92924804811545 | R_up-1=-7.02982147 | (1-d/R)/(1-a)=0.235840 | clusters=9 | CE=False
+a= 0.750000 | cert=True | strict=True | d_lo=0.92681157027898 | R_up-1=-7.83950070 | (1-d/R)/(1-a)=0.292754 | clusters=9 | CE=False
+a= 0.780000 | cert=True | strict=True | d_lo=0.93555249650779 | R_up-1=-8.03791413 | (1-d/R)/(1-a)=0.292943 | clusters=9 | CE=False
+a= 0.800000 | cert=True | strict=True | d_lo=0.94140286156818 | R_up-1=-9.29083996 | (1-d/R)/(1-a)=0.292986 | clusters=9 | CE=False
+a= 0.820000 | cert=True | strict=True | d_lo=0.94726656583715 | R_up-1=-9.85574958 | (1-d/R)/(1-a)=0.292964 | clusters=9 | CE=False
+a= 0.840000 | cert=True | strict=True | d_lo=0.95313915985953 | R_up-1=-1.04144620 | (1-d/R)/(1-a)=0.292880 | clusters=9 | CE=False
+a= 0.860000 | cert=True | strict=True | d_lo=0.95874290760185 | R_up-1=   -1.0e-30 | (1-d/R)/(1-a)=0.294694 | clusters=9 | CE=False
+a= 0.880000 | cert=True | strict=True | d_lo=0.96375955995166 | R_up-1=-1.39709795 | (1-d/R)/(1-a)=0.302004 | clusters=9 | CE=False
+a= 0.900000 | cert=True | strict=True | d_lo=0.96895037064955 | R_up-1=-2.55582447 | (1-d/R)/(1-a)=0.310496 | clusters=9 | CE=False
+a= 0.910000 | cert=True | strict=True | d_lo=0.97162588316152 | R_up-1=-2.39333482 | (1-d/R)/(1-a)=0.315268 | clusters=9 | CE=False
+a= 0.920000 | cert=True | strict=True | d_lo=0.97436461907485 | R_up-1=-8.16261601 | (1-d/R)/(1-a)=0.320442 | clusters=9 | CE=False
+a= 0.930000 | cert=True | strict=True | d_lo=0.97717542375869 | R_up-1=-5.00641895 | (1-d/R)/(1-a)=0.326065 | clusters=9 | CE=False
+a= 0.940000 | cert=True | strict=True | d_lo=0.98006857989999 | R_up-1=   -1.0e-30 | (1-d/R)/(1-a)=0.332190 | clusters=9 | CE=False
+a= 0.950000 | cert=True | strict=True | d_lo=0.98309154952097 | R_up-1=-2.37616401 | (1-d/R)/(1-a)=0.338169 | clusters=9 | CE=False
+a= 0.960000 | cert=True | strict=True | d_lo=0.98638711475464 | R_up-1=-1.12850512 | (1-d/R)/(1-a)=0.340322 | clusters=9 | CE=False
+a= 0.970000 | cert=True | strict=True | d_lo=0.98965161941992 | R_up-1=-7.37105452 | (1-d/R)/(1-a)=0.344946 | clusters=9 | CE=False
+a= 0.975000 | cert=True | strict=True | d_lo=0.99129783978189 | R_up-1=-6.29991831 | (1-d/R)/(1-a)=0.348086 | clusters=9 | CE=False
+a= 0.980000 | cert=True | strict=True | d_lo=0.99299161469722 | R_up-1=-6.47357030 | (1-d/R)/(1-a)=0.350419 | clusters=9 | CE=False
+a= 0.985000 | cert=True | strict=True | d_lo=0.99471743513758 | R_up-1=-7.26043477 | (1-d/R)/(1-a)=0.352171 | clusters=9 | CE=False
+a= 0.990000 | cert=True | strict=True | d_lo=0.99646457336070 | R_up-1=-4.42864378 | (1-d/R)/(1-a)=0.353543 | clusters=9 | CE=False
+a= 0.992000 | cert=True | strict=True | d_lo=0.99716954675664 | R_up-1=-2.07864846 | (1-d/R)/(1-a)=0.353807 | clusters=9 | CE=False
+a= 0.995000 | cert=True | strict=True | d_lo=0.99822903298830 | R_up-1=-6.93872401 | (1-d/R)/(1-a)=0.354193 | clusters=9 | CE=False
+a= 0.997000 | cert=True | strict=True | d_lo=0.99893666421403 | R_up-1=-7.04010775 | (1-d/R)/(1-a)=0.354445 | clusters=9 | CE=False
+a= 0.998000 | cert=True | strict=True | d_lo=0.99929086110608 | R_up-1=-4.48915455 | (1-d/R)/(1-a)=0.354569 | clusters=9 | CE=False
+a= 0.999000 | cert=True | strict=True | d_lo=0.99964530751042 | R_up-1=-4.49031030 | (1-d/R)/(1-a)=0.354692 | clusters=9 | CE=False
+a= 0.999500 | cert=True | strict=True | d_lo=0.99982262320574 | R_up-1=-4.46125761 | (1-d/R)/(1-a)=0.354754 | clusters=9 | CE=False
+a= 0.999900 | cert=True | strict=True | d_lo=0.99996451977174 | R_up-1=-4.51566921 | (1-d/R)/(1-a)=0.354802 | clusters=9 | CE=False
+a= 0.999990 | cert=True | strict=True | d_lo=0.99999645186579 | R_up-1=-4.53170081 | (1-d/R)/(1-a)=0.354813 | clusters=9 | CE=False
+a= 0.999999 | cert=True | strict=True | d_lo=0.99999964518386 | R_up-1=-2.44281129 | (1-d/R)/(1-a)=0.354816 | clusters=9 | CE=False
+
+Certification complete in 5.0s | any_potential_counterexample=False

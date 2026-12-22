@@ -1,0 +1,19 @@
+'Meng.meng_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+        3.97 real         2.60 user         0.61 sys
+          2138980352  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              166055  page reclaims
+                1104  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+                5043  involuntary context switches
+         29616805349  instructions retired
+         11460161197  cycles elapsed
+           756197656  peak memory footprint

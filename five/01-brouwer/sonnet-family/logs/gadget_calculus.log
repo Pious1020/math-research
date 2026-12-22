@@ -1,0 +1,13 @@
+part 1: spectrum identity verified on 1500 random (Q,S,H), max err 3.20e-14
+part 2: additivity verified on 435 random instances satisfying the separation hypothesis
+part 3: census, cores Q with q<=5 vertices, all S, H=K_(j+1) U isolates (tight at j)
+  n=5: min positive deficit 0.079190374  f(n-2)=0.079190374  equal=True  minimizers 60, all rebuilt as G(H) threshold H: True
+  n=6: min positive deficit 0.031881215  f(n-2)=0.031881215  equal=True  minimizers 384, all rebuilt as G(H) threshold H: True
+  n=7: min positive deficit 0.016129749  f(n-2)=0.016129749  equal=True  minimizers 276, all rebuilt as G(H) threshold H: True
+  n=8: min positive deficit 0.009295215  f(n-2)=0.009295215  equal=True  minimizers 408, all rebuilt as G(H) threshold H: True
+  n=9: min positive deficit 0.005843089  f(n-2)=0.005843089  equal=True  minimizers 540, all rebuilt as G(H) threshold H: True
+  n=10: min positive deficit 0.003911028  f(n-2)=0.003911028  equal=True  minimizers 672, all rebuilt as G(H) threshold H: True
+  n=11: min positive deficit 0.002745578  f(n-2)=0.002745578  equal=True  minimizers 804, all rebuilt as G(H) threshold H: True
+  n=12: min positive deficit 0.002001001  f(n-2)=0.002001001  equal=True  minimizers 936, all rebuilt as G(H) threshold H: True
+  n=13: min positive deficit 0.001503143  f(n-2)=0.001503143  equal=True  minimizers 1068, all rebuilt as G(H) threshold H: True
+  n=14: min positive deficit 0.001157687  f(n-2)=0.001157687  equal=True  minimizers 1200, all rebuilt as G(H) threshold H: True

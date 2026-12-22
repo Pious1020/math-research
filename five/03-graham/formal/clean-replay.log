@@ -1,0 +1,75 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+54 groups 5960832 candidate primes 758 kernel blocks
+small [('Short0', 1, 1), ('Short1', 3, 2), ('Short2', 11, 3), ('Short3', 10, 2), ('Short4', 15, 4), ('Short5', 65, 2), ('Short6', 84, 3)] middle 5753 large 5954890
+/private/var/folders/6n/tf7w3nq919v133prybcclmvm0000gn/T/tmp.LrCZ0yWatB/five/lean/GrahamFinite.lean 106353
+Checking Ticket
+Checking Numbers
+Checking Factorial
+'PrimeWindows.common_dvd' depends on axioms: [propext, Quot.sound]
+Checking GrahamDefs
+Checking Normalize
+Checking Forbidden
+Checking Residues
+Checking Pairs
+'GrahamPairs.no_repeated_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Criterion
+'GrahamProof.graham_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+verified Short1 3 candidates 1.01 s; total 3
+verified Short0 1 candidates 1.04 s; total 4
+verified Short3 10 candidates 1.06 s; total 14
+verified Short2 11 candidates 1.09 s; total 25
+verified Short4 15 candidates 1.09 s; total 40
+verified Short5 65 candidates 1.09 s; total 105
+verified Short6 84 candidates 1.1 s; total 189
+verified Middle 5753 candidates 3.79 s; total 5942
+verified Large000 131072 candidates 57.36 s; total 137014
+verified Large001 131072 candidates 57.59 s; total 268086
+verified Large003 131072 candidates 59.07 s; total 399158
+verified Large002 131072 candidates 62.02 s; total 530230
+verified Large005 131072 candidates 59.68 s; total 661302
+verified Large004 131072 candidates 60.2 s; total 792374
+verified Large007 131072 candidates 51.42 s; total 923446
+verified Large006 131072 candidates 51.93 s; total 1054518
+verified Large008 131072 candidates 38.6 s; total 1185590
+verified Large009 131072 candidates 38.6 s; total 1316662
+verified Large010 131072 candidates 38.19 s; total 1447734
+verified Large011 131072 candidates 38.24 s; total 1578806
+verified Large013 131072 candidates 39.16 s; total 1709878
+verified Large012 131072 candidates 39.23 s; total 1840950
+verified Large015 131072 candidates 38.94 s; total 1972022
+verified Large014 131072 candidates 39.01 s; total 2103094
+verified Large017 131072 candidates 37.46 s; total 2234166
+verified Large016 131072 candidates 37.67 s; total 2365238
+verified Large018 131072 candidates 37.78 s; total 2496310
+verified Large019 131072 candidates 37.66 s; total 2627382
+verified Large021 131072 candidates 37.75 s; total 2758454
+verified Large020 131072 candidates 37.78 s; total 2889526
+verified Large023 131072 candidates 40.33 s; total 3020598
+verified Large022 131072 candidates 40.34 s; total 3151670
+verified Large024 131072 candidates 37.94 s; total 3282742
+verified Large025 131072 candidates 37.95 s; total 3413814
+verified Large026 131072 candidates 38.2 s; total 3544886
+verified Large027 131072 candidates 38.22 s; total 3675958
+verified Large029 131072 candidates 38.26 s; total 3807030
+verified Large028 131072 candidates 38.35 s; total 3938102
+verified Large031 131072 candidates 38.4 s; total 4069174
+verified Large030 131072 candidates 38.45 s; total 4200246
+verified Large032 131072 candidates 39.14 s; total 4331318
+verified Large033 131072 candidates 39.16 s; total 4462390
+verified Large034 131072 candidates 38.85 s; total 4593462
+verified Large035 131072 candidates 38.87 s; total 4724534
+verified Large037 131072 candidates 38.98 s; total 4855606
+verified Large036 131072 candidates 39.04 s; total 4986678
+verified Large039 131072 candidates 39.58 s; total 5117750
+verified Large038 131072 candidates 39.64 s; total 5248822
+verified Large041 131072 candidates 38.98 s; total 5379894
+verified Large040 131072 candidates 39.05 s; total 5510966
+verified Large043 131072 candidates 39.27 s; total 5642038
+verified Large042 131072 candidates 39.31 s; total 5773110
+verified Large045 56650 candidates 17.45 s; total 5829760
+verified Large044 131072 candidates 39.2 s; total 5960832
+PASS 54 groups 5960832 candidates 971.58 s
+Checking Graham
+'GrahamProof.graham_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrahamProof.graham_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS clean build

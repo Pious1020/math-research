@@ -1,0 +1,35 @@
+P=1 GLP=0.200000 P/6=0.166667 ratio=1.2000 GOOD complete=True rows=1 t=0.0s cert rows=1 bound=1/5 | beta 1:0.2
+P=2 GLP=0.400000 P/6=0.333333 ratio=1.2000 GOOD complete=True rows=3 t=0.0s cert rows=2 bound=5/13 | beta 1:0.2 2:0.2
+P=3 GLP=0.600000 P/6=0.500000 ratio=1.2000 GOOD complete=True rows=3 t=0.0s cert rows=2 bound=3/5 | beta 1:0.2 3:0.2
+P=4 GLP=0.800000 P/6=0.666667 ratio=1.2000 GOOD complete=True rows=5 t=0.0s cert rows=2 bound=7/9 | beta 1:0.2 2:0.2 4:0
+P=5 GLP=1.000000 P/6=0.833333 ratio=1.2000 GOOD complete=True rows=3 t=0.0s cert rows=1 bound=1 | beta 1:0.2 5:0.2
+P=6 GLP=1.200000 P/6=1.000000 ratio=1.2000 GOOD complete=True rows=7 t=0.0s cert rows=2 bound=6/5 | beta 1:0.2 2:0.2 3:0
+P=8 GLP=1.250000 P/6=1.333333 ratio=0.9375 bad complete=True rows=14 t=0.0s  | beta 1:0.05 4:0.85 8:0.2
+P=9 GLP=1.800000 P/6=1.500000 ratio=1.2000 GOOD complete=True rows=5 t=0.0s cert rows=3 bound=159/91 | beta 1:0.2 3:0.2 
+P=10 GLP=1.600000 P/6=1.666667 ratio=0.9600 bad complete=True rows=7 t=0.0s  | beta 2:0.2 5:0.6 10:0.2
+P=12 GLP=2.400000 P/6=2.000000 ratio=1.2000 GOOD complete=True rows=11 t=0.0s cert rows=3 bound=29/13 | beta 1:0.2 2:0.2
+P=15 GLP=2.640000 P/6=2.500000 ratio=1.0560 GOOD complete=True rows=13 t=0.0s cert rows=3 bound=13/5 | beta 1:0.02 3:0.2
+P=16 GLP=2.500000 P/6=2.666667 ratio=0.9375 bad complete=True rows=13 t=0.0s  | beta 1:0.05 4:0.85 8:0.2 16:0.2
+P=18 GLP=3.187500 P/6=3.000000 ratio=1.0625 GOOD complete=True rows=11 t=0.0s cert rows=4 bound=127/40 | beta 2:0.2188 3
+P=20 GLP=3.200000 P/6=3.333333 ratio=0.9600 bad complete=True rows=10 t=0.0s  | beta 2:0.2 4:0.2 5:0.6 10:0.2 20:0.2
+P=24 GLP=3.558824 P/6=4.000000 ratio=0.8897 bad complete=True rows=24 t=0.0s  | beta 3:0.1176 4:0.8824 6:0.02941 8:0.176
+P=25 GLP=4.400000 P/6=4.166667 ratio=1.0560 GOOD complete=True rows=13 t=0.0s cert rows=3 bound=22/5 | beta 1:0.05 5:0.8
+P=27 GLP=5.400000 P/6=4.500000 ratio=1.2000 GOOD complete=True rows=7 t=0.0s cert rows=4 bound=216/41 | beta 1:0.2 3:0.2
+P=30 GLP=4.800000 P/6=5.000000 ratio=0.9600 bad complete=True rows=14 t=0.0s  | beta 2:0.2 3:0.2 5:0.4 6:0.2 10:0.2 15:0
+P=32 GLP=4.866667 P/6=5.333333 ratio=0.9125 bad complete=True rows=18 t=0.0s  | beta 4:1 8:0.1333 16:0.4 32:0.2
+P=36 GLP=6.333333 P/6=6.000000 ratio=1.0556 GOOD complete=True rows=17 t=0.0s cert rows=5 bound=19/3 | beta 2:0.2917 3:0
+P=40 GLP=5.652174 P/6=6.666667 ratio=0.8478 bad complete=True rows=26 t=0.1s  | beta 1:0.01087 4:0.6957 5:0.2826 8:0.173
+P=45 GLP=7.920000 P/6=7.500000 ratio=1.0560 GOOD complete=True rows=22 t=0.0s cert rows=5 bound=5191/660 | beta 1:0.02 3
+P=48 GLP=7.025000 P/6=8.000000 ratio=0.8781 bad complete=True rows=21 t=0.1s  | beta 3:0.175 4:0.825 6:0.0625 8:0.1125 1
+P=50 GLP=7.600000 P/6=8.333333 ratio=0.9120 bad complete=True rows=10 t=0.0s  | beta 2:0.2 5:0.6 10:0.2 25:0.2 50:0.2
+P=54 GLP=9.375000 P/6=9.000000 ratio=1.0417 GOOD complete=True rows=15 t=0.0s cert rows=6 bound=14852/1595 | beta 2:0.21
+P=60 GLP=9.111111 P/6=10.000000 ratio=0.9111 bad complete=True rows=20 t=0.0s  | beta 3:0.1852 4:0.2222 5:0.5926 6:0.277
+P=64 GLP=10.000000 P/6=10.666667 ratio=0.9375 bad complete=True rows=14 t=0.1s  | beta 1:0.05 4:0.85 8:0.2 16:0.2 32:0.2
+P=72 GLP=10.604167 P/6=12.000000 ratio=0.8837 bad complete=True rows=29 t=0.4s  | beta 3:0.2083 4:0.7917 6:0.0625 8:0.14
+P=75 GLP=12.000000 P/6=12.500000 ratio=0.9600 bad complete=True rows=18 t=0.1s  | beta 3:0.1667 5:0.8333 15:0.3333 25:0.
+P=80 GLP=10.627907 P/6=13.333333 ratio=0.7971 bad complete=True rows=19 t=0.1s  | beta 4:0.7209 5:0.2791 8:0.1163 10:0.1
+P=81 GLP=16.200000 P/6=13.500000 ratio=1.2000 GOOD complete=True rows=9 t=0.0s cert rows=5 bound=5837/372 | beta 1:0.2 3
+P=90 GLP=14.400000 P/6=15.000000 ratio=0.9600 bad complete=True rows=21 t=0.0s  | beta 2:0.2 3:0.4 5:0.2 6:0.2 10:0.2 15
+P=96 GLP=14.050000 P/6=16.000000 ratio=0.8781 bad complete=True rows=25 t=1.3s  | beta 3:0.175 4:0.825 6:0.0625 8:0.1125
+P=100 GLP=14.800000 P/6=16.666667 ratio=0.8880 bad complete=True rows=21 t=0.3s  | beta 2:0.1 4:0.2 5:0.7 10:0.4 20:0.2 
+P=108 GLP=18.624535 P/6=18.000000 ratio=1.0347 GOOD complete=True rows=26 t=0.6s cert rows=8 bound=93/5 | beta 2:0.289 3

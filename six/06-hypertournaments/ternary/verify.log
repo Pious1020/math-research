@@ -1,0 +1,6 @@
+1048576 labelled tables, 1512 orbits
+One linear orbit, 263 pair-cancelling orbits, 1248 ordinary AP failures
+Bases of size 16: 1241, size 17: 7
+20952568 forbidden-type exclusions on sides
+324480 forced copies on zero transversals and one rows
+All certificates passed.

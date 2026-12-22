@@ -1,0 +1,8 @@
+[    0.0s] args {'tag': 'valley', 'a': '0.72,0.73,0.74', 'nfresh': 260, 'nseed': 4, 'sweeps': 1, 'seed': 777, 'tmax': 75.0, 'outdir': '/Users/piousvir/Documents/math/five/05-sendov/sonnet-polish'}
+[   17.1s] sweep 0 a=0.72 starts=260 best=0.926530015666 (new:(0.9265300156659263, 'fresh3')) top3=[0.92653, 0.926498, 0.926395] fresh_best=0.926530016 sym_best=0.926530016 asym_best=0.920985639 dt=17.1s
+[   36.0s] sweep 0 a=0.73 starts=264 best=0.921847418115 (new:(0.9218474181149346, 'fresh4')) top3=[0.921847, 0.921803, 0.92179] fresh_best=0.921847418 sym_best=0.921369506 asym_best=0.921847418 dt=19.0s
+[   56.2s] sweep 0 a=0.74 starts=264 best=0.923907821640 (new:(0.923907821639517, 'fresh3')) top3=[0.923908, 0.923907, 0.923905] fresh_best=0.923907822 sym_best=0.923907822 asym_best=0.923905469 dt=20.2s
+[   56.2s] done nruns=788 elapsed=56.2s
+[   56.2s] FINAL a=0.72 d=0.926530015666 n_circle=4 n_active=1 sym_defect=4.44e-16 src=fresh3
+[   56.2s] FINAL a=0.73 d=0.921847418115 n_circle=5 n_active=1 sym_defect=3.28e-01 src=fresh4
+[   56.2s] FINAL a=0.74 d=0.923907821640 n_circle=6 n_active=1 sym_defect=8.06e-07 src=fresh3

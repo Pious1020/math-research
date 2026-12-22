@@ -1,0 +1,200 @@
+{
+  "lo": 11,
+  "hi": 16,
+  "seed": 20261219,
+  "total_wall_sec": 116.863,
+  "per_n": [
+    {
+      "n": 11,
+      "timings_sec": {
+        "stage1_ferrers": 0.011,
+        "stage2_1flips": 0.298,
+        "stage3_2flips_crossings": 0.609,
+        "stage4_split_sa": 8.082,
+        "stage5_polish": 0.13,
+        "stage6_exact_cert": 0.292,
+        "total": 9.423
+      },
+      "counts": {
+        "ferrers_enumerated": 2046,
+        "ferrers_ties": 2045,
+        "nonthreshold_tested_stage2": 23524,
+        "nonthreshold_tested_stage3": 21231,
+        "split_tested_stage4": 432000,
+        "nonthreshold_tested_stage5": 10214,
+        "total_nonthreshold_evals": 486969
+      },
+      "verified_ties_or_violations_count": 0,
+      "best_overall_k": 4,
+      "best_overall_gap_f64": -0.0027455776574953146,
+      "best_overall_gap_50d": "-0.0027455776574953147956687054104486409386590618615162",
+      "best_overall_c": 5,
+      "best_overall_s": 6,
+      "best_overall_m": 24,
+      "best_overall_crossings": 1,
+      "best_overall_hamming": 1,
+      "best_overall_hex": "0x18fbfeff",
+      "best_overall_source": "stage2_exhaustive_1flip"
+    },
+    {
+      "n": 12,
+      "timings_sec": {
+        "stage1_ferrers": 0.02,
+        "stage2_1flips": 0.714,
+        "stage3_2flips_crossings": 0.392,
+        "stage4_split_sa": 9.811,
+        "stage5_polish": 0.161,
+        "stage6_exact_cert": 0.381,
+        "total": 11.479
+      },
+      "counts": {
+        "ferrers_enumerated": 4094,
+        "ferrers_ties": 4093,
+        "nonthreshold_tested_stage2": 61410,
+        "nonthreshold_tested_stage3": 35523,
+        "split_tested_stage4": 540000,
+        "nonthreshold_tested_stage5": 14438,
+        "total_nonthreshold_evals": 651371
+      },
+      "verified_ties_or_violations_count": 0,
+      "best_overall_k": 4,
+      "best_overall_gap_f64": -0.0020010008408589738,
+      "best_overall_gap_50d": "-0.0020010008408589735772077415654352265043340925870633",
+      "best_overall_c": 5,
+      "best_overall_s": 7,
+      "best_overall_m": 26,
+      "best_overall_crossings": 1,
+      "best_overall_hamming": 1,
+      "best_overall_hex": "0x47effeff",
+      "best_overall_source": "stage2_exhaustive_1flip"
+    },
+    {
+      "n": 13,
+      "timings_sec": {
+        "stage1_ferrers": 0.066,
+        "stage2_1flips": 1.682,
+        "stage3_2flips_crossings": 0.592,
+        "stage4_split_sa": 11.009,
+        "stage5_polish": 0.208,
+        "stage6_exact_cert": 0.467,
+        "total": 14.024
+      },
+      "counts": {
+        "ferrers_enumerated": 8190,
+        "ferrers_ties": 8189,
+        "nonthreshold_tested_stage2": 155616,
+        "nonthreshold_tested_stage3": 55892,
+        "split_tested_stage4": 660000,
+        "nonthreshold_tested_stage5": 19564,
+        "total_nonthreshold_evals": 891072
+      },
+      "verified_ties_or_violations_count": 0,
+      "best_overall_k": 4,
+      "best_overall_gap_f64": -0.0015031430545418194,
+      "best_overall_gap_50d": "-0.0015031430545418192982339269660654920215092402033164",
+      "best_overall_c": 5,
+      "best_overall_s": 8,
+      "best_overall_m": 36,
+      "best_overall_crossings": 1,
+      "best_overall_hamming": 1,
+      "best_overall_hex": "0xff7f9ff7ff",
+      "best_overall_source": "stage2_exhaustive_1flip"
+    },
+    {
+      "n": 14,
+      "timings_sec": {
+        "stage1_ferrers": 0.088,
+        "stage2_1flips": 3.143,
+        "stage3_2flips_crossings": 0.931,
+        "stage4_split_sa": 12.821,
+        "stage5_polish": 0.272,
+        "stage6_exact_cert": 0.456,
+        "total": 17.711
+      },
+      "counts": {
+        "ferrers_enumerated": 16382,
+        "ferrers_ties": 16381,
+        "nonthreshold_tested_stage2": 384990,
+        "nonthreshold_tested_stage3": 84731,
+        "split_tested_stage4": 792000,
+        "nonthreshold_tested_stage5": 26208,
+        "total_nonthreshold_evals": 1287929
+      },
+      "verified_ties_or_violations_count": 0,
+      "best_overall_k": 4,
+      "best_overall_gap_f64": -0.0011576866021642685,
+      "best_overall_gap_50d": "-0.0011576866021642684329874632363158894995286744192485",
+      "best_overall_c": 5,
+      "best_overall_s": 9,
+      "best_overall_m": 32,
+      "best_overall_crossings": 1,
+      "best_overall_hamming": 1,
+      "best_overall_hex": "0x30fefffdff",
+      "best_overall_source": "stage2_exhaustive_1flip"
+    },
+    {
+      "n": 15,
+      "timings_sec": {
+        "stage1_ferrers": 0.194,
+        "stage2_1flips": 7.62,
+        "stage3_2flips_crossings": 1.387,
+        "stage4_split_sa": 14.621,
+        "stage5_polish": 0.361,
+        "stage6_exact_cert": 0.539,
+        "total": 24.722
+      },
+      "counts": {
+        "ferrers_enumerated": 32766,
+        "ferrers_ties": 32765,
+        "nonthreshold_tested_stage2": 933852,
+        "nonthreshold_tested_stage3": 124040,
+        "split_tested_stage4": 936000,
+        "nonthreshold_tested_stage5": 35870,
+        "total_nonthreshold_evals": 2029762
+      },
+      "verified_ties_or_violations_count": 0,
+      "best_overall_k": 4,
+      "best_overall_gap_f64": -0.00091049168448277,
+      "best_overall_gap_50d": "-0.00091049168448276996030716461548320021676925785517521",
+      "best_overall_c": 5,
+      "best_overall_s": 10,
+      "best_overall_m": 43,
+      "best_overall_crossings": 1,
+      "best_overall_hamming": 1,
+      "best_overall_hex": "0x7f9ffdffdfff",
+      "best_overall_source": "stage2_exhaustive_1flip"
+    },
+    {
+      "n": 16,
+      "timings_sec": {
+        "stage1_ferrers": 0.429,
+        "stage2_1flips": 18.718,
+        "stage3_2flips_crossings": 2.174,
+        "stage4_split_sa": 17.002,
+        "stage5_polish": 0.497,
+        "stage6_exact_cert": 0.676,
+        "total": 39.496
+      },
+      "counts": {
+        "ferrers_enumerated": 65534,
+        "ferrers_ties": 65533,
+        "nonthreshold_tested_stage2": 2228186,
+        "nonthreshold_tested_stage3": 176406,
+        "split_tested_stage4": 1092000,
+        "nonthreshold_tested_stage5": 48384,
+        "total_nonthreshold_evals": 3544976
+      },
+      "verified_ties_or_violations_count": 0,
+      "best_overall_k": 3,
+      "best_overall_gap_f64": -0.0007289578590155819,
+      "best_overall_gap_50d": "-0.00072895785901558188177101292802013938041960787373712",
+      "best_overall_c": 4,
+      "best_overall_s": 12,
+      "best_overall_m": 33,
+      "best_overall_crossings": 1,
+      "best_overall_hamming": 1,
+      "best_overall_hex": "0x7effffdff",
+      "best_overall_source": "stage2_exhaustive_1flip"
+    }
+  ]
+}

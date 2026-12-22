@@ -1,0 +1,12 @@
+reused Short0
+reused Short1
+reused Short2
+reused Short3
+reused Short4
+reused Short5
+reused Short6
+reused Middle
+reused Large000
+verified Large002 131072 candidates 70.08 s; total 268086
+verified Large003 131072 candidates 70.08 s; total 399158
+verified Large001 131072 candidates 70.08 s; total 530230

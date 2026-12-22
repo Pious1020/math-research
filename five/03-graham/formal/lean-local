@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+export LEAN_PATH="$PWD"
+export LEAN_NAT_MAX_SIZE=1000000000
+exec ../../../erdos470-tools/lean-4.33.1-darwin_aarch64/bin/lean -j1 -DwarningAsError=true "$@"

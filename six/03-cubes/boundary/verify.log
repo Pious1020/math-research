@@ -1,0 +1,32 @@
+Small-atom classification 4 0 nonnormal atoms passed
+Small-atom classification 6 2 nonnormal atoms passed
+Small-atom classification 8 4 nonnormal atoms passed
+Small-atom classification 10 12 nonnormal atoms passed
+Saved multiset comparison 10 60 passed
+Saved multiset comparison 12 36 passed
+Saved multiset comparison 13 0 passed
+Saved multiset comparison 14 144 passed
+Saved multiset comparison 15 0 passed
+Saved multiset comparison 16 108 passed
+Saved multiset comparison 6 12 passed
+Saved multiset comparison 8 18 passed
+m= 2, k=2, ordered count=3, exceptional multisets=0
+m= 3, k=2, ordered count=14, exceptional multisets=0
+m= 4, k=2, ordered count=70, exceptional multisets=0
+m= 5, k=2, ordered count=444, exceptional multisets=0
+m= 6, k=2, ordered count=1288, exceptional multisets=12
+m= 7, k=2, ordered count=10128, exceptional multisets=0
+m= 8, k=2, ordered count=27900, exceptional multisets=18
+m= 9, k=2, ordered count=145590, exceptional multisets=0
+m= 2, k=3, ordered count=5, exceptional multisets=0
+m= 3, k=3, ordered count=56, exceptional multisets=0
+m= 4, k=3, ordered count=330, exceptional multisets=0
+m= 5, k=3, ordered count=4004, exceptional multisets=0
+m= 6, k=3, ordered count=12376, exceptional multisets=0
+m= 2, k=4, ordered count=7, exceptional multisets=0
+m= 3, k=4, ordered count=110, exceptional multisets=0
+m= 4, k=4, ordered count=910, exceptional multisets=0
+m= 5, k=4, ordered count=15504, exceptional multisets=0
+m= 2, k=5, ordered count=9, exceptional multisets=0
+m= 3, k=5, ordered count=182, exceptional multisets=0
+m= 4, k=5, ordered count=1938, exceptional multisets=0

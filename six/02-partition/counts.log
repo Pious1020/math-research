@@ -1,0 +1,4 @@
+All exact counts at n=0..26 [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 20, 17, 56, 95, 33, 11, 2, 7, 1, 2, 1, 1]
+Verified 23 symbolic templates and 4 involution cases
+Verified all outputs through 2400
+PASS 203 additional orders through 37936

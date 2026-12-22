@@ -1,0 +1,27 @@
+classes 68 burnside 68
+pair-cancelling class ids [60, 61, 62, 63, 64, 65, 66, 67]
+X59 code 326 class 59 orbit 720
+link (3,5) in order 4,0,1,2 : [0, 0, 0, 0, 0, 0]
+link (3,5) in order 2,1,0,4 : [1, 1, 1, 1, 1, 1]
+ order (4, 0, 1, 2) quartet 0 a(=3) list [0, 1, 0, 1] b(=5) list [1, 0, 1, 0]
+ order (2, 1, 0, 4) quartet 0 a(=3) list [0, 1, 0, 1] b(=5) list [1, 0, 1, 0]
+ constant pair (3, 5) orders [(2, 1, 0, 4), (4, 0, 1, 2)]
+min #ones over orbit 4
+orders with zero base quartets: one-point weight histogram {4: 6, 6: 6}
+X59 has 4 distinct (tag,pattern) templates
+section 4 template (g=a=b=0): 59 in sides? False | distinguishes True
+row 24 force classes 24 24 side classes 52 t in sides False OK
+row 33 force classes 33 33 side classes 52 t in sides False OK
+row 46 force classes 46 46 side classes 57 t in sides False OK
+row 48 force classes 48 48 side classes 57 t in sides False OK
+row 52 force classes 52 52 side classes 57 t in sides False OK
+row 53 force classes 53 53 side classes 57 t in sides False OK
+row 54 force classes 54 54 side classes 52 t in sides False OK
+row 55 force classes 55 55 side classes 52 t in sides False OK
+row 56 force classes 56 56 side classes 52 t in sides False OK
+row 57 force classes 57 57 side classes 52 t in sides False OK
+row 58 force classes 58 58 side classes 52 t in sides False OK
+row 59 force classes 59 59 side classes 52 t in sides False OK
+all 12 rows independently confirmed: True distinct 12
+types certified by exhaustive template search: [24, 33, 46, 48, 52, 53, 54, 55, 56, 57, 58, 59]
+count 12 time 19.3s

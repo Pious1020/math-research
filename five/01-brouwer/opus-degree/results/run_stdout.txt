@@ -1,0 +1,83 @@
+seed=20261219 budget=500.0s ns=[11, 12, 13, 14, 15, 16]
+n=11 rounds=44 time=68.0s
+   k= 1 best f_k = -1.963991
+   k= 2 best f_k = -0.663668
+   k= 3 best f_k = -0.678363
+   k= 4 best f_k = -0.697351
+   k= 5 best f_k = -0.723792
+   k= 6 best f_k = -0.697351
+   k= 7 best f_k = -0.678363
+   k= 8 best f_k = -0.663668
+   k= 9 best f_k = -1.963991
+   k=10 best f_k = -10.000000
+n=12 rounds=39 time=74.1s
+   k= 1 best f_k = -1.972019
+   k= 2 best f_k = -0.655882
+   k= 3 best f_k = -0.667258
+   k= 4 best f_k = -0.681415
+   k= 5 best f_k = -0.700138
+   k= 6 best f_k = -0.700138
+   k= 7 best f_k = -0.681415
+   k= 8 best f_k = -0.667258
+   k= 9 best f_k = -0.655882
+   k=10 best f_k = -1.972019
+   k=11 best f_k = -11.000000
+n=13 rounds=40 time=80.4s
+   k= 1 best f_k = -1.977635
+   k= 2 best f_k = -0.649520
+   k= 3 best f_k = -0.658584
+   k= 4 best f_k = -0.669541
+   k= 5 best f_k = -0.683493
+   k= 6 best f_k = -0.702093
+   k= 7 best f_k = -0.683493
+   k= 8 best f_k = -0.669541
+   k= 9 best f_k = -0.658584
+   k=10 best f_k = -0.649520
+   k=11 best f_k = -1.977635
+   k=12 best f_k = -12.000000
+n=14 rounds=37 time=86.4s
+   k= 1 best f_k = -1.981716
+   k= 2 best f_k = -0.644223
+   k= 3 best f_k = -0.651612
+   k= 4 best f_k = -0.660341
+   k= 5 best f_k = -0.671136
+   k= 6 best f_k = -0.684991
+   k= 7 best f_k = -0.684991
+   k= 8 best f_k = -0.671136
+   k= 9 best f_k = -0.660341
+   k=10 best f_k = -0.651612
+   k=11 best f_k = -0.644223
+   k=12 best f_k = -1.981716
+   k=13 best f_k = -13.000000
+n=15 rounds=43 time=92.7s
+   k= 1 best f_k = -1.984774
+   k= 2 best f_k = -0.639742
+   k= 3 best f_k = -0.645879
+   k= 4 best f_k = -0.652996
+   k= 5 best f_k = -0.661594
+   k= 6 best f_k = -0.672311
+   k= 7 best f_k = -0.686114
+   k= 8 best f_k = -0.672311
+   k= 9 best f_k = -0.661594
+   k=10 best f_k = -0.652996
+   k=11 best f_k = -0.645879
+   k=12 best f_k = -0.639742
+   k=13 best f_k = -1.984774
+   k=14 best f_k = -14.000000
+n=16 rounds=40 time=99.2s
+   k= 1 best f_k = -1.987124
+   k= 2 best f_k = -0.635902
+   k= 3 best f_k = -0.641080
+   k= 4 best f_k = -0.646991
+   k= 5 best f_k = -0.653999
+   k= 6 best f_k = -0.662534
+   k= 7 best f_k = -0.673210
+   k= 8 best f_k = -0.673210
+   k= 9 best f_k = -0.662534
+   k=10 best f_k = -0.653999
+   k=11 best f_k = -0.646991
+   k=12 best f_k = -0.641080
+   k=13 best f_k = -0.635902
+   k=14 best f_k = -1.987124
+   k=15 best f_k = -15.000000
+total 500.9s

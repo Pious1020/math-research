@@ -1,0 +1,5 @@
+cyclic p=25  n= 25  classes=12  eta=0.0400  E||KU||_av^2=0.86400  low(deg<=1) part=0.09600  eta(1-eta)/2=0.01920
+cyclic p=24  n= 24  classes=12  eta=0.0833  E||KU||_av^2=0.91319  low(deg<=1) part=0.10764  eta(1-eta)/2=0.03819
+elem   p=4  n= 16  classes=15  eta=1.0000  E||KU||_av^2=0.82031  low(deg<=1) part=0.00000  eta(1-eta)/2=0.00000
+mixed  p=2  n= 12  classes= 7  eta=0.3333  E||KU||_av^2=0.98611  low(deg<=1) part=0.19444  eta(1-eta)/2=0.11111
+mixed  p=3  n= 24  classes=15  eta=0.3333  E||KU||_av^2=1.15625  low(deg<=1) part=0.15972  eta(1-eta)/2=0.11111

@@ -1,0 +1,6 @@
+c1*x + c10*x**10 + c2*x**2 + c3*x**3 + c4*x**4 + c5*x**5 + c6*x**6 + c7*x**7 + c8*x**8 + c9*x**9 + x**12
+exact integer and finite-field comparisons 396
+R 11 terms 1
+R 10 terms 30
+R 9 terms 270
+R 8 terms 1448

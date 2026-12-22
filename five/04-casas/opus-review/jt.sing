@@ -1,0 +1,1 @@
+ring r=0,(x,y),dp; ideal i = x2, y3+x, x*y; matrix A=jacob(i); print(A); print(nrows(A)); print(ncols(A)); print(A[3,1]); quit;

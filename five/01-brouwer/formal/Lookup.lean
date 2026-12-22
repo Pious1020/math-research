@@ -1,0 +1,19 @@
+import Cut
+open Finset Matrix
+#check SimpleGraph.lapMatrix_toLinearMap₂'
+#check Matrix.toLinearMap₂'_apply'
+#check Finset.exists_subsuperset_card_eq
+#check Finset.exists_subset_cardinality_eq
+#check Finset.exists_subset_card_eq
+#check Finset.card_compl
+#check Finset.card_filter_add_card_filter_not
+#check Fintype.card_coe
+#check Fintype.card_option
+#check LinearMap.proj
+#check LinearMap.pi
+#check Finset.sum_nonneg
+#check Finset.sum_le_sum_of_subset_of_nonneg
+#check Finset.card_compl_add_card
+#check SimpleGraph.instDecidableRelAdjFromRel
+#check Classical.decRel
+#check Classical.propDecidable

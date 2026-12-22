@@ -1,0 +1,14 @@
+# structured refinement (mp dps=40). cols: a | m(cluster) | nCircle(SLSQP) | status | d=|c0-a| | c0 | other crit | |z| of 8 roots | d for double-rounded roots
+0.30 | m=2 | nC=8 | unknowns 14 != circle roots 8: skipped (not a square vertex)  c0=(-0.53340821 - 6.8973063e-16j)
+0.35 | m=2 | nC=8 | unknowns 14 != circle roots 8: skipped (not a square vertex)  c0=(-0.49796174 - 4.7829596e-16j)
+0.40 | m=2 | nC=8 | unknowns 14 != circle roots 8: skipped (not a square vertex)  c0=(-0.46224682 + 2.5838303e-16j)
+0.45 | m=2 | nC=8 | unknowns 14 != circle roots 8: skipped (not a square vertex)  c0=(-0.4261832 + 5.8968836e-16j)
+0.50 | m=2 | nC=8 | unknowns 14 != circle roots 8: skipped (not a square vertex)  c0=(-0.38971193 - 3.5145485e-16j)
+0.55 | m=2 | nC=8 | unknowns 14 != circle roots 8: skipped (not a square vertex)  c0=(-0.35278457 - 1.8050332e-16j)
+0.60 | m=2 | nC=8 | unknowns 14 != circle roots 8: skipped (not a square vertex)  c0=(-0.31535238 + 6.9991058e-16j)
+0.65 | m=3 | nC=6 | unknowns 12 != circle roots 6: skipped (not a square vertex)  c0=(-0.24238474 - 0.24044189j)
+0.70 | m=3 | nC=6 | unknowns 12 != circle roots 6: skipped (not a square vertex)  c0=(-0.22178525 + 0.11751936j)
+0.75 | m=4 | nC=6 | unknowns 10 != circle roots 6: skipped (not a square vertex)  c0=(-0.17680557 - 1.6636161e-9j)
+0.80 | m=4 | nC=6 | unknowns 10 != circle roots 6: skipped (not a square vertex)  c0=(-0.14138691 + 1.723645e-7j)
+0.85 | m=6 | nC=6 | newton res=3.5e-36 (0.6s) | d=0.9545975696317237027808411 | c0=(-0.104597569632 - 3.28989707184e-40j) | singles=['(0.05048247154 + 0.5319748902j)', '(0.05048247154 - 0.5319748902j)'] | |z|=['1.0', '1.0', '1.0', '1.0', '1.0', '1.0', '0.90929641', '0.90929641'] | d_roundedroots=0.95294447
+0.90 | m=6 | nC=4 | unknowns 6 != circle roots 4: skipped (not a square vertex)  c0=(-0.068950371 - 1.0506972e-15j)

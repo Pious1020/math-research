@@ -1,0 +1,6 @@
+beta=0.060  argument closes from n=810
+beta=0.080  argument closes from n=579
+beta=0.100  argument closes from n=476
+beta=0.120  argument closes from n=2001
+beta=0.140  argument closes from n=None
+best over grid: n>=475 at beta=0.102

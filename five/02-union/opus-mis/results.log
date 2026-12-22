@@ -1,0 +1,110 @@
+n=1: {"stats": {"graphs": 1, "tight_withE": 1, "sum_num_abundant_withE": 1, "unique_abundant_withE": 1, "allIS_redundant_generators": 0}, "pattern": {"argmax_has_min_degree": 1, "argmax_has_max_MISinc": 1, "some_maxinc_vertex_abundant_withE": 1, "some_mindeg_vertex_abundant_withE": 1, "ALL_mindeg_vertices_abundant_withE": 1, "freq_order_consistent_with_MISinc": 1, "min_MIS_size<=2": 1}, "worst5": [[0.5, "@", 1, 1, 1, 0]], "worst_nontight5": [], "tight_withE_examples": ["@"], "n_tight": 1, "secs": 0.01}
+n=2: {"stats": {"graphs": 2, "tight_withE": 2, "sum_num_abundant_withE": 4, "allIS_redundant_generators": 1}, "pattern": {"argmax_has_min_degree": 2, "argmax_has_max_MISinc": 2, "some_maxinc_vertex_abundant_withE": 2, "some_mindeg_vertex_abundant_withE": 2, "ALL_mindeg_vertices_abundant_withE": 2, "freq_order_consistent_with_MISinc": 2, "min_MIS_size<=2": 2}, "worst5": [[0.5, "A?", 1, 1, 1, 0], [0.5, "A_", 2, 3, 2, 1]], "worst_nontight5": [], "tight_withE_examples": ["A?", "A_"], "n_tight": 2, "secs": 0.0}
+n=3: {"stats": {"graphs": 4, "tight_withE": 3, "sum_num_abundant_withE": 12, "allIS_redundant_generators": 7}, "pattern": {"argmax_has_min_degree": 4, "argmax_has_max_MISinc": 4, "some_maxinc_vertex_abundant_withE": 4, "some_mindeg_vertex_abundant_withE": 4, "ALL_mindeg_vertices_abundant_withE": 4, "freq_order_consistent_with_MISinc": 4, "min_MIS_size<=2": 3}, "worst5": [[0.5, "B?", 1, 1, 1, 0], [0.5, "BW", 2, 3, 2, 2], [0.5, "Bw", 3, 7, 4, 3], [0.75, "BO", 2, 3, 3, 1]], "worst_nontight5": [[0.75, "BO", 2, 3, 3, 1]], "tight_withE_examples": ["B?", "BW", "Bw"], "n_tight": 3, "secs": 0.0}
+n=4: {"stats": {"graphs": 11, "tight_withE": 5, "sum_num_abundant_withE": 42, "allIS_redundant_generators": 42}, "pattern": {"argmax_has_min_degree": 11, "argmax_has_max_MISinc": 11, "some_maxinc_vertex_abundant_withE": 11, "some_mindeg_vertex_abundant_withE": 11, "ALL_mindeg_vertices_abundant_withE": 11, "freq_order_consistent_with_MISinc": 11, "min_MIS_size<=2": 9}, "worst5": [[0.5, "C?", 1, 1, 1, 0], [0.5, "CF", 2, 3, 2, 3], [0.5, "C]", 2, 3, 2, 4], [0.5, "C^", 3, 7, 4, 5], [0.5, "C~", 4, 15, 8, 6]], "worst_nontight5": [[0.6, "CQ", 4, 9, 6, 2], [0.7142857142857143, "CU", 3, 6, 5, 3], [0.75, "CC", 2, 3, 3, 1], [0.75, "CE", 2, 3, 3, 2], [0.75, "CV", 3, 7, 6, 4]], "tight_withE_examples": ["C?", "CF", "C]", "C^", "C~"], "n_tight": 5, "secs": 0.0}
+n=5: {"stats": {"graphs": 34, "tight_withE": 7, "sum_num_abundant_withE": 154, "allIS_redundant_generators": 238}, "pattern": {"argmax_has_min_degree": 34, "argmax_has_max_MISinc": 34, "some_maxinc_vertex_abundant_withE": 34, "some_mindeg_vertex_abundant_withE": 34, "ALL_mindeg_vertices_abundant_withE": 34, "freq_order_consistent_with_MISinc": 34, "min_MIS_size<=2": 27}, "worst5": [[0.5, "D??", 1, 1, 1, 0], [0.5, "D?{", 2, 3, 2, 4], [0.5, "DFw", 2, 3, 2, 6], [0.5, "DF{", 3, 7, 4, 7], [0.5, "D]{", 3, 7, 4, 8]], "worst_nontight5": [[0.5882352941176471, "DUW", 5, 16, 10, 5], [0.6, "DCW", 4, 9, 6, 3], [0.6, "DQ{", 5, 19, 12, 6], [0.6363636363636364, "DQg", 6, 21, 14, 4], [0.6363636363636364, "DQo", 4, 10, 7, 4]], "tight_withE_examples": ["D??", "D?{", "DFw", "DF{", "D]{", "D^{", "D~{"], "n_tight": 7, "secs": 0.01}
+n=6: {"stats": {"graphs": 156, "tight_withE": 11, "sum_num_abundant_withE": 785, "allIS_redundant_generators": 1741}, "pattern": {"argmax_has_min_degree": 156, "argmax_has_max_MISinc": 156, "some_maxinc_vertex_abundant_withE": 156, "some_mindeg_vertex_abundant_withE": 156, "ALL_mindeg_vertices_abundant_withE": 156, "freq_order_consistent_with_MISinc": 156, "min_MIS_size<=2": 124}, "worst5": [[0.5, "E???", 1, 1, 1, 0], [0.5, "E?Bw", 2, 3, 2, 5], [0.5, "E?~o", 2, 3, 2, 8], [0.5, "E?~w", 3, 7, 4, 9], [0.5, "EFz_", 2, 3, 2, 9]], "worst_nontight5": [[0.56, "EQhO", 9, 49, 28, 6], [0.5862068965517241, "EUxo", 6, 28, 17, 9], [0.5882352941176471, "ECxo", 5, 16, 10, 7], [0.5882352941176471, "EUZw", 6, 33, 20, 10], [0.6, "E?`o", 4, 9, 6, 4]], "tight_withE_examples": ["E???", "E?Bw", "E?~o", "E?~w", "EFz_", "EFzw", "EF~w", "E]~o", "E]~w", "E^~w", "E~~w"], "n_tight": 11, "secs": 0.02}
+n=7: {"stats": {"graphs": 1044, "tight_withE": 15, "sum_num_abundant_withE": 5882, "allIS_redundant_generators": 17262}, "pattern": {"argmax_has_min_degree": 1006, "argmax_has_max_MISinc": 1042, "some_maxinc_vertex_abundant_withE": 1044, "some_mindeg_vertex_abundant_withE": 1043, "ALL_mindeg_vertices_abundant_withE": 1043, "freq_order_consistent_with_MISinc": 1032, "min_MIS_size<=2": 824}, "worst5": [[0.5, "F????", 1, 1, 1, 0], [0.5, "F??Fw", 2, 3, 2, 6], [0.5, "F?B~o", 2, 3, 2, 10], [0.5, "F?B~w", 3, 7, 4, 11], [0.5, "F?~v_", 2, 3, 2, 12]], "worst_nontight5": [[0.56, "FCdbG", 9, 49, 28, 8], [0.56, "FQhVw", 10, 99, 56, 12], [0.5660377358490566, "FQhTO", 12, 105, 60, 9], [0.5862068965517241, "FCzro", 6, 28, 17, 12], [0.5862068965517241, "FUxvw", 7, 57, 34, 15]], "tight_withE_examples": ["F????", "F??Fw", "F?B~o", "F?B~w", "F?~v_", "F?~vw", "F?~~w", "FFzfw", "FFz~o", "FFz~w", "FF~~w", "F]~vw"], "n_tight": 15, "secs": 0.19}
+n=8: {"stats": {"graphs": 12346, "tight_withE": 22, "sum_num_abundant_withE": 79016, "allIS_redundant_generators": 286080}, "pattern": {"argmax_has_min_degree": 11370, "argmax_has_max_MISinc": 12276, "some_maxinc_vertex_abundant_withE": 12346, "some_mindeg_vertex_abundant_withE": 12339, "ALL_mindeg_vertices_abundant_withE": 12313, "freq_order_consistent_with_MISinc": 11712, "min_MIS_size<=2": 9692}, "worst5": [[0.5, "G?????", 1, 1, 1, 0], [0.5, "G???F{", 2, 3, 2, 7], [0.5, "G??F~w", 2, 3, 2, 12], [0.5, "G??F~{", 3, 7, 4, 13], [0.5, "G?B~vo", 2, 3, 2, 15]], "worst_nontight5": [[0.5309734513274337, "GQhTQg", 16, 225, 120, 12], [0.5497630331753555, "GQhTUg", 15, 210, 116, 13], [0.5595238095238095, "GQyurg", 12, 167, 94, 16], [0.56, "G?aJbc", 9, 49, 28, 10], [0.56, "G?ouPg", 9, 49, 28, 10]], "tight_withE_examples": ["G?????", "G???F{", "G??F~w", "G??F~{", "G?B~vo", "G?B~v{", "G?B~~{", "G?~vf_", "G?~vf{", "G?~v~w", "G?~v~{", "G?~~~{"], "n_tight": 22, "secs": 3.52}
+exhaustive done in 3.8s
+struct n=9 path                     nmis=   12 |F|=    72 maxf=    57 r_noE=0.7917 r_withE=0.7808
+struct n=9 cycle                    nmis=   12 |F|=    97 maxf=    65 r_noE=0.6701 r_withE=0.6633
+struct n=9 co-cycle                 nmis=    9 |F|=   157 maxf=    93 r_noE=0.5924 r_withE=0.5886
+struct n=9 complete                 nmis=    9 |F|=   511 maxf=   256 r_noE=0.5010 r_withE=0.5000
+struct n=9 empty                    nmis=    1 |F|=     1 maxf=     1 r_noE=1.0000 r_withE=0.5000
+struct n=9 star                     nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=9 disjoint_triangles       nmis=   27 |F|=   343 maxf=   196 r_noE=0.5714 r_withE=0.5698
+struct n=9 K_{3,3,..}               nmis=    3 |F|=     7 maxf=     4 r_noE=0.5714 r_withE=0.5000
+struct n=9 K_{h,n-h}                nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=9 crown/K_{h,h}-matching   nmis=   12 |F|=    72 maxf=    57 r_noE=0.7917 r_withE=0.7808
+struct n=9 wheel                    nmis=   11 |F|=   127 maxf=    82 r_noE=0.6457 r_withE=0.6406
+struct n=10 path                     nmis=   16 |F|=   121 maxf=    94 r_noE=0.7769 r_withE=0.7705
+struct n=10 cycle                    nmis=   17 |F|=   158 maxf=   104 r_noE=0.6582 r_withE=0.6541
+struct n=10 co-cycle                 nmis=   10 |F|=   276 maxf=   163 r_noE=0.5906 r_withE=0.5884
+struct n=10 complete                 nmis=   10 |F|=  1023 maxf=   512 r_noE=0.5005 r_withE=0.5000
+struct n=10 empty                    nmis=    1 |F|=     1 maxf=     1 r_noE=1.0000 r_withE=0.5000
+struct n=10 star                     nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=10 cocktail                 nmis=    5 |F|=    31 maxf=    16 r_noE=0.5161 r_withE=0.5000
+struct n=10 matching                 nmis=   32 |F|=   243 maxf=   162 r_noE=0.6667 r_withE=0.6639
+struct n=10 K_{h,n-h}                nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=10 crown/K_{h,h}-matching   nmis=    7 |F|=    93 maxf=    62 r_noE=0.6667 r_withE=0.6596
+struct n=10 wheel                    nmis=   13 |F|=   195 maxf=   130 r_noE=0.6667 r_withE=0.6633
+struct n=11 path                     nmis=   21 |F|=   199 maxf=   156 r_noE=0.7839 r_withE=0.7800
+struct n=11 cycle                    nmis=   22 |F|=   276 maxf=   183 r_noE=0.6630 r_withE=0.6606
+struct n=11 co-cycle                 nmis=   11 |F|=   485 maxf=   286 r_noE=0.5897 r_withE=0.5885
+struct n=11 complete                 nmis=   11 |F|=  2047 maxf=  1024 r_noE=0.5002 r_withE=0.5000
+struct n=11 empty                    nmis=    1 |F|=     1 maxf=     1 r_noE=1.0000 r_withE=0.5000
+struct n=11 star                     nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=11 K_{h,n-h}                nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=11 crown/K_{h,h}-matching   nmis=   21 |F|=   199 maxf=   156 r_noE=0.7839 r_withE=0.7800
+struct n=11 wheel                    nmis=   18 |F|=   317 maxf=   208 r_noE=0.6562 r_withE=0.6541
+struct n=12 path                     nmis=   28 |F|=   334 maxf=   262 r_noE=0.7844 r_withE=0.7821
+struct n=12 cycle                    nmis=   29 |F|=   457 maxf=   304 r_noE=0.6652 r_withE=0.6638
+struct n=12 co-cycle                 nmis=   12 |F|=   852 maxf=   502 r_noE=0.5892 r_withE=0.5885
+struct n=12 complete                 nmis=   12 |F|=  4095 maxf=  2048 r_noE=0.5001 r_withE=0.5000
+struct n=12 empty                    nmis=    1 |F|=     1 maxf=     1 r_noE=1.0000 r_withE=0.5000
+struct n=12 star                     nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=12 cocktail                 nmis=    6 |F|=    63 maxf=    32 r_noE=0.5079 r_withE=0.5000
+struct n=12 matching                 nmis=   64 |F|=   729 maxf=   486 r_noE=0.6667 r_withE=0.6658
+struct n=12 disjoint_triangles       nmis=   81 |F|=  2401 maxf=  1372 r_noE=0.5714 r_withE=0.5712
+struct n=12 K_{3,3,..}               nmis=    4 |F|=    15 maxf=     8 r_noE=0.5333 r_withE=0.5000
+struct n=12 K_{h,n-h}                nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=12 crown/K_{h,h}-matching   nmis=    8 |F|=   189 maxf=   126 r_noE=0.6667 r_withE=0.6632
+struct n=12 wheel                    nmis=   23 |F|=   553 maxf=   366 r_noE=0.6618 r_withE=0.6606
+struct n=13 path                     nmis=   37 |F|=   555 maxf=   434 r_noE=0.7820 r_withE=0.7806
+struct n=13 cycle                    nmis=   39 |F|=   755 maxf=   500 r_noE=0.6623 r_withE=0.6614
+struct n=13 co-cycle                 nmis=   13 |F|=  1496 maxf=   881 r_noE=0.5889 r_withE=0.5885
+struct n=13 complete                 nmis=   13 |F|=  8191 maxf=  4096 r_noE=0.5001 r_withE=0.5000
+struct n=13 empty                    nmis=    1 |F|=     1 maxf=     1 r_noE=1.0000 r_withE=0.5000
+struct n=13 star                     nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=13 K_{h,n-h}                nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=13 crown/K_{h,h}-matching   nmis=   37 |F|=   555 maxf=   434 r_noE=0.7820 r_withE=0.7806
+struct n=13 wheel                    nmis=   30 |F|=   915 maxf=   608 r_noE=0.6645 r_withE=0.6638
+struct n=14 path                     nmis=   49 |F|=   924 maxf=   725 r_noE=0.7846 r_withE=0.7838
+struct n=14 cycle                    nmis=   51 |F|=  1270 maxf=   844 r_noE=0.6646 r_withE=0.6640
+struct n=14 co-cycle                 nmis=   14 |F|=  2626 maxf=  1546 r_noE=0.5887 r_withE=0.5885
+struct n=14 complete                 nmis=   14 |F|= 16383 maxf=  8192 r_noE=0.5000 r_withE=0.5000
+struct n=14 empty                    nmis=    1 |F|=     1 maxf=     1 r_noE=1.0000 r_withE=0.5000
+struct n=14 star                     nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=14 cocktail                 nmis=    7 |F|=   127 maxf=    64 r_noE=0.5039 r_withE=0.5000
+struct n=14 matching                 nmis=  128 |F|=  2187 maxf=  1458 r_noE=0.6667 r_withE=0.6664
+struct n=14 K_{h,n-h}                nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=14 crown/K_{h,h}-matching   nmis=    9 |F|=   381 maxf=   254 r_noE=0.6667 r_withE=0.6649
+struct n=14 wheel                    nmis=   40 |F|=  1511 maxf=  1000 r_noE=0.6618 r_withE=0.6614
+struct n=15 path                     nmis=   65 |F|=  1542 maxf=  1208 r_noE=0.7834 r_withE=0.7829
+struct n=15 cycle                    nmis=   68 |F|=  2122 maxf=  1409 r_noE=0.6640 r_withE=0.6637
+struct n=15 co-cycle                 nmis=   15 |F|=  4609 maxf=  2713 r_noE=0.5886 r_withE=0.5885
+struct n=15 complete                 nmis=   15 |F|= 32767 maxf= 16384 r_noE=0.5000 r_withE=0.5000
+struct n=15 empty                    nmis=    1 |F|=     1 maxf=     1 r_noE=1.0000 r_withE=0.5000
+struct n=15 star                     nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=15 disjoint_triangles       nmis=  243 |F|= 16807 maxf=  9604 r_noE=0.5714 r_withE=0.5714
+struct n=15 K_{3,3,..}               nmis=    5 |F|=    31 maxf=    16 r_noE=0.5161 r_withE=0.5000
+struct n=15 K_{h,n-h}                nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=15 crown/K_{h,h}-matching   nmis=   65 |F|=  1542 maxf=  1208 r_noE=0.7834 r_withE=0.7829
+struct n=15 wheel                    nmis=   52 |F|=  2541 maxf=  1688 r_noE=0.6643 r_withE=0.6640
+struct n=16 path                     nmis=   86 |F|=  2566 maxf=  2011 r_noE=0.7837 r_withE=0.7834
+struct n=16 cycle                    nmis=   90 |F|=  3519 maxf=  2336 r_noE=0.6638 r_withE=0.6636
+struct n=16 co-cycle                 nmis=   16 |F|=  8089 maxf=  4761 r_noE=0.5886 r_withE=0.5885
+struct n=16 complete                 nmis=   16 |F|= 65535 maxf= 32768 r_noE=0.5000 r_withE=0.5000
+struct n=16 empty                    nmis=    1 |F|=     1 maxf=     1 r_noE=1.0000 r_withE=0.5000
+struct n=16 star                     nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=16 cocktail                 nmis=    8 |F|=   255 maxf=   128 r_noE=0.5020 r_withE=0.5000
+struct n=16 matching                 nmis=  256 |F|=  6561 maxf=  4374 r_noE=0.6667 r_withE=0.6666
+struct n=16 K_{h,n-h}                nmis=    2 |F|=     3 maxf=     2 r_noE=0.6667 r_withE=0.5000
+struct n=16 crown/K_{h,h}-matching   nmis=   10 |F|=   765 maxf=   510 r_noE=0.6667 r_withE=0.6658
+struct n=16 wheel                    nmis=   69 |F|=  4245 maxf=  2818 r_noE=0.6638 r_withE=0.6637
+random n=9: samples=50633 fails_withE=0 fails_noE=0 min r_withE=0.50000 at ('H~~~~~~', 9, 511, 256)
+random n=10: samples=50226 fails_withE=0 fails_noE=0 min r_withE=0.50000 at ('I~~~~~~~w', 10, 1023, 512)
+random n=11: samples=50282 fails_withE=0 fails_noE=0 min r_withE=0.50000 at ('J~~~~~~}~~_', 10, 1023, 512)
+random n=12: samples=50690 fails_withE=0 fails_noE=0 min r_withE=0.50000 at ('K}~~~|~n~~~~', 9, 511, 256)
+random n=13: samples=50143 fails_withE=0 fails_noE=0 min r_withE=0.50000 at ('L~~~~~~~~~~~~~', 13, 8191, 4096)
+random n=14: samples=50670 fails_withE=0 fails_noE=0 min r_withE=0.50000 at ('M~~~~~~~~~~~~~~~_', 14, 16383, 8192)
+random n=15: samples=50311 fails_withE=0 fails_noE=0 min r_withE=0.50000 at ('N~~~~~~~|~~~~z~~~~w', 13, 8191, 4096)
+random n=16: samples=50572 fails_withE=0 fails_noE=0 min r_withE=0.50000 at ('O~v~~~~~~~^~~~~n~~~~~', 13, 8191, 4096)
+hillclimb n=9: runs=133 best=[(0.5309734513274337, 0.5333333333333333, 'HKXccdk', 16, 225, 120), (0.5309734513274337, 0.5333333333333333, 'HQU_tHY', 16, 225, 120), (0.5309734513274337, 0.5333333333333333, 'H`NEH_x', 16, 225, 120)]
+hillclimb n=10: runs=163 best=[(0.5, 0.5009784735812133, 'I~~~~~~zw', 9, 511, 256), (0.5155925155925156, 0.5161290322580645, 'IQhQlQhT_', 25, 961, 496), (0.5155925155925156, 0.5161290322580645, 'IwwOgkVy?', 25, 961, 496)]
+hillclimb n=11: runs=117 best=[(0.5318051575931232, 0.5321100917431193, 'JTxVQjiTTi_', 25, 1744, 928), (0.5371428571428571, 0.5374841168996188, 'JJqmrf]jTi_', 22, 1574, 846), (0.5371428571428571, 0.5374841168996188, 'Jhqtzi]qZq_', 22, 1574, 846)]
+hillclimb n=12: runs=118 best=[(0.5217867909016168, 0.5219298245614035, 'KewvVVZL@geb', 31, 3648, 1904), (0.5280373831775701, 0.528191644756062, 'K}Gj^`msO|rj', 28, 3423, 1808), (0.5305780508237923, 0.5307262569832403, 'Kkc}pzYwhyKj', 29, 3580, 1900)]
+hillclimb n=13: runs=124 best=[(0.5402230483271375, 0.5403033908387864, 'Lfv]za}GxJkZYV', 31, 6724, 3633), (0.5431906614785992, 0.5432752179327521, 'L]^fKuXV|NLrmY', 29, 6424, 3490), (0.5436779932915269, 0.543757292882147, 'LJa}UVrnEVMe^L', 32, 6856, 3728)]
+hillclimb n=14: runs=116 best=[(0.54742950673313, 0.5474702380952381, 'MmI[~m]fzYND{vZJ?', 34, 13440, 7358), (0.5492705191947184, 0.5493152918161069, 'Mn_n^fr|@^RbvDJb_', 32, 12268, 6739), (0.5508693120372681, 0.5509151414309484, 'M`]~Xxxv}Mulwz}h_', 30, 12020, 6622)]
+total 420.0s

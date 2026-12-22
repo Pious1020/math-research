@@ -1,0 +1,1 @@
+m=13 total=2496144 normal=3228 nonnormal_with_two=2492916 EXCEPTIONS(non-normal, nu=1)=0 violations(normal but nu>=2)=0

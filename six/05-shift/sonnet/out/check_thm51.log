@@ -1,0 +1,11 @@
+poly identities OK: n+1 = 6 f3 f4 ; sigma(N)=12(f3+1)(f4+1)=2(f1+1)(f2+1)=2 sigma(n)
+TMAX=3000000 : #T=579 ; first t in T: [13, 2173, 2963, 3773, 4003, 4783, 6643, 9053]
+sigma(n_t+1)=2 sigma(n_t) independently verified for first 200 members: failures=0
+S ~= 15.37475 (primes<2e6)
+T<=100000: actual 47 ; BH prediction S*int = 195.8 ; ratio 0.240
+T<=1000000: actual 261 ; BH prediction S*int = 680.3 ; ratio 0.384
+T<=3000000: actual 579 ; BH prediction S*int = 1386.2 ; ratio 0.418
+python3 -I scripts/check_thm51.py 3000000  0.80s user 0.04s system 99% cpu 0.846 total
+refined BH (integrand prod 1/log f_i(t)) T<=100000: predicted 48.6, actual 47, ratio 0.967
+refined BH (integrand prod 1/log f_i(t)) T<=1000000: predicted 251.6, actual 261, ratio 1.038
+refined BH (integrand prod 1/log f_i(t)) T<=3000000: predicted 572.1, actual 579, ratio 1.012

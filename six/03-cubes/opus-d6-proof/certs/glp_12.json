@@ -1,0 +1,1 @@
+{"P": 12, "classes": [1, 2, 3, 4, 6, 12], "rows": [{"type": "diag", "data": 1, "rhs": "1", "y": "24/13"}, {"type": "diag", "data": 6, "rhs": "1", "y": "4/13"}, {"type": "diag", "data": 12, "rhs": "1", "y": "1/13"}], "bound": "29/13"}

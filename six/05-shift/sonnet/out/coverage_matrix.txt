@@ -1,0 +1,10 @@
+Legend per (k,h): F = four-prime Dickson/H-family found (identity+admissibility verified, explicit hits verified)
+                  S = sieve found a solution with n>1000 (n<=3.999e9, h<=64);  B = both;  . = neither
+
+h:    1234567890123456789012345678901234567890123456789012345678901234
+k=1:  SBSBSBSBSBSBSBSBSBSBBBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSB   (family cells 33/64)
+k=2:  BBBBBBBBBBBBBBBBBBBBBBBFBBBBBBBBBBB.BBBBBBBBBBB.BBBBBBBBBBB.BBBB   (family cells 61/64)
+k=3:  BFB.BFB.B.B.B.B.B.B.BFB.B.BFB.B.BFB.BFB.B.B..FB.B.B.B.B.BBB.BB..   (family cells 39/64)
+k=4:  BF..F.B...B.B...B.B...B.B...B.B..F..B...B.B..FB.B...B.F..FB.BF..   (family cells 25/64)
+k=5:  F...F.....F.F...F.F...F.....F.F.....F...F.F...F.....F.....F.F...   (family cells 16/64)
+k=6:  F...............F.....F.....F.F.....F...F.F...F.....F.....F.F...   (family cells 12/64)

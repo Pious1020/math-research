@@ -1,0 +1,3 @@
+'GraphUnions.neighborhoods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphUnions.half_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphUnions.independent' depends on axioms: [propext, Classical.choice, Quot.sound]

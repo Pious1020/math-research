@@ -1,0 +1,36 @@
+sec4 t=2 poor-pair pq                         edges=129799  PASS
+sec4 t=3 poor-pair pq                         edges=129800  PASS
+sec4 t=2 poor-pair p                          edges=129799  PASS
+sec4 t=3 poor-pair p                          edges=129800  PASS
+sec4 t=2 poor-pair q                          edges=129799  PASS
+sec4 t=3 poor-pair q                          edges=129800  PASS
+sec4 t=2 poor-pair none                       edges=129799  PASS
+sec4 t=3 poor-pair none                       edges=129800  PASS
+sec4 t=10 poor pair pq                        edges=129807  PASS
+sec4 t=40 poor pair pq                        edges=129875  PASS
+sec5 d=2 e=2 i=0 common=0 star=False          edges=129799  PASS
+sec5 d=2 e=2 i=0 common=1 star=False          edges=129799  PASS
+sec5 d=3 e=3 i=0 common=0 star=True           edges=129799  PASS
+sec5 d=10 e=10 i=0 common=0 star=True         edges=129799  PASS
+sec5 d=10 e=12 i=0 common=1 star=False        edges=129799  PASS
+sec5 d=10 e=12 i=0 common=2 star=False        edges=129799  PASS
+sec5 d=3 e=3 i=1 common=0 star=False          edges=129799  PASS
+sec5 d=3 e=40 i=1 common=0 star=False         edges=129799  PASS
+sec5 d=60 e=3 i=1 common=1 star=False         edges=129799  PASS
+sec5 d=120 e=120 i=0 common=0 star=True       edges=129799  PASS
+sec5 d=120 e=120 i=1 common=0 star=False      edges=129799  PASS
+sec6 b=2 a=W none_missing                     edges=129799  PASS
+sec6 b=2 a=Jgood none_missing                 edges=129799  PASS
+sec6 b=3 a=W miss_J_to_a                      edges=129799  PASS
+sec6 b=3 a=Jbad miss_Jbad                     edges=129799  PASS
+sec6 b=3 a=Jgood none_missing                 edges=129800  PASS
+sec6 b=4 a=Jbad miss_Jbad                     edges=129799  PASS
+sec6 b=7 a=Jbad miss_Jbad                     edges=129799  PASS
+sec6 b=7 a=W miss_J_to_a                      edges=129799  PASS
+sec6 b=5 a=W miss_q_poor                      edges=129799  PASS
+sec6 b=5 a=Jgood miss_W_to_P                  edges=129799  PASS
+sec6 b=100 a=W miss_J_to_a                    edges=129799  PASS
+sec6 b=100 a=Jbad miss_Jbad                   edges=129799  PASS
+sec6 b=126 a=W miss_W_to_P                    edges=129799  PASS
+sec6 b=3 a=W miss_W_to_P                      edges=129799  PASS
+ALL PASS

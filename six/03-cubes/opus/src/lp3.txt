@@ -1,0 +1,5 @@
+N=24 d=4 N/d=6 tau*(cubes)=5.2258 [exact 162/31 valid=True]  tau*(cubes+diag)=6.5714 [exact 46/7 valid=True]
+N=36 d=4 N/d=9 tau*(cubes)=7.8000 [exact 39/5 valid=True]  tau*(cubes+diag)=10.0000 [exact 10 valid=True]
+N=48 d=4 N/d=12 tau*(cubes)=9.9429 [exact 348/35 valid=True]  tau*(cubes+diag)=12.7647 [exact 217/17 valid=True]
+N=30 d=5 N/d=6 tau*(cubes)=5.4783 [exact 126/23 valid=True]  tau*(cubes+diag)=7.0000 [exact 7 valid=True]
+N=40 d=5 N/d=8 tau*(cubes)=6.8439 [exact 1184/173 valid=True]  tau*(cubes+diag)=7.8333 [exact 47/6 valid=True]

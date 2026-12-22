@@ -1,0 +1,3 @@
+n=8 graphs=386 reducible=237 lifted-bad=0
+n=9 graphs=3210 reducible=1781 lifted-bad=0
+n=10 graphs=34548 reducible=17467 lifted-bad=0

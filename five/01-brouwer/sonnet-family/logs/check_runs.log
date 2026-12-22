@@ -1,0 +1,7 @@
+files scanned: 198
+n=11: nonthreshold strict records 660; min(deficit - f(n-2)) = -3.20e-14; records at f(n-2): 462 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 45 of 64 possible
+n=12: nonthreshold strict records 726; min(deficit - f(n-2)) = -5.33e-14; records at f(n-2): 522 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 71 of 128 possible
+n=13: nonthreshold strict records 792; min(deficit - f(n-2)) = -4.97e-14; records at f(n-2): 538 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 102 of 256 possible
+n=14: nonthreshold strict records 858; min(deficit - f(n-2)) = -3.73e-14; records at f(n-2): 562 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 150 of 512 possible
+n=15: nonthreshold strict records 924; min(deficit - f(n-2)) = -4.62e-14; records at f(n-2): 608 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 180 of 1024 possible
+n=16: nonthreshold strict records 990; min(deficit - f(n-2)) = -4.80e-14; records at f(n-2): 658 (all gadget graphs G(H), H threshold, k=c+2); distinct (H,k) classes hit 226 of 2048 possible

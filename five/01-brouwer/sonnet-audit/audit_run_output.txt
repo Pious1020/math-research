@@ -1,0 +1,17 @@
+[   0.0s] T1 encoding: search.bits vs independent encode/decode
+  graphs checked 512
+[   0.0s] T2 threshold: peeling vs forbidden-induced-subgraph
+  graphs 39607 (threshold 4467), disagreements 0
+[   1.6s] T5 saved runs/*.json: decode, recompute (scipy + mpmath 50 digits), look for near-zero oddities
+  records recomputed 243
+  exact-zero (|gap|<1e-20 mp) NON-threshold best records: 0
+  near-zero strict (gap in (-1e-4,0)) or noise-level best records: 0
+[   3.2s] T4 determinism and counterexample path
+  forced-positive raises RuntimeError (graph only in exception, nothing written to disk): (8, 2, '0xae04e98', np.float64(3.22203539507273))
+[   3.2s] T3 exhaustive truth (n<=7 labeled) vs search.run winners
+  n=4 exhaustive done 0.0s
+  n=5 exhaustive done 0.0s
+  n=6 exhaustive done 0.1s
+  n=7 exhaustive done 14.3s
+  comparisons 66, search misses vs exhaustive 0
+[  19.5s] DONE failures: 0

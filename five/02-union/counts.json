@@ -1,0 +1,2772 @@
+{
+  "1": {
+    "closed": {
+      "graphs": 1,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 1,
+      "max_equal_half": 1,
+      "graph_any_equal_half": 1,
+      "vertices_equal_half": 1,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      },
+      "most_noempty": {
+        "fraction": "1",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 1,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 1,
+      "max_equal_half": 1,
+      "graph_any_equal_half": 1,
+      "vertices_equal_half": 1,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      },
+      "most_noempty": {
+        "fraction": "1",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "@",
+        "N": [
+          1
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 1,
+      "vertex_tests": 1,
+      "half_iff_clique_component_failures": 0,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 2,
+      "frequency": 1
+    }
+  },
+  "2": {
+    "closed": {
+      "graphs": 2,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 2,
+      "max_equal_half": 2,
+      "graph_any_equal_half": 2,
+      "vertices_equal_half": 4,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 2,
+        "g6": "A?",
+        "N": [
+          1,
+          2
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 2,
+        "g6": "A?",
+        "N": [
+          1,
+          2
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2
+        ]
+      },
+      "most_noempty": {
+        "fraction": "2/3",
+        "graphs": 1,
+        "g6": "A?",
+        "N": [
+          1,
+          2
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "A_",
+        "N": [
+          3,
+          3
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 2,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 2,
+      "max_equal_half": 2,
+      "graph_any_equal_half": 2,
+      "vertices_equal_half": 4,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 2,
+        "g6": "A?",
+        "N": [
+          1,
+          2
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 2,
+        "g6": "A?",
+        "N": [
+          1,
+          2
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1
+        ]
+      },
+      "most_noempty": {
+        "fraction": "2/3",
+        "graphs": 1,
+        "g6": "A_",
+        "N": [
+          3,
+          3
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "A_",
+        "N": [
+          3,
+          3
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 2,
+      "vertex_tests": 4,
+      "half_iff_clique_component_failures": 0,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 4,
+      "frequency": 2
+    }
+  },
+  "3": {
+    "closed": {
+      "graphs": 4,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 3,
+      "max_equal_half": 3,
+      "graph_any_equal_half": 4,
+      "vertices_equal_half": 11,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 3,
+        "g6": "B?",
+        "N": [
+          1,
+          2,
+          4
+        ],
+        "family_size": 8,
+        "frequencies": [
+          4,
+          4,
+          4
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 4,
+        "g6": "B?",
+        "N": [
+          1,
+          2,
+          4
+        ],
+        "family_size": 8,
+        "frequencies": [
+          4,
+          4,
+          4
+        ]
+      },
+      "most_noempty": {
+        "fraction": "4/7",
+        "graphs": 1,
+        "g6": "B?",
+        "N": [
+          1,
+          2,
+          4
+        ],
+        "family_size": 8,
+        "frequencies": [
+          4,
+          4,
+          4
+        ]
+      },
+      "noncluster": {
+        "fraction": "3/4",
+        "graphs": 1,
+        "g6": "BW",
+        "N": [
+          5,
+          6,
+          7
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          3
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "Bw",
+        "N": [
+          7,
+          7,
+          7
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "3/4",
+        "graphs": 1,
+        "g6": "BW",
+        "N": [
+          5,
+          6,
+          7
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          3
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 4,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 3,
+      "max_equal_half": 3,
+      "graph_any_equal_half": 4,
+      "vertices_equal_half": 11,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 3,
+        "g6": "B?",
+        "N": [
+          1,
+          2,
+          4
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 4,
+        "g6": "B?",
+        "N": [
+          1,
+          2,
+          4
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1
+        ]
+      },
+      "most_noempty": {
+        "fraction": "4/7",
+        "graphs": 1,
+        "g6": "Bw",
+        "N": [
+          7,
+          7,
+          7
+        ],
+        "family_size": 8,
+        "frequencies": [
+          4,
+          4,
+          4
+        ]
+      },
+      "noncluster": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "BW",
+        "N": [
+          5,
+          6,
+          7
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 2,
+        "g6": "BW",
+        "N": [
+          5,
+          6,
+          7
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "BW",
+        "N": [
+          5,
+          6,
+          7
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 3,
+      "vertex_tests": 12,
+      "half_iff_clique_component_failures": 2,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 8,
+      "frequency": 4
+    }
+  },
+  "4": {
+    "closed": {
+      "graphs": 11,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 5,
+      "max_equal_half": 5,
+      "graph_any_equal_half": 10,
+      "vertices_equal_half": 33,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 5,
+        "g6": "C?",
+        "N": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "family_size": 16,
+        "frequencies": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 10,
+        "g6": "C?",
+        "N": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "family_size": 16,
+        "frequencies": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "most_noempty": {
+        "fraction": "8/15",
+        "graphs": 1,
+        "g6": "C?",
+        "N": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "family_size": 16,
+        "frequencies": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "noncluster": {
+        "fraction": "2/3",
+        "graphs": 2,
+        "g6": "CU",
+        "N": [
+          13,
+          10,
+          5,
+          11
+        ],
+        "family_size": 6,
+        "frequencies": [
+          4,
+          3,
+          3,
+          4
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "C~",
+        "N": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "2/3",
+        "graphs": 2,
+        "g6": "CU",
+        "N": [
+          13,
+          10,
+          5,
+          11
+        ],
+        "family_size": 6,
+        "frequencies": [
+          4,
+          3,
+          3,
+          4
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 11,
+      "counterexamples": 0,
+      "graph_any_below_half": 1,
+      "all_equal_half": 5,
+      "max_equal_half": 5,
+      "graph_any_equal_half": 9,
+      "vertices_equal_half": 31,
+      "vertices_below_half": 2,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 5,
+        "g6": "C?",
+        "N": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "least": {
+        "fraction": "3/7",
+        "graphs": 1,
+        "g6": "CU",
+        "N": [
+          13,
+          10,
+          5,
+          11
+        ],
+        "family_size": 7,
+        "frequencies": [
+          3,
+          5,
+          5,
+          3
+        ]
+      },
+      "most_noempty": {
+        "fraction": "8/15",
+        "graphs": 1,
+        "g6": "C~",
+        "N": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "family_size": 16,
+        "frequencies": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "noncluster": {
+        "fraction": "1/2",
+        "graphs": 3,
+        "g6": "CF",
+        "N": [
+          9,
+          10,
+          12,
+          15
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 4,
+        "g6": "CF",
+        "N": [
+          9,
+          10,
+          12,
+          15
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 2,
+        "g6": "CF",
+        "N": [
+          9,
+          10,
+          12,
+          15
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 5,
+      "vertex_tests": 44,
+      "half_iff_clique_component_failures": 12,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 16,
+      "frequency": 8
+    }
+  },
+  "5": {
+    "closed": {
+      "graphs": 34,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 7,
+      "max_equal_half": 7,
+      "graph_any_equal_half": 30,
+      "vertices_equal_half": 102,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 7,
+        "g6": "D??",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "family_size": 32,
+        "frequencies": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 30,
+        "g6": "D??",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "family_size": 32,
+        "frequencies": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "most_noempty": {
+        "fraction": "16/31",
+        "graphs": 1,
+        "g6": "D??",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "family_size": 32,
+        "frequencies": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "noncluster": {
+        "fraction": "2/3",
+        "graphs": 6,
+        "g6": "DCo",
+        "N": [
+          25,
+          18,
+          4,
+          9,
+          19
+        ],
+        "family_size": 12,
+        "frequencies": [
+          8,
+          6,
+          6,
+          6,
+          8
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "D~{",
+        "N": [
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "2/3",
+        "graphs": 1,
+        "g6": "DUW",
+        "N": [
+          13,
+          26,
+          21,
+          11,
+          22
+        ],
+        "family_size": 12,
+        "frequencies": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 34,
+      "counterexamples": 0,
+      "graph_any_below_half": 8,
+      "all_equal_half": 7,
+      "max_equal_half": 7,
+      "graph_any_equal_half": 23,
+      "vertices_equal_half": 86,
+      "vertices_below_half": 16,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 7,
+        "g6": "D??",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "least": {
+        "fraction": "4/11",
+        "graphs": 1,
+        "g6": "DQo",
+        "N": [
+          21,
+          26,
+          5,
+          10,
+          19
+        ],
+        "family_size": 11,
+        "frequencies": [
+          7,
+          7,
+          7,
+          7,
+          4
+        ]
+      },
+      "most_noempty": {
+        "fraction": "16/31",
+        "graphs": 1,
+        "g6": "D~{",
+        "N": [
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "family_size": 32,
+        "frequencies": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "noncluster": {
+        "fraction": "1/2",
+        "graphs": 5,
+        "g6": "D?{",
+        "N": [
+          17,
+          18,
+          20,
+          24,
+          31
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 6,
+        "g6": "D?{",
+        "N": [
+          17,
+          18,
+          20,
+          24,
+          31
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 3,
+        "g6": "D?{",
+        "N": [
+          17,
+          18,
+          20,
+          24,
+          31
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 7,
+      "vertex_tests": 170,
+      "half_iff_clique_component_failures": 58,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 32,
+      "frequency": 16
+    }
+  },
+  "6": {
+    "closed": {
+      "graphs": 156,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 11,
+      "max_equal_half": 11,
+      "graph_any_equal_half": 132,
+      "vertices_equal_half": 419,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 11,
+        "g6": "E???",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "family_size": 64,
+        "frequencies": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 132,
+        "g6": "E???",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "family_size": 64,
+        "frequencies": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ]
+      },
+      "most_noempty": {
+        "fraction": "32/63",
+        "graphs": 1,
+        "g6": "E???",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "family_size": 64,
+        "frequencies": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ]
+      },
+      "noncluster": {
+        "fraction": "13/20",
+        "graphs": 1,
+        "g6": "EEh_",
+        "N": [
+          25,
+          42,
+          52,
+          11,
+          21,
+          38
+        ],
+        "family_size": 20,
+        "frequencies": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "E~~w",
+        "N": [
+          63,
+          63,
+          63,
+          63,
+          63,
+          63
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "13/20",
+        "graphs": 1,
+        "g6": "EEh_",
+        "N": [
+          25,
+          42,
+          52,
+          11,
+          21,
+          38
+        ],
+        "family_size": 20,
+        "frequencies": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 156,
+      "counterexamples": 0,
+      "graph_any_below_half": 72,
+      "all_equal_half": 11,
+      "max_equal_half": 11,
+      "graph_any_equal_half": 75,
+      "vertices_equal_half": 274,
+      "vertices_below_half": 151,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 11,
+        "g6": "E???",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "least": {
+        "fraction": "6/19",
+        "graphs": 1,
+        "g6": "EEjo",
+        "N": [
+          57,
+          42,
+          52,
+          43,
+          21,
+          47
+        ],
+        "family_size": 19,
+        "frequencies": [
+          6,
+          12,
+          11,
+          12,
+          15,
+          8
+        ]
+      },
+      "most_noempty": {
+        "fraction": "32/63",
+        "graphs": 1,
+        "g6": "E~~w",
+        "N": [
+          63,
+          63,
+          63,
+          63,
+          63,
+          63
+        ],
+        "family_size": 64,
+        "frequencies": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ]
+      },
+      "noncluster": {
+        "fraction": "1/2",
+        "graphs": 9,
+        "g6": "E?Bw",
+        "N": [
+          33,
+          34,
+          36,
+          40,
+          48,
+          63
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 10,
+        "g6": "E?Bw",
+        "N": [
+          33,
+          34,
+          36,
+          40,
+          48,
+          63
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 5,
+        "g6": "E?Bw",
+        "N": [
+          33,
+          34,
+          36,
+          40,
+          48,
+          63
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 11,
+      "vertex_tests": 936,
+      "half_iff_clique_component_failures": 304,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 64,
+      "frequency": 32
+    }
+  },
+  "7": {
+    "closed": {
+      "graphs": 1044,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 15,
+      "max_equal_half": 15,
+      "graph_any_equal_half": 853,
+      "vertices_equal_half": 2327,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 15,
+        "g6": "F????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "family_size": 128,
+        "frequencies": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 853,
+        "g6": "F????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "family_size": 128,
+        "frequencies": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ]
+      },
+      "most_noempty": {
+        "fraction": "64/127",
+        "graphs": 1,
+        "g6": "F????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "family_size": 128,
+        "frequencies": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ]
+      },
+      "noncluster": {
+        "fraction": "19/30",
+        "graphs": 1,
+        "g6": "FCp`_",
+        "N": [
+          25,
+          50,
+          100,
+          73,
+          19,
+          38,
+          76
+        ],
+        "family_size": 30,
+        "frequencies": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "F~~~w",
+        "N": [
+          127,
+          127,
+          127,
+          127,
+          127,
+          127,
+          127
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "19/30",
+        "graphs": 1,
+        "g6": "FCp`_",
+        "N": [
+          25,
+          50,
+          100,
+          73,
+          19,
+          38,
+          76
+        ],
+        "family_size": 30,
+        "frequencies": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 1044,
+      "counterexamples": 0,
+      "graph_any_below_half": 688,
+      "all_equal_half": 15,
+      "max_equal_half": 15,
+      "graph_any_equal_half": 367,
+      "vertices_equal_half": 1056,
+      "vertices_below_half": 1426,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 15,
+        "g6": "F????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "least": {
+        "fraction": "1/4",
+        "graphs": 1,
+        "g6": "FCOf?",
+        "N": [
+          73,
+          82,
+          100,
+          9,
+          18,
+          36,
+          71
+        ],
+        "family_size": 32,
+        "frequencies": [
+          21,
+          21,
+          21,
+          22,
+          22,
+          22,
+          8
+        ]
+      },
+      "most_noempty": {
+        "fraction": "64/127",
+        "graphs": 1,
+        "g6": "F~~~w",
+        "N": [
+          127,
+          127,
+          127,
+          127,
+          127,
+          127,
+          127
+        ],
+        "family_size": 128,
+        "frequencies": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ]
+      },
+      "noncluster": {
+        "fraction": "1/2",
+        "graphs": 13,
+        "g6": "F??Fw",
+        "N": [
+          65,
+          66,
+          68,
+          72,
+          80,
+          96,
+          127
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 14,
+        "g6": "F??Fw",
+        "N": [
+          65,
+          66,
+          68,
+          72,
+          80,
+          96,
+          127
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 7,
+        "g6": "F??Fw",
+        "N": [
+          65,
+          66,
+          68,
+          72,
+          80,
+          96,
+          127
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 15,
+      "vertex_tests": 7308,
+      "half_iff_clique_component_failures": 1965,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 128,
+      "frequency": 64
+    }
+  },
+  "8": {
+    "closed": {
+      "graphs": 12346,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 22,
+      "max_equal_half": 22,
+      "graph_any_equal_half": 9251,
+      "vertices_equal_half": 21033,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 22,
+        "g6": "G?????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "family_size": 256,
+        "frequencies": [
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 9251,
+        "g6": "G?????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "family_size": 256,
+        "frequencies": [
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128
+        ]
+      },
+      "most_noempty": {
+        "fraction": "128/255",
+        "graphs": 1,
+        "g6": "G?????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "family_size": 256,
+        "frequencies": [
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128
+        ]
+      },
+      "noncluster": {
+        "fraction": "29/46",
+        "graphs": 1,
+        "g6": "G?qa`_",
+        "N": [
+          49,
+          82,
+          164,
+          200,
+          19,
+          37,
+          74,
+          140
+        ],
+        "family_size": 46,
+        "frequencies": [
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "G~~~~{",
+        "N": [
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "29/46",
+        "graphs": 1,
+        "g6": "G?qa`_",
+        "N": [
+          49,
+          82,
+          164,
+          200,
+          19,
+          37,
+          74,
+          140
+        ],
+        "family_size": 46,
+        "frequencies": [
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 12346,
+      "counterexamples": 0,
+      "graph_any_below_half": 9694,
+      "all_equal_half": 22,
+      "max_equal_half": 22,
+      "graph_any_equal_half": 3145,
+      "vertices_equal_half": 6250,
+      "vertices_below_half": 19752,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 22,
+        "g6": "G?????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "least": {
+        "fraction": "10/47",
+        "graphs": 1,
+        "g6": "GCOfC{",
+        "N": [
+          201,
+          82,
+          100,
+          137,
+          146,
+          164,
+          199,
+          249
+        ],
+        "family_size": 47,
+        "frequencies": [
+          30,
+          36,
+          36,
+          32,
+          30,
+          30,
+          10,
+          15
+        ]
+      },
+      "most_noempty": {
+        "fraction": "128/255",
+        "graphs": 1,
+        "g6": "G~~~~{",
+        "N": [
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "family_size": 256,
+        "frequencies": [
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128
+        ]
+      },
+      "noncluster": {
+        "fraction": "1/2",
+        "graphs": 20,
+        "g6": "G???F{",
+        "N": [
+          129,
+          130,
+          132,
+          136,
+          144,
+          160,
+          192,
+          255
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 21,
+        "g6": "G???F{",
+        "N": [
+          129,
+          130,
+          132,
+          136,
+          144,
+          160,
+          192,
+          255
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 10,
+        "g6": "G???F{",
+        "N": [
+          129,
+          130,
+          132,
+          136,
+          144,
+          160,
+          192,
+          255
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 22,
+      "vertex_tests": 98768,
+      "half_iff_clique_component_failures": 19237,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 256,
+      "frequency": 128
+    }
+  },
+  "9": {
+    "closed": {
+      "graphs": 274668,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 30,
+      "max_equal_half": 30,
+      "graph_any_equal_half": 179460,
+      "vertices_equal_half": 338366,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 30,
+        "g6": "H??????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "family_size": 512,
+        "frequencies": [
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 179460,
+        "g6": "H??????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "family_size": 512,
+        "frequencies": [
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256
+        ]
+      },
+      "most_noempty": {
+        "fraction": "256/511",
+        "graphs": 1,
+        "g6": "H??????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "family_size": 512,
+        "frequencies": [
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256
+        ]
+      },
+      "noncluster": {
+        "fraction": "29/46",
+        "graphs": 2,
+        "g6": "H?BDA_o",
+        "N": [
+          97,
+          162,
+          324,
+          392,
+          16,
+          35,
+          69,
+          138,
+          268
+        ],
+        "family_size": 92,
+        "frequencies": [
+          58,
+          58,
+          58,
+          58,
+          46,
+          58,
+          58,
+          58,
+          58
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "H~~~~~~",
+        "N": [
+          511,
+          511,
+          511,
+          511,
+          511,
+          511,
+          511,
+          511,
+          511
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "47/74",
+        "graphs": 1,
+        "g6": "H?bB@_W",
+        "N": [
+          49,
+          98,
+          196,
+          392,
+          273,
+          35,
+          70,
+          140,
+          280
+        ],
+        "family_size": 74,
+        "frequencies": [
+          47,
+          47,
+          47,
+          47,
+          47,
+          47,
+          47,
+          47,
+          47
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 274668,
+      "counterexamples": 0,
+      "graph_any_below_half": 234606,
+      "all_equal_half": 30,
+      "max_equal_half": 30,
+      "graph_any_equal_half": 49236,
+      "vertices_equal_half": 71893,
+      "vertices_below_half": 477402,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 30,
+        "g6": "H??????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "least": {
+        "fraction": "16/93",
+        "graphs": 1,
+        "g6": "H?`@?bo",
+        "N": [
+          273,
+          290,
+          324,
+          392,
+          17,
+          34,
+          68,
+          136,
+          271
+        ],
+        "family_size": 93,
+        "frequencies": [
+          61,
+          61,
+          61,
+          61,
+          65,
+          65,
+          65,
+          65,
+          16
+        ]
+      },
+      "most_noempty": {
+        "fraction": "256/511",
+        "graphs": 1,
+        "g6": "H~~~~~~",
+        "N": [
+          511,
+          511,
+          511,
+          511,
+          511,
+          511,
+          511,
+          511,
+          511
+        ],
+        "family_size": 512,
+        "frequencies": [
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256,
+          256
+        ]
+      },
+      "noncluster": {
+        "fraction": "1/2",
+        "graphs": 28,
+        "g6": "H????B~",
+        "N": [
+          257,
+          258,
+          260,
+          264,
+          272,
+          288,
+          320,
+          384,
+          511
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 29,
+        "g6": "H????B~",
+        "N": [
+          257,
+          258,
+          260,
+          264,
+          272,
+          288,
+          320,
+          384,
+          511
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 14,
+        "g6": "H????B~",
+        "N": [
+          257,
+          258,
+          260,
+          264,
+          272,
+          288,
+          320,
+          384,
+          511
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 30,
+      "vertex_tests": 2472012,
+      "half_iff_clique_component_failures": 321868,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 512,
+      "frequency": 256
+    }
+  },
+  "10": {
+    "closed": {
+      "graphs": 12005168,
+      "counterexamples": 0,
+      "graph_any_below_half": 0,
+      "all_equal_half": 42,
+      "max_equal_half": 42,
+      "graph_any_equal_half": 6443169,
+      "vertices_equal_half": 10317042,
+      "vertices_below_half": 0,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 42,
+        "g6": "I????????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512
+        ],
+        "family_size": 1024,
+        "frequencies": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ]
+      },
+      "least": {
+        "fraction": "1/2",
+        "graphs": 6443169,
+        "g6": "I????????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512
+        ],
+        "family_size": 1024,
+        "frequencies": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ]
+      },
+      "most_noempty": {
+        "fraction": "512/1023",
+        "graphs": 1,
+        "g6": "I????????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512
+        ],
+        "family_size": 1024,
+        "frequencies": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ]
+      },
+      "noncluster": {
+        "fraction": "29/46",
+        "graphs": 8,
+        "g6": "I??ED@OK?",
+        "N": [
+          193,
+          322,
+          644,
+          776,
+          16,
+          32,
+          67,
+          133,
+          266,
+          524
+        ],
+        "family_size": 184,
+        "frequencies": [
+          116,
+          116,
+          116,
+          116,
+          92,
+          92,
+          116,
+          116,
+          116,
+          116
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 1,
+        "g6": "I~~~~~~~w",
+        "N": [
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "39/61",
+        "graphs": 1,
+        "g6": "I?BDA_gE?",
+        "N": [
+          97,
+          162,
+          324,
+          648,
+          784,
+          35,
+          69,
+          138,
+          276,
+          536
+        ],
+        "family_size": 122,
+        "frequencies": [
+          78,
+          78,
+          78,
+          78,
+          78,
+          78,
+          78,
+          78,
+          78,
+          78
+        ]
+      }
+    },
+    "maximal": {
+      "graphs": 12005168,
+      "counterexamples": 0,
+      "graph_any_below_half": 10684027,
+      "all_equal_half": 42,
+      "max_equal_half": 42,
+      "graph_any_equal_half": 1385603,
+      "vertices_equal_half": 1711422,
+      "vertices_below_half": 22348475,
+      "most": {
+        "fraction": "1/2",
+        "graphs": 42,
+        "g6": "I????????",
+        "N": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512
+        ],
+        "family_size": 2,
+        "frequencies": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "least": {
+        "fraction": "4/29",
+        "graphs": 1,
+        "g6": "I??FCrSjG",
+        "N": [
+          961,
+          322,
+          580,
+          392,
+          656,
+          800,
+          71,
+          153,
+          811,
+          821
+        ],
+        "family_size": 116,
+        "frequencies": [
+          16,
+          68,
+          68,
+          68,
+          68,
+          72,
+          87,
+          87,
+          79,
+          79
+        ]
+      },
+      "most_noempty": {
+        "fraction": "512/1023",
+        "graphs": 1,
+        "g6": "I~~~~~~~w",
+        "N": [
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023,
+          1023
+        ],
+        "family_size": 1024,
+        "frequencies": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ]
+      },
+      "noncluster": {
+        "fraction": "1/2",
+        "graphs": 40,
+        "g6": "I??????~w",
+        "N": [
+          513,
+          514,
+          516,
+          520,
+          528,
+          544,
+          576,
+          640,
+          768,
+          1023
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected": {
+        "fraction": "1/2",
+        "graphs": 41,
+        "g6": "I??????~w",
+        "N": [
+          513,
+          514,
+          516,
+          520,
+          528,
+          544,
+          576,
+          640,
+          768,
+          1023
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "connected_distinct": {
+        "fraction": "1/2",
+        "graphs": 19,
+        "g6": "I??????~w",
+        "N": [
+          513,
+          514,
+          516,
+          520,
+          528,
+          544,
+          576,
+          640,
+          768,
+          1023
+        ],
+        "family_size": 4,
+        "frequencies": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "checks": {
+      "clusters": 42,
+      "vertex_tests": 120051680,
+      "half_iff_clique_component_failures": 9999639,
+      "half_iff_simplicial_failures": 0,
+      "max_half_iff_cluster_failures": 0
+    },
+    "all_independent": {
+      "family_size": 1024,
+      "frequency": 512
+    }
+  }
+}

@@ -1,0 +1,37 @@
+Stage 1 broad search | workers=2 | n_sym=24 | n_free=24 | seed=20261219 | n_a=35
+a= 0.000000 | best d=0.7598356857 | 1-d=2.4016e-01 | (1-d)/(1-a)=0.24016 | max_r=0.999999999999 | pool=8 | free         | poly_trinomial           | 5.6s
+a= 0.200000 | best d=0.8040327009 | 1-d=1.9597e-01 | (1-d)/(1-a)=0.24496 | max_r=0.999999999991 | pool=8 | circ_sym_4p  | crit_disk_sym            | 7.6s
+a= 0.400000 | best d=0.8622468245 | 1-d=1.3775e-01 | (1-d)/(1-a)=0.22959 | max_r=0.999999999991 | pool=8 | circ_sym_4p  | poly_sym_perturb         | 5.9s
+a= 0.500000 | best d=0.8897119290 | 1-d=1.1029e-01 | (1-d)/(1-a)=0.22058 | max_r=0.999999999991 | pool=8 | circ_free    | poly_double_neg1         | 7.0s
+a= 0.600000 | best d=0.9153523809 | 1-d=8.4648e-02 | (1-d)/(1-a)=0.21162 | max_r=0.999999999991 | pool=8 | circ_free    | poly_asym_perturb        | 8.7s
+a= 0.650000 | best d=0.9242093023 | 1-d=7.5791e-02 | (1-d)/(1-a)=0.21654 | max_r=0.999999999991 | pool=8 | circ_free    | poly_asym_perturb        | 8.4s
+a= 0.700000 | best d=0.9292480481 | 1-d=7.0752e-02 | (1-d)/(1-a)=0.23584 | max_r=0.999999999990 | pool=8 | circ_sym_4p  | crit_lune_sym            | 16.0s
+a= 0.750000 | best d=0.9268115703 | 1-d=7.3188e-02 | (1-d)/(1-a)=0.29275 | max_r=0.999999999990 | pool=8 | sym_4r_2p    | poly_half_arc            | 14.6s
+a= 0.780000 | best d=0.9355524965 | 1-d=6.4448e-02 | (1-d)/(1-a)=0.29294 | max_r=0.999999999991 | pool=8 | circ_free    | poly_asym_perturb        | 15.9s
+a= 0.800000 | best d=0.9414028616 | 1-d=5.8597e-02 | (1-d)/(1-a)=0.29299 | max_r=0.999999999990 | pool=8 | circ_free    | poly_double_neg1         | 15.3s
+a= 0.820000 | best d=0.9472665658 | 1-d=5.2733e-02 | (1-d)/(1-a)=0.29296 | max_r=0.999999999990 | pool=8 | polar_sym_4p | poly_trinomial           | 15.8s
+a= 0.840000 | best d=0.9531391599 | 1-d=4.6861e-02 | (1-d)/(1-a)=0.29288 | max_r=0.999999999990 | pool=8 | sym_4r_2p    | poly_half_arc            | 18.7s
+a= 0.860000 | best d=0.9587429078 | 1-d=4.1257e-02 | (1-d)/(1-a)=0.29469 | max_r=1.000000000343 | pool=8 | circ_free    | poly_minus1              | 5.8s
+a= 0.880000 | best d=0.9637595599 | 1-d=3.6240e-02 | (1-d)/(1-a)=0.30200 | max_r=0.999999999991 | pool=8 | circ_free    | poly_double_neg1         | 5.6s
+a= 0.900000 | best d=0.9689503706 | 1-d=3.1050e-02 | (1-d)/(1-a)=0.31050 | max_r=0.999999999995 | pool=8 | circ_free    | poly_plus1               | 7.0s
+a= 0.910000 | best d=0.9716258832 | 1-d=2.8374e-02 | (1-d)/(1-a)=0.31527 | max_r=0.999999999999 | pool=8 | circ_sym_4p  | scale_g0.75              | 7.7s
+a= 0.920000 | best d=0.9743646191 | 1-d=2.5635e-02 | (1-d)/(1-a)=0.32044 | max_r=0.999999999992 | pool=8 | circ_free    | poly_asym_perturb        | 7.7s
+a= 0.930000 | best d=0.9771754238 | 1-d=2.2825e-02 | (1-d)/(1-a)=0.32607 | max_r=0.999999999994 | pool=8 | circ_free    | poly_plus1               | 9.1s
+a= 0.940000 | best d=0.9800685799 | 1-d=1.9931e-02 | (1-d)/(1-a)=0.33219 | max_r=1.000000000015 | pool=8 | circ_sym_4p  | scale_g0.75              | 9.2s
+a= 0.950000 | best d=0.9830915495 | 1-d=1.6908e-02 | (1-d)/(1-a)=0.33817 | max_r=0.999999999992 | pool=8 | circ_free    | poly_minus1              | 9.1s
+a= 0.960000 | best d=0.9863871148 | 1-d=1.3613e-02 | (1-d)/(1-a)=0.34032 | max_r=0.999999999992 | pool=8 | circ_free    | poly_z_pow_plus_c        | 10.9s
+a= 0.970000 | best d=0.9896516194 | 1-d=1.0348e-02 | (1-d)/(1-a)=0.34495 | max_r=0.999999999993 | pool=8 | circ_free    | poly_asym_perturb        | 10.2s
+a= 0.975000 | best d=0.9912978398 | 1-d=8.7022e-03 | (1-d)/(1-a)=0.34809 | max_r=0.999999999990 | pool=8 | circ_free    | poly_asym_perturb        | 9.3s
+a= 0.980000 | best d=0.9929916147 | 1-d=7.0084e-03 | (1-d)/(1-a)=0.35042 | max_r=0.999999999991 | pool=8 | polar_free   | poly_phase               | 11.9s
+a= 0.985000 | best d=0.9947174351 | 1-d=5.2826e-03 | (1-d)/(1-a)=0.35217 | max_r=0.999999999991 | pool=8 | circ_free    | poly_asym_perturb        | 12.3s
+a= 0.990000 | best d=0.9964645734 | 1-d=3.5354e-03 | (1-d)/(1-a)=0.35354 | max_r=0.999999999992 | pool=8 | circ_sym_4p  | scale_g0.5               | 17.3s
+a= 0.992000 | best d=0.9971695468 | 1-d=2.8305e-03 | (1-d)/(1-a)=0.35381 | max_r=0.999999999992 | pool=8 | circ_sym_4p  | scale_g0.85              | 18.9s
+a= 0.995000 | best d=0.9982290330 | 1-d=1.7710e-03 | (1-d)/(1-a)=0.35419 | max_r=0.999999999991 | pool=8 | circ_sym_4p  | scale_g1.0               | 27.3s
+a= 0.997000 | best d=0.9989366642 | 1-d=1.0633e-03 | (1-d)/(1-a)=0.35445 | max_r=0.999999999991 | pool=8 | circ_sym_4p  | scale_g0.85              | 31.2s
+a= 0.998000 | best d=0.9992908611 | 1-d=7.0914e-04 | (1-d)/(1-a)=0.35457 | max_r=0.999999999990 | pool=8 | circ_sym_4p  | scale_g0.85              | 30.8s
+a= 0.999000 | best d=0.9996453075 | 1-d=3.5469e-04 | (1-d)/(1-a)=0.35469 | max_r=0.999999999990 | pool=8 | circ_sym_4p  | scale_g1.0               | 23.5s
+a= 0.999900 | best d=0.9999645198 | 1-d=3.5480e-05 | (1-d)/(1-a)=0.35480 | max_r=0.999999999990 | pool=8 | sym_6r_1p    | poly_half_arc            | 7.6s
+a= 0.999500 | best d=0.9998226232 | 1-d=1.7738e-04 | (1-d)/(1-a)=0.35475 | max_r=0.999999999990 | pool=8 | sym_6r_1p    | poly_plus1               | 13.6s
+a= 0.999990 | best d=0.9999964519 | 1-d=3.5481e-06 | (1-d)/(1-a)=0.35481 | max_r=0.999999999990 | pool=8 | sym_2r_3p    | poly_double_neg1         | 6.7s
+a= 0.999999 | best d=0.9999996452 | 1-d=3.5482e-07 | (1-d)/(1-a)=0.35482 | max_r=0.999999999991 | pool=8 | sym_6r_1p    | poly_half_arc            | 5.9s
+Stage 1 complete in 220.5s

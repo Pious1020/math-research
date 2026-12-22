@@ -1,0 +1,5 @@
+universe 430 primes 1321 items
+1,1 infeasible  52.2
+2,1 ok ['1', '1'] 0.0
+3,1 infeasible  53.7
+4,1 ok ['1', '1'] 0.0

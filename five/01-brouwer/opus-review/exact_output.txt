@@ -1,0 +1,21 @@
+4 charpoly ok gap2+delta = 0
+5 charpoly ok gap2+delta = 0
+6 charpoly ok gap2+delta = 0
+7 charpoly ok gap2+delta = 0
+8 charpoly ok gap2+delta = 0
+9 charpoly ok gap2+delta = 0
+10 charpoly ok gap2+delta = 0
+11 charpoly ok gap2+delta = 0
+12 charpoly ok gap2+delta = 0
+13 charpoly ok gap2+delta = 0
+14 charpoly ok gap2+delta = 0
+15 charpoly ok gap2+delta = 0
+16 charpoly ok gap2+delta = 0
+17 charpoly ok gap2+delta = 0
+18 charpoly ok gap2+delta = 0
+19 charpoly ok gap2+delta = 0
+20 charpoly ok gap2+delta = 0
+u eq: 0  v eq: 0
+tr Z* at t=1: d - sqrt(d**2 - 4)/2 - sqrt(d**2 + 4)/2
+delta(d) series at d=oo: 10/d**7 + 2/d**3 + O(d**(-8), (d, oo))
+alpha,beta >= 0 spot checks ok

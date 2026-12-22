@@ -1,0 +1,24 @@
+exhaustive n=2 n=2 maxres=0 nonmono=0 id_err=0 kbound=0 slack_err=0 colsum=1 ncross=0 lb=9 eq=0 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0 re_neg=0 sameS1=0 union=0 blockviol=-9
+exhaustive n=3 n=8 maxres=0 nonmono=0 id_err=0 kbound=0 slack_err=0 colsum=1 ncross=0 lb=9 eq=0 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.49 re_neg=0 sameS1=0 union=0 blockviol=-9
+exhaustive n=4 n=32 maxres=2.22e-16 nonmono=0 id_err=6.86e-09 kbound=1.78e-15 slack_err=6.86e-09 colsum=1 ncross=2 lb=-6.86e-09 eq=2 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.753 re_neg=0 sameS1=0 union=3.55e-15 blockviol=2.5e-16
+exhaustive n=5 n=160 maxres=2.22e-16 nonmono=1 id_err=9.91e-09 kbound=6.39e-09 slack_err=9.91e-09 colsum=1 ncross=36 lb=1.67e-16 eq=12 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.802 re_neg=0 sameS1=3.55e-15 union=1.02e-14 blockviol=1.11e-16
+exhaustive n=6 n=1088 maxres=4.44e-16 nonmono=30 id_err=1.22e-08 kbound=1.14e-08 slack_err=1.22e-08 colsum=1 ncross=502 lb=6.94e-18 eq=60 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.824 re_neg=0 sameS1=1.6e-14 union=6.04e-14 blockviol=1.94e-16
+exhaustive n=7 n=10368 maxres=6.66e-16 nonmono=203 id_err=1.76e-08 kbound=1.42e-08 slack_err=1.76e-08 colsum=1 ncross=7200 lb=-2.36e-16 eq=328 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0 re_neg=0 sameS1=0 union=0 blockviol=-9
+random n=8 n=250 maxres=4.44e-16 nonmono=2 id_err=1.32e-08 kbound=6.2e-09 slack_err=1.32e-08 colsum=1 ncross=211 lb=3.85e-16 eq=6 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.804 re_neg=0 sameS1=1.14e-13 union=7.39e-13 blockviol=1.67e-16
+random n=9 n=250 maxres=4.44e-16 nonmono=0 id_err=8.96e-09 kbound=1.63e-14 slack_err=8.96e-09 colsum=1 ncross=224 lb=0.00345 eq=0 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.824 re_neg=0 sameS1=1.19e-12 union=6.71e-12 blockviol=-5.69e-06
+random n=10 n=250 maxres=4.44e-16 nonmono=3 id_err=6.86e-09 kbound=7.46e-10 slack_err=6.86e-09 colsum=1 ncross=230 lb=1.72e-16 eq=1 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.802 re_neg=0 sameS1=2.05e-12 union=2.82e-11 blockviol=1.56e-16
+random n=11 n=250 maxres=4.44e-16 nonmono=0 id_err=1.02e-08 kbound=4.96e-09 slack_err=1.02e-08 colsum=1 ncross=233 lb=-7.42e-16 eq=1 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.78 re_neg=0 sameS1=7.28e-12 union=3.06e-10 blockviol=2.89e-16
+random n=12 n=250 maxres=6.66e-16 nonmono=0 id_err=4.44e-14 kbound=4.35e-14 slack_err=4.51e-14 colsum=1 ncross=242 lb=-7.72e-16 eq=1 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.743 re_neg=0 sameS1=3.64e-11 union=1.57e-09 blockviol=-0.000154
+random n=13 n=250 maxres=6.66e-16 nonmono=1 id_err=4.96e-09 kbound=4.96e-09 slack_err=4.96e-09 colsum=1 ncross=242 lb=0.00124 eq=0 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.813 re_neg=0 sameS1=1.02e-10 union=1.21e-08 blockviol=-5.08e-07
+random n=14 n=250 maxres=6.66e-16 nonmono=0 id_err=5.68e-14 kbound=6.05e-14 slack_err=4.8e-14 colsum=1 ncross=244 lb=0.00232 eq=0 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.8 re_neg=0 sameS1=7.86e-10 union=7.08e-08 blockviol=-5.29e-05
+random n=15 n=250 maxres=8.88e-16 nonmono=0 id_err=6.75e-14 kbound=6.48e-14 slack_err=6.52e-14 colsum=1 ncross=243 lb=0.00368 eq=0 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.82 re_neg=0 sameS1=4.89e-09 union=1.58e-06 blockviol=-3.89e-05
+random n=16 n=250 maxres=4.44e-16 nonmono=1 id_err=9.12e-09 kbound=8.12e-14 slack_err=9.12e-09 colsum=1 ncross=240 lb=0.000182 eq=0 thr_tcx=0 p4mismatch=0 invariant_fail=0 compl=0.822 re_neg=0 sameS1=7.45e-09 union=1.08e-05 blockviol=-1.44e-07
+witness n=11 tr(CX)=0.002745577657495315 delta(9)=0.002745577657496057 res=2.2e-16
+bull n=4 tr(CX)-delta=-6.86e-09 gap2+delta=-1.11e-15
+bull n=10 tr(CX)-delta=1.73e-16 gap2+delta=-3.55e-15
+bull n=16 tr(CX)-delta=-1.40e-16 gap2+delta=5.33e-15
+bull n=22 tr(CX)-delta=1.33e-15 gap2+delta=0.00e+00
+bull n=28 tr(CX)-delta=-6.04e-16 gap2+delta=-7.11e-15
+bull n=34 tr(CX)-delta=2.33e-15 gap2+delta=0.00e+00
+bull n=40 tr(CX)-delta=-5.03e-15 gap2+delta=2.84e-14
+seconds 7.7

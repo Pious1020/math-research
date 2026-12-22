@@ -1,0 +1,10 @@
+OEIS 6257358072052700 https://oeis.org/search?q=6%2C2%2C5%2C7%2C3%2C5%2C8%2C0%2C7%2C2%2C0%2C5%2C2%2C7%2C0%2C0&fmt=json -> [(93601, "Decimal expansion of constant in Kac's formula.")]
+OEIS 2967285625927851 https://oeis.org/search?q=2%2C9%2C6%2C7%2C2%2C8%2C5%2C6%2C2%2C5%2C9%2C2%2C7%2C8%2C5%2C1&fmt=json -> null
+OEIS 2784825463588523 https://oeis.org/search?q=2%2C7%2C8%2C4%2C8%2C2%2C5%2C4%2C6%2C3%2C5%2C8%2C8%2C5%2C2%2C3&fmt=json -> null
+0.29672856259278514733 algebraic degree <=8 PSLQ result None
+0.29672856259278514733 pi times value with fixed basis PSLQ result None
+0.29672856259278514733 value with fixed basis PSLQ result None
+-0.27848254635885230716 algebraic degree <=8 PSLQ result None
+-0.27848254635885230716 pi times value with fixed basis PSLQ result None
+-0.27848254635885230716 value with fixed basis PSLQ result None
+Cross-test None

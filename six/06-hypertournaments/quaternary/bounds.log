@@ -1,0 +1,7 @@
+h, m (2, 11) terms 68919 maximum numerator, m, w, largest term (138752385549171, 11, 12, (138435661976076, (3, 2, 0, 0, 220, 0)))
+h, m (2, 12) terms 75443 maximum numerator, m, w, largest term (392272, 12, 13, (391197, (3, 2, 0, 0, 286, 0)))
+h, m (2, 'large') terms 16866 maximum numerator, m, w, largest term (226, 78, 79, (1, (3, 78, 2, 0, 3003, 0)))
+h, m (3, 11) terms 161065 maximum numerator, m, w, largest term (519138029, 11, 12, (512397503, (3, 7, 0, 2, 302, 0)))
+h, m (3, 12) terms 178497 maximum numerator, m, w, largest term (5042, 12, 79, (1, (4, 12, 3, 66, 1324574, 0)))
+h, m (3, 'large') terms 21680 maximum numerator, m, w, largest term (128486064, 13, 14, (32603876, (4, 4, 1, 0, 910, 0)))
+Denominator 281474976710656 covered triples (h,m,w) 4692 PASS

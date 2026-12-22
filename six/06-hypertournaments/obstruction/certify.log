@@ -1,0 +1,14 @@
+X59. Orbit size 720 min total ones 4 weight histogram with constant-0 base {4: 6, 6: 6}
+class 24 code 82 possible six-types 52 other allowed prohibitions [28, 42, 46, 50, 53, 56, 57, 58, 60, 61, 62, 64, 65, 66, 67]
+class 33 code 102 possible six-types 52 other allowed prohibitions [32, 43, 48, 51, 52, 54, 55, 59, 60, 61, 63, 64, 65, 66, 67]
+class 46 code 146 possible six-types 57 other allowed prohibitions [42, 50, 56, 58, 60, 61, 62, 65, 66, 67]
+class 48 code 149 possible six-types 57 other allowed prohibitions [43, 51, 54, 59, 60, 61, 63, 64, 66, 67]
+class 52 code 170 possible six-types 57 other allowed prohibitions [43, 48, 55, 60, 61, 63, 64, 65, 66, 67]
+class 53 code 173 possible six-types 57 other allowed prohibitions [46, 50, 57, 60, 61, 62, 64, 65, 66, 67]
+class 54 code 198 possible six-types 52 other allowed prohibitions [32, 33, 43, 48, 51, 52, 55, 59, 60, 61, 63, 64, 65, 66, 67]
+class 55 code 210 possible six-types 52 other allowed prohibitions [32, 33, 43, 48, 51, 52, 54, 59, 60, 61, 63, 64, 65, 66, 67]
+class 56 code 230 possible six-types 52 other allowed prohibitions [24, 28, 42, 46, 50, 53, 57, 58, 60, 61, 62, 64, 65, 66, 67]
+class 57 code 236 possible six-types 52 other allowed prohibitions [24, 28, 42, 46, 50, 53, 56, 58, 60, 61, 62, 64, 65, 66, 67]
+class 58 code 324 possible six-types 52 other allowed prohibitions [24, 28, 42, 46, 50, 53, 56, 57, 60, 61, 62, 64, 65, 66, 67]
+class 59 code 326 possible six-types 52 other allowed prohibitions [32, 33, 43, 48, 51, 52, 54, 55, 60, 61, 63, 64, 65, 66, 67]
+PASS

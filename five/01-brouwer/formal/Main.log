@@ -1,0 +1,3 @@
+'BrouwerIntegral.brouwer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerIntegral.brouwer_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerIntegral.projection_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

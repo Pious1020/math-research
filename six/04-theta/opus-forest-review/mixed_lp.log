@@ -1,0 +1,8 @@
+     (Z2)^5xZ3 n=    96 L= 4.56  mean logR=+0.0416  sd=0.1943  mean|logR|=0.1768  flip special: mean=+0.2756 sd=0.1394  flip generic: mean=+0.0235 sd=0.0664
+     (Z2)^7xZ3 n=   384 L= 5.95  mean logR=+0.0065  sd=0.1720  mean|logR|=0.1419  flip special: mean=+0.2498 sd=0.1028  flip generic: mean=+0.0133 sd=0.0386
+     (Z2)^9xZ3 n=  1536 L= 7.34  mean logR=+0.0495  sd=0.0421  mean|logR|=0.0563  flip special: mean=+0.1159 sd=0.0207  flip generic: mean=+0.0043 sd=0.0034
+          Z/96 n=    96 L= 4.56  mean logR=+0.0339  sd=0.2523  mean|logR|=0.1978  flip generic: mean=+0.0456 sd=0.0628
+         Z/384 n=   384 L= 5.95  mean logR=-0.0433  sd=0.0700  mean|logR|=0.0704  flip generic: mean=+0.0190 sd=0.0141
+        Z/1536 n=  1536 L= 7.34  mean logR=+0.0317  sd=0.0309  mean|logR|=0.0346  flip generic: mean=+0.0038 sd=0.0031
+        (Z2)^7 n=   128 L= 4.85  mean logR=+0.0568  sd=0.2516  mean|logR|=0.1955  flip generic: mean=+0.0041 sd=0.0111
+        (Z2)^9 n=   512 L= 6.24  mean logR=-0.0407  sd=0.0769  mean|logR|=0.0672  flip generic: mean=+0.0019 sd=0.0027

@@ -1,0 +1,14 @@
+242 a=0 1 states 122 0.0s
+241 a=1 1 states 122 0.0s
+240 a=2 2 states 240 0.0s
+239 a=3 1 states 472 0.0s
+238 a=4 7 states 1155 0.0s
+237 a=5 2 states 2939 0.0s
+236 a=6 11 states 8062 0.0s
+235 a=7 1107 states 22602 0.1s
+234 a=8 5270 states 66481 0.2s
+233 a=9 2876 states 196987 0.6s
+232 a=10 14911 states 601037 1.7s
+231 a=11 15742 states 1840692 5.5s
+230 a=12 40 states 5736829 17.9s
+229 a=13 263708246 states 17918948 55.4s

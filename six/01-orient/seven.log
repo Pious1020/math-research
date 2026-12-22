@@ -1,0 +1,4 @@
+PASS 2097152 labelled graphs, 1047613 bridgeless, 502 orbits
+by size {7: 1, 8: 6, 9: 29, 10: 62, 11: 89, 12: 97, 13: 82, 14: 59, 15: 38, 16: 20, 17: 10, 18: 5, 19: 2, 20: 1, 21: 1}
+diameter 3 threshold 14 oriented orbits 136
+diameter 4 threshold 11 oriented orbits 404

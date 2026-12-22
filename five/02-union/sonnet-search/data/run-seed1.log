@@ -1,0 +1,5 @@
+selftest {'engine_vs_brute': {'tested': 234, 'mismatches': 0}, 'closed_twin_invariance': {'tested': 60, 'failures': 0}, 'disjoint_product': {'tested': 40, 'failures': 0}}
+exhaustive {2: (0, 0), 3: (0, 3), 4: (0, 46), 5: (0, 890), 6: (0, 28781)}
+random phase graphs 1034151 t=197s
+hill runs 1683 {11: (64, 128), 12: (14, 28), 13: (30, 60), 14: (80, 160), 15: (847, 1694), 16: (305, 610)}
+done 330s graphs=1035834

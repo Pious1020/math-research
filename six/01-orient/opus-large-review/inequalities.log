@@ -1,0 +1,19 @@
+scanned n=13..3000
+failures at n>=512: none
+at n=512: term1 < 0.1980, term2 < 0.3274, sum < 0.5254
+least n0 such that inequality holds for all n0<=n<=NMAX:
+  A>0, 4n/A<28 (poor endpoints <=27)       281
+  2n/A<14 (matching loss)                  281
+  (5n/2)/A<18 (sec4 endpoints<=17)         181
+  (2) union bound <1                       480
+  9n/5-10 > n+18-6                         28
+  21n/20-6 > n+12                          361
+  n/4-1-1-n/10>0                           14
+  sec5 n^2 (3/4)^(n/2-2)<1                 62
+  sec6 n^2 (5/6)^(n/4-3)<1                 256
+  sec6 n+2-3b>n/4 (worst b)                13
+  sec6 b=2 tournament                      29
+  n+1 > 3n/4                               13
+  4n/A at 512,1e4,1e6,1e9: ['27.380', '26.702', '26.667', '26.667'] (limit 80/3)
+  2n/A at 512,1e4,1e6,1e9: ['13.690', '13.351', '13.334', '13.333'] (limit 40/3)
+  (5n/2)/A at 512,1e4,1e6,1e9: ['17.112', '16.689', '16.667', '16.667'] (limit 50/3)

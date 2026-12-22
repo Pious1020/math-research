@@ -1,0 +1,13 @@
+n=11 k=8 j=6 h=7 eH=21  def_G=0.0027455776575  D(n)=0.0027455776575  def_G-D=1.12e-59  def_H(j)=0.0  H tight=True
+    H degrees [6, 6, 6, 6, 6, 6, 6]  creation sequence (first->last) JJJJJJ  c(H)= 6 k=c+2 OK
+n=12 k=9 j=7 h=8 eH=28  def_G=0.00200100084086  D(n)=0.00200100084086  def_G-D=-9.96e-60  def_H(j)=-4.98e-60  H tight=True
+    H degrees [7, 7, 7, 7, 7, 7, 7, 7]  creation sequence (first->last) JJJJJJJ  c(H)= 7 k=c+2 OK
+n=13 k=9 j=7 h=9 eH=34  def_G=0.00150314305454  D(n)=0.00150314305454  def_G-D=-2.49e-60  def_H(j)=0.0  H tight=True
+    H degrees [8, 8, 8, 8, 8, 8, 7, 7, 6]  creation sequence (first->last) JIJJJJJJ  c(H)= 7 k=c+2 OK
+n=14 k=6 j=4 h=10 eH=25  def_G=0.00115768660216  D(n)=0.00115768660216  def_G-D=1.24e-59  def_H(j)=0.0  H tight=True
+    H degrees [9, 8, 8, 6, 4, 4, 4, 3, 3, 1]  creation sequence (first->last) IIJIIJJIJ  c(H)= 4 k=c+2 OK
+n=15 k=11 j=9 h=11 eH=51  def_G=0.000910491684483  D(n)=0.000910491684483  def_G-D=-3.73e-60  def_H(j)=1.99e-59  H tight=True
+    H degrees [10, 10, 10, 10, 10, 10, 9, 9, 9, 9, 6]  creation sequence (first->last) JJJIJJJJJJ  c(H)= 9 k=c+2 OK
+n=16 k=11 j=9 h=12 eH=54  def_G=0.000728957859016  D(n)=0.000728957859016  def_G-D=-1.99e-59  def_H(j)=9.96e-60  H tight=True
+    H degrees [11, 11, 11, 10, 10, 10, 9, 9, 9, 9, 6, 3]  creation sequence (first->last) JJJIJJJIJJJ  c(H)= 9 k=c+2 OK
+ALL SIX certified strict graphs are P4-gadget graphs G(H), H tight at j=k-2, deficit == D(n) to 1e-30

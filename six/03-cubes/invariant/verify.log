@@ -1,0 +1,5 @@
+506 local anchor checks
+721 six-tuples and 23 diagonals give 744 constraints
+common denominator 7776000 strict budget 4860000
+distinct branching states 42287 cached terminal prunings 7902
+No feasible hitting set below normalized cost 5/8. PASS

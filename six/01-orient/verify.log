@@ -1,0 +1,10 @@
+PASS n=7 d=3 m=14 graphs=59
+PASS n=7 d=4 m=11 graphs=89
+PASS n=8 d=3 m=19 graphs=386
+PASS n=8 d=4 m=15 graphs=1214
+PASS n=9 d=3 m=25 graphs=3210
+PASS n=9 d=4 m=20 graphs=25390
+PASS n=10 d=3 m=32 graphs=34548
+PASS n=10 d=4 m=26 graphs=803240
+PASS n=11 d=3 m=40 graphs=467472
+PASS n=12 d=3 m=49 graphs=7738587

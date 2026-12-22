@@ -1,0 +1,12 @@
+N=7 edges<=7
+total=146 satisfying-hypotheses=22 without-two-groups=0 mode=H2+H3
+N=8 edges<=9
+total=838 satisfying-hypotheses=55 without-two-groups=0 mode=H2+H3
+N=9 edges<=11
+total=6261 satisfying-hypotheses=152 without-two-groups=0 mode=H2+H3
+N=10 edges<=13
+total=61771 satisfying-hypotheses=580 without-two-groups=0 mode=H2+H3
+N=11 edges<=15
+total=780240 satisfying-hypotheses=4099 without-two-groups=0 mode=H2+H3
+N=12 edges<=17
+total=12232034 satisfying-hypotheses=67780 without-two-groups=0 mode=H2+H3

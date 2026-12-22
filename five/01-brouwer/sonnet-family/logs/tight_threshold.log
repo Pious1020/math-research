@@ -1,0 +1,8 @@
+threshold graphs h=2..12: 4094 creation sequences; D_j=0 iff j=c=omega-1; recursions I/J OK
+h=2: tight (H,j) over all degree-sorted labeled graphs: 2; nonthreshold tight: 0  [0.0s]
+h=3: tight (H,j) over all degree-sorted labeled graphs: 4; nonthreshold tight: 0  [0.0s]
+h=4: tight (H,j) over all degree-sorted labeled graphs: 8; nonthreshold tight: 0  [0.0s]
+h=5: tight (H,j) over all degree-sorted labeled graphs: 16; nonthreshold tight: 0  [0.0s]
+h=6: tight (H,j) over all degree-sorted labeled graphs: 32; nonthreshold tight: 0  [0.0s]
+h=7: tight (H,j) over all degree-sorted labeled graphs: 64; nonthreshold tight: 0  [0.2s]
+census: no nonthreshold graph on <=7 vertices is Brouwer-tight at any 0<=j<=h-1

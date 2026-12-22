@@ -1,0 +1,4 @@
+'Sendov9.sendov_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sendov9.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sendov9.originNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sendov9.polarNine' depends on axioms: [propext, Classical.choice, Quot.sound]

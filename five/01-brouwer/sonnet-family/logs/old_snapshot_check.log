@@ -1,0 +1,7 @@
+old snapshot n=11 k=7: G(H), H threshold with creation word JJIJJJ (c=5), deficit 0.002745577657 = f(n-2) = 0.002745577657
+old snapshot n=12 k=6: G(H), H threshold with creation word IJJJIJI (c=4), deficit 0.002001000841 = f(n-2) = 0.002001000841
+old snapshot n=13 k=8: G(H), H threshold with creation word JJIJJJIJ (c=6), deficit 0.001503143055 = f(n-2) = 0.001503143055
+old snapshot n=14 k=3: G(H), H threshold with creation word IIIIIJIII (c=1), deficit 0.001157686602 = f(n-2) = 0.001157686602
+old snapshot n=15 k=6: G(H), H threshold with creation word IJIJIIJJII (c=4), deficit 0.000910491684 = f(n-2) = 0.000910491684
+old snapshot n=16 k=10: G(H), H threshold with creation word JJIJJJIJIJJ (c=8), deficit 0.000728957859 = f(n-2) = 0.000728957859
+OLD SNAPSHOT: all six are P4-gadget graphs over threshold cores, deficit f(n-2)

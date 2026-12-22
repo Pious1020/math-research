@@ -1,0 +1,16 @@
+d=6 m=57: TIMEOUT
+d=6 m=58: TIMEOUT
+d=6 m=59: TIMEOUT
+d=6 m=60: TIMEOUT
+d=7 m=24: HIT |B|=3 : 0 6 18 N=24 d=7 mode=0 budget=3: solutions found=1 nodes=22 
+d=7 m=36: HIT |B|=5 : 0 6 12 18 30 N=36 d=7 mode=0 budget=5: solutions found=1 nodes=709 
+d=7 m=48: HIT |B|=6 : 0 6 18 24 30 42 N=48 d=7 mode=0 budget=6: solutions found=1 nodes=8089 
+d=7 m=55: TIMEOUT
+d=7 m=56: TIMEOUT
+d=7 m=57: TIMEOUT
+d=7 m=58: TIMEOUT
+d=7 m=59: TIMEOUT
+d=7 m=60: TIMEOUT
+d=8 m=36: HIT |B|=4 : 0 6 24 30 N=36 d=8 mode=0 budget=4: solutions found=1 nodes=140 
+d=8 m=56: TIMEOUT
+d=8 m=57: TIMEOUT

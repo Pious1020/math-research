@@ -1,0 +1,10 @@
+A  exact counts n<=30 (smallest-first DP): [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 20, 17, 56, 95, 33, 11, 2, 7, 1, 2, 1, 1, 1, 1, 1, 1] 0.4s
+A  classification formula agrees with exhaustive counts n<=43
+B  23 templates evaluated at 195 concrete (R,P) choices: valid, 3 distinct each
+C  Sec.3: 3 distinct balanced partitions of [-l,l] for all 9<=l<1500, l%3!=2 (replacements matched by triple, not index)
+D  H-upper assemblies (4 certificates, Q>=81 dilations, e>=9): 41 concrete (T,j) checks pass
+D  Sec.5 arithmetic (e%3, N%3, N>=34, radius%3==0 and >=9) for Q<=3^14
+E  every 27<=n<531441 lands in a covered case: {'S2': 45, 'low': 27, 'hard-cert': 33, 'S3': 88524, 'hard-lower': 22113, 'reflect': 397971, 'near': 450, 'short': 90, 'S1': 45, 'hard-e': 22032, 'hard-dil': 84} 6.4s
+F  stable upper counts g(a)=f(3^t-1-a), 3^t>=max(27,a(a+1)+1): {0: 1, 1: 1, 2: 2, 3: 1, 4: 7, 5: 2, 6: 11, 7: 1107, 8: 5270, 9: 2876, 10: 14911, 11: 15742, 12: 40, 13: 263708246, 14: 234748}
+F  stable lower counts g'(j)=f(3^t+j), 3^t>=max(27,j(j+1)+1): {0: 1, 1: 1, 2: 1, 3: 1, 4: 14, 5: 1, 6: 64, 7: 13482, 8: 123700}
+ALL REVIEW CHECKS PASS (24.0s)

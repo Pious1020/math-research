@@ -1,0 +1,1 @@
+'GrahamPairs.no_repeated_type' depends on axioms: [propext, Classical.choice, Quot.sound]

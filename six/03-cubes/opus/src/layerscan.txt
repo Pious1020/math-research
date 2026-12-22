@@ -1,0 +1,18 @@
+COUNTEREXAMPLE: Z_16, layers T=(0, 1, 3), density 13/16=0.8125 > 1-1/5=0.8000, d-cube-free; N multiple of 80
+COUNTEREXAMPLE: Z_32, layers T=(0, 1, 3), density 13/16=0.8125 > 1-1/5=0.8000, d-cube-free; N multiple of 160
+COUNTEREXAMPLE: Z_32, layers T=(0, 1, 2, 4), density 29/32=0.9062 > 1-1/9=0.8889, d-cube-free; N multiple of 288
+COUNTEREXAMPLE: Z_64, layers T=(0, 1, 3), density 13/16=0.8125 > 1-1/5=0.8000, d-cube-free; N multiple of 320
+COUNTEREXAMPLE: Z_64, layers T=(0, 1, 2, 4), density 29/32=0.9062 > 1-1/9=0.8889, d-cube-free; N multiple of 576
+COUNTEREXAMPLE: Z_64, layers T=(0, 1, 2, 5), density 57/64=0.8906 > 1-1/9=0.8889, d-cube-free; N multiple of 576
+COUNTEREXAMPLE: Z_64, layers T=(0, 1, 2, 3, 5), density 61/64=0.9531 > 1-1/17=0.9412, d-cube-free; N multiple of 1088
+COUNTEREXAMPLE: Z_64, layers T=(0, 1, 2, 4, 5), density 59/64=0.9219 > 1-1/11=0.9091, d-cube-free; N multiple of 704
+COUNTEREXAMPLE: Z_128, layers T=(0, 1, 3), density 13/16=0.8125 > 1-1/5=0.8000, d-cube-free; N multiple of 640
+COUNTEREXAMPLE: Z_128, layers T=(0, 1, 2, 4), density 29/32=0.9062 > 1-1/9=0.8889, d-cube-free; N multiple of 1152
+COUNTEREXAMPLE: Z_128, layers T=(0, 1, 2, 5), density 57/64=0.8906 > 1-1/9=0.8889, d-cube-free; N multiple of 1152
+timeout 128 (0, 1, 2, 3, 5) 17
+timeout 128 (0, 1, 2, 3, 6) 17
+COUNTEREXAMPLE: Z_128, layers T=(0, 1, 2, 4, 5), density 59/64=0.9219 > 1-1/11=0.9091, d-cube-free; N multiple of 1408
+COUNTEREXAMPLE: Z_128, layers T=(0, 1, 2, 4, 6), density 117/128=0.9141 > 1-1/10=0.9000, d-cube-free; N multiple of 640
+timeout 128 (0, 1, 2, 3, 4, 6) 33
+timeout 128 (0, 1, 2, 3, 5, 6) 19
+COUNTEREXAMPLE: Z_81, layers T=(0, 1, 3), density 74/81=0.9136 > 1-1/11=0.9091, d-cube-free; N multiple of 891

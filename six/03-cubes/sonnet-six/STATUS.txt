@@ -1,0 +1,5 @@
+all m <= 176 decided 'no 6-cube-free A with |A| > 5m/6'
+decided beyond that: [180, 192, 256]
+undecided/incomplete: [177, 240]
+m where diagonals alone did not suffice (cube-level CEGAR needed): [32, 40, 64, 75, 80, 88, 100, 110, 112, 120, 128, 136, 144, 150, 152, 160, 166, 168, 176, 192, 256]
+counts: THM2=17 DIAG-NONE=140 CUBES-NONE=21

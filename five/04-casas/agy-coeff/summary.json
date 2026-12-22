@@ -1,0 +1,6667 @@
+{
+  "F5": {
+    "p": 5,
+    "search_elapsed_sec": 0.206632,
+    "threads": 2,
+    "total_polynomials": 9765625,
+    "total_orbits": 2442200,
+    "survived_descending_orbits": {
+      "11": 2442200,
+      "10": 879200,
+      "9": 176075,
+      "8": 35215,
+      "7": 14715,
+      "6": 5846,
+      "5": 2482,
+      "4": 495,
+      "3": 101,
+      "2": 48,
+      "1": 29
+    },
+    "survived_descending_polynomials": {
+      "11": 9765625,
+      "10": 3515625,
+      "9": 703125,
+      "8": 140625,
+      "7": 58625,
+      "6": 23273,
+      "5": 9817,
+      "4": 1957,
+      "3": 381,
+      "2": 177,
+      "1": 101
+    },
+    "verified_counts": {
+      "total_orbits_verified": 29,
+      "total_polynomials_verified": 101,
+      "pure_power_polynomials": 1,
+      "split_orbits": 5,
+      "split_polynomials": 13,
+      "nonsplit_orbits": 24,
+      "nonsplit_polynomials": 88,
+      "all_k_base_only_orbits": 5,
+      "all_k_base_only_polynomials": 13,
+      "all_k_has_base_some_mixed_orbits": 21,
+      "all_k_has_base_some_mixed_polynomials": 82,
+      "some_k_extension_only_orbits": 3,
+      "some_k_extension_only_polynomials": 6,
+      "nonsplit_all_k_has_base_orbits": 21,
+      "nonsplit_all_k_has_base_polynomials": 82,
+      "nonsplit_some_k_extension_only_orbits": 3,
+      "nonsplit_some_k_extension_only_polynomials": 6,
+      "common_root_across_all_k_orbits": 1,
+      "common_root_across_all_k_polynomials": 1,
+      "extension_only_k_histogram": {
+        "1": 0,
+        "2": 4,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 2,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 4,
+        "11": 0
+      },
+      "extension_only_k_orbit_histogram": {
+        "1": 0,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 1,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 2,
+        "11": 0
+      },
+      "max_ext_factor_deg_in_gcds": 8
+    },
+    "curated_examples": {
+      "pure_x12": [
+        {
+          "poly_str": "x^12",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "orbit_size": 1,
+          "is_pure_x12": true,
+          "splits_over_fp": true,
+          "f_factorization": "(x)^12",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 1,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 11,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 11
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 12
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 12
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 6,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 6
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 12
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 12
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        }
+      ],
+      "split_nonpure": [
+        {
+          "poly_str": "x^12 + x^10",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 2,
+          "is_pure_x12": false,
+          "splits_over_fp": true,
+          "f_factorization": "(x + 2) * (x + 3) * (x)^10",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 6,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 6
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^7 + x^5",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 4,
+          "is_pure_x12": false,
+          "splits_over_fp": true,
+          "f_factorization": "(x + 2) * (x + 3) * (x)^5 * (x + 1)^5",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                },
+                {
+                  "root": 4,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                },
+                {
+                  "root": 4,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 5
+                },
+                {
+                  "root": 4,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 5
+                },
+                {
+                  "root": 4,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 5
+                },
+                {
+                  "root": 4,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 5
+                },
+                {
+                  "root": 4,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^7 + 4*x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "orbit_size": 4,
+          "is_pure_x12": false,
+          "splits_over_fp": true,
+          "f_factorization": "(x)^2 * (x + 3)^10",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 11,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 2,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 2,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 2,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 6,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 2,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 2,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "orbit_size": 2,
+          "is_pure_x12": false,
+          "splits_over_fp": true,
+          "f_factorization": "(x)^2 * (x + 2)^5 * (x + 3)^5",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 11,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 5
+                },
+                {
+                  "root": 2,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 5
+                },
+                {
+                  "root": 2,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 3,
+                  "mult": 5
+                },
+                {
+                  "root": 2,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 3,
+                  "mult": 5
+                },
+                {
+                  "root": 2,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 3,
+                  "mult": 5
+                },
+                {
+                  "root": 2,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 3,
+                  "mult": 5
+                },
+                {
+                  "root": 2,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        }
+      ],
+      "nonsplit_all_k_has_base_root": [
+        {
+          "poly_str": "x^12 + x^10 + x^5 + x^2 + x",
+          "coeffs_0_to_12": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 4,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x) * (x + 2) * (x + 4)^2 * (x^2 + 2) * (x^2 + x + 2) * (x^2 + 2*x + 3) * (x^2 + 2*x + 4)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + x + 2)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 3)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + x + 2)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 3)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + x + 2)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 3)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + x + 2)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 3)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^6 + 2*x",
+          "coeffs_0_to_12": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 4,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x) * (x + 2) * (x + 4)^2 * (x^2 + 3*x + 4) * (x^6 + 2*x^5 + 4*x^4 + 3*x^3 + 2*x^2 + 3*x + 4)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            6
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3*x + 4)"
+                },
+                {
+                  "deg": 6,
+                  "mult": 1,
+                  "factor": "(x^6 + 2*x^5 + 4*x^4 + 3*x^3 + 2*x^2 + 3*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3*x + 4)"
+                },
+                {
+                  "deg": 6,
+                  "mult": 1,
+                  "factor": "(x^6 + 2*x^5 + 4*x^4 + 3*x^3 + 2*x^2 + 3*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3*x + 4)"
+                },
+                {
+                  "deg": 6,
+                  "mult": 1,
+                  "factor": "(x^6 + 2*x^5 + 4*x^4 + 3*x^3 + 2*x^2 + 3*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3*x + 4)"
+                },
+                {
+                  "deg": 6,
+                  "mult": 1,
+                  "factor": "(x^6 + 2*x^5 + 4*x^4 + 3*x^3 + 2*x^2 + 3*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^6 + 2*x^5",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 4,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x + 2) * (x + 4) * (x)^5 * (x^5 + 4*x^4 + 4*x^3 + 4*x^2 + 4*x + 4)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 5,
+                  "mult": 1,
+                  "factor": "(x^5 + 4*x^4 + 4*x^3 + 4*x^2 + 4*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 5,
+                  "mult": 1,
+                  "factor": "(x^5 + 4*x^4 + 4*x^3 + 4*x^2 + 4*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 5,
+                  "mult": 1,
+                  "factor": "(x^5 + 4*x^4 + 4*x^3 + 4*x^2 + 4*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 5,
+                  "mult": 1,
+                  "factor": "(x^5 + 4*x^4 + 4*x^3 + 4*x^2 + 4*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^6 + 2*x^5 + x^2 + 2*x",
+          "coeffs_0_to_12": [
+            0,
+            2,
+            1,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 4,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x) * (x + 1) * (x + 2)^6 * (x^2 + 3*x + 4) * (x^2 + 4*x + 2)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 6
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3*x + 4)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4*x + 2)"
+                }
+              ]
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 6
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3*x + 4)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4*x + 2)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 6
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3*x + 4)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4*x + 2)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 6
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3*x + 4)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4*x + 2)"
+                }
+              ]
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + 4*x^6 + x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 2,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x + 2) * (x + 3) * (x)^2 * (x^2 + 3) * (x^6 + 2*x^4 + 4*x^2 + 2)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            6
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3)"
+                },
+                {
+                  "deg": 6,
+                  "mult": 1,
+                  "factor": "(x^6 + 2*x^4 + 4*x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3)"
+                },
+                {
+                  "deg": 6,
+                  "mult": 1,
+                  "factor": "(x^6 + 2*x^4 + 4*x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3)"
+                },
+                {
+                  "deg": 6,
+                  "mult": 1,
+                  "factor": "(x^6 + 2*x^4 + 4*x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3)"
+                },
+                {
+                  "deg": 6,
+                  "mult": 1,
+                  "factor": "(x^6 + 2*x^4 + 4*x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        }
+      ],
+      "nonsplit_some_k_extension_only": [
+        {
+          "poly_str": "x^12 + 2*x^10",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1
+          ],
+          "orbit_size": 2,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x)^10 * (x^2 + 2)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "all_k_have_base_root": false,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 6,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 6
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + 2*x^10 + 2*x^6 + 2*x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1
+          ],
+          "orbit_size": 2,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x + 2) * (x + 3) * (x)^2 * (x^2 + 2) * (x^3 + x^2 + 2) * (x^3 + 4*x^2 + 3)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            3
+          ],
+          "all_k_have_base_root": false,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + x^2 + 2)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + 4*x^2 + 3)"
+                }
+              ]
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + x^2 + 2)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + 4*x^2 + 3)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + x^2 + 2)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + 4*x^2 + 3)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + x^2 + 2)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + 4*x^2 + 3)"
+                }
+              ]
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + 2*x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "orbit_size": 2,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x)^2 * (x^2 + 2)^5",
+          "f_factor_degrees": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "all_k_have_base_root": false,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 11,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 5,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 5,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 3,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 5,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 4,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 5,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 5,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 5,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "F7": {
+    "p": 7,
+    "search_elapsed_sec": 6.43203,
+    "threads": 2,
+    "total_polynomials": 282475249,
+    "total_orbits": 47082126,
+    "survived_descending_orbits": {
+      "11": 47082126,
+      "10": 12491262,
+      "9": 3719982,
+      "8": 1271870,
+      "7": 451429,
+      "6": 64493,
+      "5": 27284,
+      "4": 9866,
+      "3": 3922,
+      "2": 1650,
+      "1": 705
+    },
+    "survived_descending_polynomials": {
+      "11": 282475249,
+      "10": 74942413,
+      "9": 22315237,
+      "8": 7629661,
+      "7": 2707015,
+      "6": 386731,
+      "5": 163477,
+      "4": 59095,
+      "3": 23455,
+      "2": 9859,
+      "1": 4189
+    },
+    "verified_counts": {
+      "total_orbits_verified": 705,
+      "total_polynomials_verified": 4189,
+      "pure_power_polynomials": 1,
+      "split_orbits": 11,
+      "split_polynomials": 61,
+      "nonsplit_orbits": 694,
+      "nonsplit_polynomials": 4128,
+      "all_k_base_only_orbits": 11,
+      "all_k_base_only_polynomials": 61,
+      "all_k_has_base_some_mixed_orbits": 613,
+      "all_k_has_base_some_mixed_polynomials": 3666,
+      "some_k_extension_only_orbits": 81,
+      "some_k_extension_only_polynomials": 462,
+      "nonsplit_all_k_has_base_orbits": 613,
+      "nonsplit_all_k_has_base_polynomials": 3666,
+      "nonsplit_some_k_extension_only_orbits": 81,
+      "nonsplit_some_k_extension_only_polynomials": 462,
+      "common_root_across_all_k_orbits": 1,
+      "common_root_across_all_k_polynomials": 1,
+      "extension_only_k_histogram": {
+        "1": 42,
+        "2": 54,
+        "3": 54,
+        "4": 138,
+        "5": 0,
+        "6": 0,
+        "7": 42,
+        "8": 90,
+        "9": 24,
+        "10": 81,
+        "11": 0
+      },
+      "extension_only_k_orbit_histogram": {
+        "1": 7,
+        "2": 11,
+        "3": 9,
+        "4": 25,
+        "5": 0,
+        "6": 0,
+        "7": 7,
+        "8": 17,
+        "9": 4,
+        "10": 15,
+        "11": 0
+      },
+      "max_ext_factor_deg_in_gcds": 9
+    },
+    "curated_examples": {
+      "pure_x12": [
+        {
+          "poly_str": "x^12",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "orbit_size": 1,
+          "is_pure_x12": true,
+          "splits_over_fp": true,
+          "f_factorization": "(x)^12",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 1,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 11,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 11
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 10
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 9,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 9
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 8
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 12
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 5
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 4,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 4
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        }
+      ],
+      "split_nonpure": [
+        {
+          "poly_str": "x^12 + x^10 + 2*x^9 + 2*x^5 + 2*x^3 + 4*x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            4,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": true,
+          "f_factorization": "(x + 1) * (x)^2 * (x + 3)^2 * (x + 2)^7",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 9,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 4,
+                  "mult": 2
+                },
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 4,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 4,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 5,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 5,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^9 + 3*x^8 + 6*x^7",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": true,
+          "f_factorization": "(x + 5) * (x + 4)^4 * (x)^7",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 10,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 3
+                },
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 9,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 2
+                },
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 4
+                },
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 4
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^9 + 4*x^8",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            1,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": true,
+          "f_factorization": "(x + 3) * (x + 6)^3 * (x)^8",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 9,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 2
+                },
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 8
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 3
+                },
+                {
+                  "root": 0,
+                  "mult": 8
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^9 + 4*x^8 + x^5 + x^3 + x^2 + 4*x",
+          "coeffs_0_to_12": [
+            0,
+            4,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            4,
+            1,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": true,
+          "f_factorization": "(x) * (x + 3) * (x + 6)^3 * (x + 1)^7",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 9,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 2
+                },
+                {
+                  "root": 6,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                },
+                {
+                  "root": 6,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 6,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 6,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 3
+                },
+                {
+                  "root": 6,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^9 + 4*x^8 + 2*x^5 + 2*x^3 + 2*x^2 + x",
+          "coeffs_0_to_12": [
+            0,
+            1,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            4,
+            1,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": true,
+          "f_factorization": "(x) * (x + 3) * (x + 6)^3 * (x + 2)^7",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": false,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 9,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 2
+                },
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                },
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 8,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 7,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 3
+                },
+                {
+                  "root": 5,
+                  "mult": 7
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 5,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        }
+      ],
+      "nonsplit_all_k_has_base_root": [
+        {
+          "poly_str": "x^12 + x^10 + 2*x^3 + 5*x^2 + 5*x",
+          "coeffs_0_to_12": [
+            0,
+            5,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x) * (x + 4) * (x + 5) * (x + 6) * (x + 1)^2 * (x^6 + 4*x^5 + 3*x^4 + 2*x^3 + 4*x^2 + 3*x + 5)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 1
+                },
+                {
+                  "root": 6,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 6,
+                  "mult": 1,
+                  "factor": "(x^6 + 4*x^5 + 3*x^4 + 2*x^3 + 4*x^2 + 3*x + 5)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^4 + x^3 + 2*x",
+          "coeffs_0_to_12": [
+            0,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x) * (x + 2) * (x + 4) * (x + 1)^2 * (x^2 + 3*x + 1) * (x^5 + 3*x^4 + 6*x^3 + 4*x^2 + 6*x + 2)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 5,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 5,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 6,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 3*x + 1)"
+                },
+                {
+                  "deg": 5,
+                  "mult": 1,
+                  "factor": "(x^5 + 3*x^4 + 6*x^3 + 4*x^2 + 6*x + 2)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + x^4 + 2*x^3",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x + 4) * (x + 5) * (x)^3 * (x^7 + 5*x^6 + 6*x^5 + 6*x^3 + 2*x^2 + 2*x + 5)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            7
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 7,
+                  "mult": 1,
+                  "factor": "(x^7 + 5*x^6 + 6*x^5 + 6*x^3 + 2*x^2 + 2*x + 5)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + 2*x^4 + 3*x^3 + 6*x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            6,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x + 1) * (x + 2) * (x + 3) * (x)^2 * (x^7 + x^6 + 5*x^5 + 2*x^4 + 4*x^3 + x^2 + x + 1)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            7
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 1
+                },
+                {
+                  "root": 5,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 7,
+                  "mult": 1,
+                  "factor": "(x^7 + x^6 + 5*x^5 + 2*x^4 + 4*x^3 + x^2 + x + 1)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + 4*x^4",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 3,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x + 3) * (x + 4) * (x)^4 * (x^2 + 4) * (x^4 + 6*x^2 + 3)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4
+          ],
+          "all_k_have_base_root": true,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 4,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 4
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 4
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4)"
+                },
+                {
+                  "deg": 4,
+                  "mult": 1,
+                  "factor": "(x^4 + 6*x^2 + 3)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 3
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        }
+      ],
+      "nonsplit_some_k_extension_only": [
+        {
+          "poly_str": "x^12 + x^10 + 2*x^7 + 3*x^4 + x^2 + 2*x",
+          "coeffs_0_to_12": [
+            0,
+            2,
+            1,
+            0,
+            3,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x) * (x + 5) * (x + 3)^2 * (x^2 + 2) * (x^2 + 5*x + 5) * (x^4 + 5*x^3 + 2*x^2 + 4*x + 1)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            4
+          ],
+          "all_k_have_base_root": false,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 5*x + 5)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 5*x + 5)"
+                },
+                {
+                  "deg": 4,
+                  "mult": 1,
+                  "factor": "(x^4 + 5*x^3 + 2*x^2 + 4*x + 1)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + 2*x^7 + 6*x^4 + 5*x^3 + 6*x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            6,
+            5,
+            6,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x + 1) * (x + 4) * (x + 6) * (x)^2 * (x^2 + 1) * (x^2 + 2*x + 3) * (x^3 + x^2 + 5*x + 3)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "all_k_have_base_root": false,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 1,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 3)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 1,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 1)"
+                },
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2*x + 3)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + x^2 + 5*x + 3)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 6,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 1)"
+                }
+              ]
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + 2*x^7 + 4*x^5 + x^4 + 2*x^3 + 6*x^2 + 6*x",
+          "coeffs_0_to_12": [
+            0,
+            6,
+            6,
+            2,
+            1,
+            4,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 6,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x) * (x + 3) * (x + 4) * (x + 5) * (x^2 + 6*x + 4)^2 * (x^4 + 4*x^3 + 6*x^2 + 5*x + 6)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            4
+          ],
+          "all_k_have_base_root": false,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 6*x + 4)"
+                }
+              ]
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 2,
+                  "factor": "(x^2 + 6*x + 4)"
+                },
+                {
+                  "deg": 4,
+                  "mult": 1,
+                  "factor": "(x^4 + 4*x^3 + 6*x^2 + 5*x + 6)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 2,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + 2*x^8 + x^4 + 4*x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            4,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 3,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x + 3) * (x + 4) * (x)^2 * (x^2 + 4) * (x^3 + 2*x^2 + 5*x + 5) * (x^3 + 5*x^2 + 5*x + 2)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            3
+          ],
+          "all_k_have_base_root": false,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4)"
+                }
+              ]
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                },
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + 2*x^2 + 5*x + 5)"
+                },
+                {
+                  "deg": 3,
+                  "mult": 1,
+                  "factor": "(x^3 + 5*x^2 + 5*x + 2)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4)"
+                }
+              ]
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 4,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 4)"
+                }
+              ]
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        },
+        {
+          "poly_str": "x^12 + x^10 + 2*x^8 + 4*x^4 + 5*x^2",
+          "coeffs_0_to_12": [
+            0,
+            0,
+            5,
+            0,
+            4,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "orbit_size": 3,
+          "is_pure_x12": false,
+          "splits_over_fp": false,
+          "f_factorization": "(x)^2 * (x + 3)^2 * (x + 4)^2 * (x^2 + 2) * (x^4 + 3*x^2 + 5)",
+          "f_factor_degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4
+          ],
+          "all_k_have_base_root": false,
+          "any_k_mixed": true,
+          "common_gcd_all_k_deg": 0,
+          "per_k": [
+            {
+              "k": 1,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                },
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 2,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "extension_only",
+              "base_roots": [],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 3,
+              "fk_is_zero": false,
+              "gcd_deg": 3,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 4,
+              "fk_is_zero": false,
+              "gcd_deg": 4,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                }
+              ]
+            },
+            {
+              "k": 5,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 6,
+              "fk_is_zero": true,
+              "gcd_deg": 12,
+              "kind": "mixed_base_and_ext",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 2
+                },
+                {
+                  "root": 4,
+                  "mult": 2
+                },
+                {
+                  "root": 3,
+                  "mult": 2
+                }
+              ],
+              "ext_factors": [
+                {
+                  "deg": 2,
+                  "mult": 1,
+                  "factor": "(x^2 + 2)"
+                },
+                {
+                  "deg": 4,
+                  "mult": 1,
+                  "factor": "(x^4 + 3*x^2 + 5)"
+                }
+              ]
+            },
+            {
+              "k": 7,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 8,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 9,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 10,
+              "fk_is_zero": false,
+              "gcd_deg": 2,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 4,
+                  "mult": 1
+                },
+                {
+                  "root": 3,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            },
+            {
+              "k": 11,
+              "fk_is_zero": false,
+              "gcd_deg": 1,
+              "kind": "base_only",
+              "base_roots": [
+                {
+                  "root": 0,
+                  "mult": 1
+                }
+              ],
+              "ext_factors": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+'PrimeWindows.common_dvd' depends on axioms: [propext, Quot.sound]
+       50.18 real        48.79 user         4.45 sys
+          4544348160  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              369390  page reclaims
+                1153  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  12  voluntary context switches
+              161914  involuntary context switches
+        519499376750  instructions retired
+        207413950065  cycles elapsed
+          4659642400  peak memory footprint

@@ -1,0 +1,73 @@
+[    0.0s] args {'tag': 'main', 'a': '0.10,0.15,0.20,0.25,0.30,0.35,0.40,0.45,0.50,0.55,0.60,0.65,0.70,0.75,0.80,0.85,0.90,0.95', 'nfresh': 80, 'nseed': 6, 'sweeps': 3, 'seed': 20261219, 'tmax': 300.0, 'outdir': '/Users/piousvir/Documents/math/five/05-sendov/sonnet-polish'}
+[    2.5s] sweep 0 a=0.10 starts=80 best=0.776305469112 (new:(0.7763054707953115, 'fresh3')) top3=[0.776305, 0.776305] fresh_best=0.776305471 sym_best=0.776305471 asym_best=0.000000000 dt=2.5s
+[    5.4s] sweep 0 a=0.15 starts=84 best=0.789705156635 (new:(0.7897051585466585, 'fresh2')) top3=[0.789705, 0.789705, 0.789705] fresh_best=0.789705159 sym_best=0.789705159 asym_best=0.367957165 dt=3.0s
+[    8.2s] sweep 0 a=0.20 starts=86 best=0.804032691985 (new:(0.8040327000393267, 'fresh1')) top3=[0.804033, 0.804033, 0.804033] fresh_best=0.804032701 sym_best=0.804032701 asym_best=0.720038742 dt=2.8s
+[   11.0s] sweep 0 a=0.25 starts=86 best=0.818703895950 (new:(0.818703897766002, 'fresh1')) top3=[0.818704, 0.818704, 0.554763] fresh_best=0.818703898 sym_best=0.818703898 asym_best=0.554763046 dt=2.8s
+[   14.0s] sweep 0 a=0.30 starts=86 best=0.833408212946 (new:(0.8334082141801293, 'fresh4')) top3=[0.833408, 0.833408, 0.833408] fresh_best=0.833408214 sym_best=0.833408214 asym_best=0.561835110 dt=2.9s
+[   17.5s] sweep 0 a=0.35 starts=86 best=0.847961727453 (new:(0.8479617356245288, 'fresh1')) top3=[0.847962, 0.847962, 0.847962] fresh_best=0.847961736 sym_best=0.847961736 asym_best=0.814018779 dt=3.5s
+[   20.2s] sweep 0 a=0.40 starts=86 best=0.862246821805 (new:(0.8622468233989896, 'fresh0')) top3=[0.862247, 0.862247, 0.862247] fresh_best=0.862246824 sym_best=0.862246824 asym_best=0.420558987 dt=2.7s
+[   23.0s] sweep 0 a=0.45 starts=86 best=0.876183186448 (new:(0.8761831955599856, 'fresh0')) top3=[0.876183, 0.876183, 0.876158] fresh_best=0.876183196 sym_best=0.876183196 asym_best=0.626375848 dt=2.8s
+[   26.2s] sweep 0 a=0.50 starts=86 best=0.889711923883 (new:(0.8897119288948762, 'fresh1')) top3=[0.889712, 0.889712, 0.889712] fresh_best=0.889711929 sym_best=0.889711929 asym_best=0.857879435 dt=3.2s
+[   29.9s] sweep 0 a=0.55 starts=86 best=0.902784565128 (new:(0.902784571653981, 'fresh0')) top3=[0.902785, 0.902785, 0.902785] fresh_best=0.902784572 sym_best=0.902784572 asym_best=0.548191442 dt=3.6s
+[   35.0s] sweep 0 a=0.60 starts=86 best=0.915352374214 (new:(0.9153523802000327, 'fresh4')) top3=[0.915352, 0.915352, 0.915352] fresh_best=0.915352380 sym_best=0.915352381 asym_best=0.264030695 dt=5.1s
+[   40.4s] sweep 0 a=0.65 starts=86 best=0.924205711758 (new:(0.9242057117584553, 'fresh1')) top3=[0.924206, 0.924205, 0.924205] fresh_best=0.924205712 sym_best=0.924205712 asym_best=0.910882798 dt=5.4s
+[   47.7s] sweep 0 a=0.70 starts=86 best=0.929248004510 (new:(0.9292480045104524, 'fresh0')) top3=[0.929248, 0.929248, 0.929248] fresh_best=0.929248005 sym_best=0.929248005 asym_best=0.919079622 dt=7.3s
+[   55.8s] sweep 0 a=0.75 starts=86 best=0.926811534886 (new:(0.9268115348858169, 'fresh4')) top3=[0.926812, 0.926811, 0.926811] fresh_best=0.926811535 sym_best=0.926811535 asym_best=0.926806119 dt=8.0s
+[   64.9s] sweep 0 a=0.80 starts=86 best=0.941402085272 (new:(0.9414020852724966, 'nb0.75')) top3=[0.941402, 0.941401, 0.941401] fresh_best=0.941401041 sym_best=0.941402085 asym_best=0.941400094 dt=9.1s
+[   78.5s] sweep 0 a=0.85 starts=86 best=0.956077431068 (new:(0.9560774402838935, 'fresh2')) top3=[0.956077, 0.956077, 0.956077] fresh_best=0.956077440 sym_best=0.956077440 asym_best=0.913605668 dt=13.5s
+[   85.5s] sweep 0 a=0.90 starts=86 best=0.967569498341 (new:(0.9675694983406252, 'nb0.85p')) top3=[0.967569, 0.967442, 0.967436] fresh_best=0.967441858 sym_best=0.967569498 asym_best=0.691274728 dt=7.0s
+[   93.3s] sweep 0 a=0.95 starts=86 best=0.982206390238 (new:(0.9822063902376567, 'fresh4')) top3=[0.982206, 0.98171, 0.981439] fresh_best=0.982206390 sym_best=0.981438609 asym_best=0.982206390 dt=7.8s
+[  102.4s] sweep 1 a=0.95 starts=98 best=0.982206390238 (new:None) top3=[0.982206, 0.98171, 0.981505] fresh_best=0.982206390 sym_best=0.981504954 asym_best=0.982206390 dt=9.1s
+[  108.4s] sweep 1 a=0.90 starts=104 best=0.967640834675 (new:(0.9676408346748295, 'own_p20')) top3=[0.967641, 0.967594, 0.967569] fresh_best=0.967594421 sym_best=0.967640835 asym_best=0.805542651 dt=5.9s
+[  127.7s] sweep 1 a=0.85 starts=104 best=0.956077443486 (new:(0.956077443485643, 'fresh3')) top3=[0.956077, 0.956077, 0.956077] fresh_best=0.956077443 sym_best=0.956077443 asym_best=0.913605668 dt=19.3s
+[  138.6s] sweep 1 a=0.80 starts=104 best=0.941402676906 (new:(0.9414026769057993, 'fresh2')) top3=[0.941403, 0.941402, 0.941402] fresh_best=0.941402677 sym_best=0.941402677 asym_best=0.941400687 dt=10.9s
+[  146.9s] sweep 1 a=0.75 starts=104 best=0.926811547648 (new:(0.9268115546664569, 'nb0.80')) top3=[0.926812, 0.926812, 0.926812] fresh_best=0.926811548 sym_best=0.926811555 asym_best=0.926806119 dt=8.3s
+[  156.1s] sweep 1 a=0.70 starts=104 best=0.929248004510 (new:None) top3=[0.929248, 0.929248, 0.929248] fresh_best=0.929248005 sym_best=0.929248005 asym_best=0.929234699 dt=9.2s
+[  162.5s] sweep 1 a=0.65 starts=104 best=0.924205923917 (new:(0.924205923916664, 'fresh0')) top3=[0.924206, 0.924206, 0.924206] fresh_best=0.924205924 sym_best=0.924205924 asym_best=0.910882798 dt=6.3s
+[  167.4s] sweep 1 a=0.60 starts=104 best=0.915352374214 (new:(0.9153523805520596, 'nb0.55')) top3=[0.915352, 0.915352, 0.915352] fresh_best=0.915352380 sym_best=0.915352381 asym_best=0.904796144 dt=4.9s
+[  171.1s] sweep 1 a=0.55 starts=104 best=0.902784565128 (new:(0.9027845720718394, 'fresh1')) top3=[0.902785, 0.902785, 0.902785] fresh_best=0.902784572 sym_best=0.902784572 asym_best=0.566266289 dt=3.7s
+[  174.7s] sweep 1 a=0.50 starts=104 best=0.889711923883 (new:(0.8897119280158836, 'fresh1')) top3=[0.889712, 0.889712, 0.889712] fresh_best=0.889711929 sym_best=0.889711929 asym_best=0.857879435 dt=3.6s
+[  177.9s] sweep 1 a=0.45 starts=104 best=0.876183186448 (new:(0.8761831952933148, 'fresh3')) top3=[0.876183, 0.876183, 0.876183] fresh_best=0.876183196 sym_best=0.876183196 asym_best=0.626375848 dt=3.2s
+[  181.3s] sweep 1 a=0.40 starts=104 best=0.862246821805 (new:(0.8622468236868568, 'fresh2')) top3=[0.862247, 0.862247, 0.862247] fresh_best=0.862246824 sym_best=0.862246824 asym_best=0.693288748 dt=3.3s
+[  186.5s] sweep 1 a=0.35 starts=104 best=0.847961727453 (new:(0.8479617354457666, 'fresh2')) top3=[0.847962, 0.847962, 0.847962] fresh_best=0.847961736 sym_best=0.847961736 asym_best=0.814018779 dt=5.3s
+[  191.3s] sweep 1 a=0.30 starts=104 best=0.833408212946 (new:(0.8334082140587983, 'fresh3')) top3=[0.833408, 0.833408, 0.833408] fresh_best=0.833408214 sym_best=0.833408214 asym_best=0.561835110 dt=4.7s
+[  193.9s] sweep 1 a=0.25 starts=104 best=0.818703895950 (new:(0.8187038980241707, 'fresh2')) top3=[0.818704, 0.818704, 0.668301] fresh_best=0.818703899 sym_best=0.818703899 asym_best=0.668301356 dt=2.6s
+[  196.6s] sweep 1 a=0.20 starts=104 best=0.804032691985 (new:(0.8040326997144223, 'fresh1')) top3=[0.804033, 0.804033, 0.804033] fresh_best=0.804032701 sym_best=0.804032701 asym_best=0.720038742 dt=2.7s
+[  200.0s] sweep 1 a=0.15 starts=102 best=0.789705156635 (new:(0.7897051580609441, 'fresh0')) top3=[0.789705, 0.789705, 0.789705] fresh_best=0.789705159 sym_best=0.789705159 asym_best=0.547866258 dt=3.4s
+[  203.0s] sweep 1 a=0.10 starts=90 best=0.776305469112 (new:(0.7763054708833128, 'fresh3')) top3=[0.776305, 0.776305, 0.776305] fresh_best=0.776305471 sym_best=0.776305471 asym_best=0.341948653 dt=2.9s
+[  208.7s] sweep 2 a=0.10 starts=96 best=0.776305469112 (new:(0.7763054707203664, 'fresh0')) top3=[0.776305, 0.776305, 0.776305] fresh_best=0.776305471 sym_best=0.776305471 asym_best=0.341948653 dt=5.7s
+[  211.5s] sweep 2 a=0.15 starts=104 best=0.789705156635 (new:(0.7897051579269507, 'fresh0')) top3=[0.789705, 0.789705, 0.789705] fresh_best=0.789705159 sym_best=0.789705159 asym_best=0.547866258 dt=2.8s
+[  214.1s] sweep 2 a=0.20 starts=104 best=0.804032691985 (new:(0.804032700766207, 'fresh0')) top3=[0.804033, 0.804033, 0.804033] fresh_best=0.804032701 sym_best=0.804032701 asym_best=0.798383089 dt=2.6s
+[  216.7s] sweep 2 a=0.25 starts=104 best=0.818703895950 (new:(0.818703898416052, 'fresh2')) top3=[0.818704, 0.818704, 0.818704] fresh_best=0.818703899 sym_best=0.818703899 asym_best=0.668301356 dt=2.6s
+[  219.7s] sweep 2 a=0.30 starts=104 best=0.833408212946 (new:(0.8334082140073441, 'fresh2')) top3=[0.833408, 0.833408, 0.833408] fresh_best=0.833408214 sym_best=0.833408214 asym_best=0.561835110 dt=2.9s
+[  222.9s] sweep 2 a=0.35 starts=104 best=0.847961727453 (new:(0.8479617352456065, 'fresh2')) top3=[0.847962, 0.847962, 0.847962] fresh_best=0.847961736 sym_best=0.847961736 asym_best=0.814018779 dt=3.2s
+[  226.6s] sweep 2 a=0.40 starts=104 best=0.862246821805 (new:(0.8622468238570915, 'fresh4')) top3=[0.862247, 0.862247, 0.862247] fresh_best=0.862246825 sym_best=0.862246825 asym_best=0.735084555 dt=3.7s
+[  229.2s] sweep 2 a=0.45 starts=104 best=0.876183186448 (new:(0.8761831955474619, 'fresh0')) top3=[0.876183, 0.876183, 0.876183] fresh_best=0.876183196 sym_best=0.876183196 asym_best=0.626375848 dt=2.6s
+[  232.5s] sweep 2 a=0.50 starts=104 best=0.889711923883 (new:(0.8897119289573842, 'fresh1')) top3=[0.889712, 0.889712, 0.889712] fresh_best=0.889711929 sym_best=0.889711929 asym_best=0.857879435 dt=3.3s
+[  236.7s] sweep 2 a=0.55 starts=104 best=0.902784565128 (new:(0.9027845710939367, 'fresh1')) top3=[0.902785, 0.902785, 0.902785] fresh_best=0.902784572 sym_best=0.902784572 asym_best=0.842552241 dt=4.2s
+[  241.6s] sweep 2 a=0.60 starts=104 best=0.915352374214 (new:(0.9153523807055703, 'fresh1')) top3=[0.915352, 0.915352, 0.915352] fresh_best=0.915352381 sym_best=0.915352381 asym_best=0.904796144 dt=4.9s
+[  248.7s] sweep 2 a=0.65 starts=104 best=0.924205981146 (new:(0.9242059811455428, 'fresh4')) top3=[0.924206, 0.924206, 0.924206] fresh_best=0.924205981 sym_best=0.924205981 asym_best=0.910882798 dt=7.1s
+[  258.1s] sweep 2 a=0.70 starts=104 best=0.929248004510 (new:None) top3=[0.929248, 0.929248, 0.929248] fresh_best=0.929248005 sym_best=0.929248005 asym_best=0.929234699 dt=9.4s
+[  267.0s] sweep 2 a=0.75 starts=104 best=0.926811547648 (new:(0.9268115546664569, 'nb0.80')) top3=[0.926812, 0.926812, 0.926812] fresh_best=0.926811548 sym_best=0.926811555 asym_best=0.926806119 dt=8.8s
+[  277.7s] sweep 2 a=0.80 starts=104 best=0.941402676906 (new:None) top3=[0.941403, 0.941402, 0.941402] fresh_best=0.941402677 sym_best=0.941402677 asym_best=0.941400954 dt=10.7s
+[  295.0s] sweep 2 a=0.85 starts=104 best=0.956077443486 (new:(0.9560774457794539, 'own_p20')) top3=[0.956077, 0.956077, 0.956077] fresh_best=0.956077443 sym_best=0.956077446 asym_best=0.913735072 dt=17.3s
+[  300.0s] sweep 2 a=0.90 starts=104 best=0.967640834675 (new:None) top3=[0.967641, 0.967594, 0.967569] fresh_best=0.967594421 sym_best=0.967640835 asym_best=0.966929252 dt=5.0s
+[  300.1s] done nruns=5113 elapsed=300.1s
+[  300.1s] FINAL a=0.10 d=0.776305469112 n_circle=8 n_active=8 sym_defect=7.45e-16 src=fresh0
+[  300.1s] FINAL a=0.15 d=0.789705156635 n_circle=8 n_active=8 sym_defect=1.11e-15 src=fresh0
+[  300.1s] FINAL a=0.20 d=0.804032691985 n_circle=8 n_active=8 sym_defect=8.46e-16 src=fresh1
+[  300.1s] FINAL a=0.25 d=0.818703895950 n_circle=8 n_active=8 sym_defect=6.75e-16 src=fresh0
+[  300.1s] FINAL a=0.30 d=0.833408212946 n_circle=8 n_active=8 sym_defect=8.46e-16 src=fresh2
+[  300.1s] FINAL a=0.35 d=0.847961727453 n_circle=8 n_active=8 sym_defect=8.67e-16 src=fresh0
+[  300.1s] FINAL a=0.40 d=0.862246821805 n_circle=8 n_active=8 sym_defect=2.48e-16 src=fresh0
+[  300.1s] FINAL a=0.45 d=0.876183186448 n_circle=8 n_active=8 sym_defect=5.90e-16 src=fresh0
+[  300.1s] FINAL a=0.50 d=0.889711923883 n_circle=8 n_active=8 sym_defect=7.03e-16 src=fresh0
+[  300.1s] FINAL a=0.55 d=0.902784565128 n_circle=8 n_active=8 sym_defect=2.48e-16 src=fresh1
+[  300.1s] FINAL a=0.60 d=0.915352374214 n_circle=8 n_active=8 sym_defect=6.96e-16 src=fresh3
+[  300.1s] FINAL a=0.65 d=0.924205981146 n_circle=6 n_active=2 sym_defect=9.49e-16 src=fresh4
+[  300.1s] FINAL a=0.70 d=0.929248004510 n_circle=6 n_active=8 sym_defect=8.65e-10 src=fresh0
+[  300.1s] FINAL a=0.75 d=0.926811547648 n_circle=6 n_active=8 sym_defect=1.47e-10 src=fresh1
+[  300.1s] FINAL a=0.80 d=0.941402676906 n_circle=6 n_active=8 sym_defect=3.56e-09 src=fresh2
+[  300.1s] FINAL a=0.85 d=0.956077443486 n_circle=6 n_active=8 sym_defect=2.11e-09 src=fresh3
+[  300.1s] FINAL a=0.90 d=0.967640834675 n_circle=4 n_active=1 sym_defect=2.48e-16 src=own_p20
+[  300.1s] FINAL a=0.95 d=0.982206390238 n_circle=4 n_active=1 sym_defect=2.47e-04 src=fresh4

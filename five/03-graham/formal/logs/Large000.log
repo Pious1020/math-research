@@ -1,0 +1,19 @@
+'PrimeWindows.Large000.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+       34.23 real        32.75 user         0.68 sys
+          2408022016  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              143538  page reclaims
+                5784  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2505  voluntary context switches
+               11853  involuntary context switches
+        300709955950  instructions retired
+        129737429297  cycles elapsed
+          1239788104  peak memory footprint

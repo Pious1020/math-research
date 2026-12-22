@@ -1,0 +1,5 @@
+Profiles 9 cases 2717
+Second-scale homogeneous ideals 83
+Initial exclusions Counter({'unit ideal': 1938, 'second scale': 619})
+Three lifting exclusions passed. Checking 157 projective systems.
+PASS 2717 {'second scale': 619, 'unit ideal': 1938, 'ramified lift': 1, 'integral lift': 2, 'projective': 157}

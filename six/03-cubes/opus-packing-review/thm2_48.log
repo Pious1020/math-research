@@ -1,0 +1,2 @@
+PASS Theorem 2 exact height + witness form, cases 556 N <= 48
+python3 cubes.py thm2 48  22.90s user 0.14s system 99% cpu 23.045 total

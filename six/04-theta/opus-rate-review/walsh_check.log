@@ -1,0 +1,28 @@
+G=Z/11 n=11 classes=5  W1 max|Z.-sqrt(n)Ke0|=2.2e-16
+   h2(Z.)->cherry: deg T*=3  max|top-Z_T*|=4.7e-15  above=0.0e+00  E||KU-Z||^2=0.2066 = 0.2066 <= 0.2107  E||Z_T*||_av^2=0.496
+   h1(Z.)h1(Zch)->(ch,.): deg T*=5  max|top-Z_T*|=1.1e-15  above=0.0e+00  E||KU-Z||^2=0.7663 = 0.7663 <= 0.9166  E||Z_T*||_av^2=0.240
+   h4(Z.)->star4: deg T*=5  max|top-Z_T*|=6.6e-16  above=0.0e+00  E||KU-Z||^2=0.5225 = 0.5225 <= 0.6047  E||Z_T*||_av^2=0.016
+G=Z/12 n=12 classes=6  W1 max|Z.-sqrt(n)Ke0|=4.4e-16
+   h2(Z.)->cherry: deg T*=3  max|top-Z_T*|=5.4e-15  above=0.0e+00  E||KU-Z||^2=0.1806 = 0.1806 <= 0.1840  E||Z_T*||_av^2=0.639
+   h1(Z.)h1(Zch)->(ch,.): deg T*=5  max|top-Z_T*|=2.5e-15  above=0.0e+00  E||KU-Z||^2=0.7731 = 0.7731 <= 0.9352  E||Z_T*||_av^2=0.368
+   h4(Z.)->star4: deg T*=5  max|top-Z_T*|=4.3e-15  above=0.0e+00  E||KU-Z||^2=0.6444 = 0.6444 <= 0.7648  E||Z_T*||_av^2=0.042
+G=Z/4xZ/4 n=16 classes=9  W1 max|Z.-sqrt(n)Ke0|=0.0e+00
+   h2(Z.)->cherry: deg T*=3  max|top-Z_T*|=3.8e-15  above=0.0e+00  E||KU-Z||^2=0.1875 = 0.1875 <= 0.1895  E||Z_T*||_av^2=0.773
+   h1(Z.)h1(Zch)->(ch,.): deg T*=5  max|top-Z_T*|=2.6e-15  above=0.0e+00  E||KU-Z||^2=0.6299 = 0.6299 <= 0.7720  E||Z_T*||_av^2=0.621
+   h4(Z.)->star4: deg T*=5  max|top-Z_T*|=9.9e-15  above=0.0e+00  E||KU-Z||^2=0.8919 = 0.8919 <= 1.0294  E||Z_T*||_av^2=0.281
+G=Z/2xZ/2xZ/2xZ/2 n=16 classes=15  W1 max|Z.-sqrt(n)Ke0|=0.0e+00
+   h2(Z.)->cherry: deg T*=3  max|top-Z_T*|=2.1e-15  above=0.0e+00  E||KU-Z||^2=0.0000 = 0.0000 <= 0.0020  E||Z_T*||_av^2=0.820
+   h1(Z.)h1(Zch)->(ch,.): deg T*=5  max|top-Z_T*|=2.4e-15  above=0.0e+00  E||KU-Z||^2=0.1025 = 0.1025 <= 0.1538  E||Z_T*||_av^2=0.615
+   h4(Z.)->star4: deg T*=5  max|top-Z_T*|=1.3e-14  above=0.0e+00  E||KU-Z||^2=0.2061 = 0.2061 <= 0.2451  E||Z_T*||_av^2=0.308
+G=Z/3xZ/3 n=9 classes=4  W1 max|Z.-sqrt(n)Ke0|=2.2e-16
+   h2(Z.)->cherry: deg T*=3  max|top-Z_T*|=1.3e-15  above=0.0e+00  E||KU-Z||^2=0.0494 = 0.0494 <= 0.0556  E||Z_T*||_av^2=0.593
+   h1(Z.)h1(Zch)->(ch,.): skipped (needs 5 classes)
+   h4(Z.)->star4: skipped (needs 5 classes)
+G=Z/2xZ/6 n=12 classes=7  W1 max|Z.-sqrt(n)Ke0|=4.4e-16
+   h2(Z.)->cherry: deg T*=3  max|top-Z_T*|=2.8e-15  above=0.0e+00  E||KU-Z||^2=0.1944 = 0.1944 <= 0.1979  E||Z_T*||_av^2=0.792
+   h1(Z.)h1(Zch)->(ch,.): deg T*=5  max|top-Z_T*|=1.4e-15  above=0.0e+00  E||KU-Z||^2=0.4792 = 0.4792 <= 0.6076  E||Z_T*||_av^2=0.479
+   h4(Z.)->star4: deg T*=5  max|top-Z_T*|=2.3e-15  above=0.0e+00  E||KU-Z||^2=0.6296 = 0.6296 <= 0.7556  E||Z_T*||_av^2=0.049
+G=Z/13 n=13 classes=6  W1 max|Z.-sqrt(n)Ke0|=4.4e-16
+   h2(Z.)->cherry: deg T*=3  max|top-Z_T*|=1.3e-14  above=0.0e+00  E||KU-Z||^2=0.1775 = 0.1775 <= 0.1805  E||Z_T*||_av^2=0.568
+   h1(Z.)h1(Zch)->(ch,.): deg T*=5  max|top-Z_T*|=2.1e-15  above=0.0e+00  E||KU-Z||^2=0.6991 = 0.6991 <= 0.8521  E||Z_T*||_av^2=0.328
+   h4(Z.)->star4: deg T*=5  max|top-Z_T*|=2.6e-15  above=0.0e+00  E||KU-Z||^2=0.5821 = 0.5821 <= 0.6632  E||Z_T*||_av^2=0.050

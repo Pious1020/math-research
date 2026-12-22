@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+work="$(cd "$(dirname "$0")" && pwd)"
+base="$(cd "$work/../.." && pwd)"
+cd "$work"
+tools="$base/../erdos470-tools"
+export PATH="$tools/lean-4.33.1-darwin_aarch64/bin:$PATH"
+export LEAN_PATH="$(cd "$tools/formal-conjectures" && lake env printenv LEAN_PATH):$work"
+exec lean -j 2 --root="$work" -DwarningAsError=true "$@"

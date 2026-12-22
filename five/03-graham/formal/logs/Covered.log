@@ -1,0 +1,3 @@
+'PrimeWindows.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWindows.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWindows.tall' depends on axioms: [propext, Classical.choice, Quot.sound]

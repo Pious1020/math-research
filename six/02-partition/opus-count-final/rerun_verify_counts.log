@@ -1,0 +1,10 @@
+Exact counts [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 20, 17, 56, 95, 33, 11, 2, 7, 1, 2, 1, 1]
+PASS low 3 sets, 3 distinct covers each
+PASS short 10 sets, 3 distinct covers each
+PASS near 10 sets, 3 distinct covers each
+PASS Q = 9 N = 4 3 distinct involutions
+PASS Q = 27 N = 7 3 distinct involutions
+PASS Q = 27 N = 10 3 distinct involutions
+PASS Q = 27 N = 13 3 distinct involutions
+ALL CHECKS PASS
+python3 -I verify_counts.py  0.02s user 0.00s system 92% cpu 0.030 total

@@ -1,0 +1,8 @@
+m=32: diag-hitting set of size 5 < m/6=5.33: B=[0, 4, 12, 20, 28]  -> Conj 3 (d=6) fails at N=96: |A_N|=81 > 80
+m=40: diag-hitting set of size 6 < m/6=6.67: B=[0, 4, 12, 20, 28, 36]  -> Conj 3 (d=6) fails at N=120: |A_N|=102 > 100
+m=64: diag-hitting set of size 10 < m/6=10.67: B=[0, 4, 12, 20, 28, 32, 36, 44, 52, 60]  -> Conj 3 (d=6) fails at N=192: |A_N|=162 > 160
+m=75: diag-hitting set of size 12 < m/6=12.50: B=[0, 5, 10, 12, 27, 35, 40, 42, 55, 57, 65, 72]  -> Conj 3 (d=6) fails at N=150: |A_N|=126 > 125
+m=80: diag-hitting set of size 12 < m/6=13.33: B=[0, 4, 15, 30, 35, 36, 40, 52, 55, 68, 70, 75]  -> Conj 3 (d=6) fails at N=240: |A_N|=204 > 200
+m=88: diag-hitting set of size 14 < m/6=14.67: B=[0, 4, 12, 20, 28, 36, 40, 44, 48, 52, 60, 68, 76, 84]  -> Conj 3 (d=6) fails at N=264: |A_N|=222 > 220
+m=96: diag-hitting set of size 15 < m/6=16.00: B=[0, 4, 12, 16, 20, 28, 36, 44, 52, 60, 68, 76, 80, 84, 92]  -> Conj 3 (d=6) fails at N=96: |A_N|=81 > 80
+m=100: diag-hitting set of size 15 < m/6=16.67: B=[0, 4, 15, 24, 35, 44, 45, 50, 64, 65, 70, 84, 85, 90, 95]  -> Conj 3 (d=6) fails at N=300: |A_N|=255 > 250

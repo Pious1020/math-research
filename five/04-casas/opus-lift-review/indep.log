@@ -1,0 +1,26 @@
+211134567 built 7 equations
+211130456 built 6 equations
+211133456 built 6 equations
+211134567 match verify.py True
+211130456 match verify.py True
+211133456 match verify.py True
+211134567 vdim at 1/4 (dp, lp-reversed): ['8', '8']
+211134567 breakpoints >= 1/4: ['1', '1/4']
+211130456 breakpoints >= 1/4: ['1', '1/4']
+211130456 scale 1/4 vdim 22 ok 1
+211130456 scale 5/8 vdim 22 ok 1
+211130456 scale 2 vdim 0 ok 2
+211130456 scale 3/7 vdim 22 ok 1
+211130456 scale 7/2 vdim 0 ok 2
+211130456 s=1 ['1', '0'] det mod 11 = 5
+[[4, 7, 0, 0, 0, 9], [0, 6, 4, 8, 4, 4], [0, 6, 8, 10, 0, 10], [0, 1, 0, 0, 0, 9], [6, 5, 3, 6, 0, 9], [10, 6, 10, 10, 10, 9]]
+211130456 alt lift det mod 11 = 5
+211133456 breakpoints >= 1/4: ['1', '1/4']
+211133456 scale 1/4 vdim 22 ok 1
+211133456 scale 5/8 vdim 22 ok 1
+211133456 scale 2 vdim 0 ok 2
+211133456 scale 3/7 vdim 22 ok 1
+211133456 scale 7/2 vdim 0 ok 2
+211133456 s=1 ['1', '0'] det mod 11 = 5
+[[4, 7, 0, 0, 0, 9], [0, 6, 4, 8, 4, 4], [0, 6, 8, 10, 0, 10], [0, 1, 0, 0, 0, 9], [6, 5, 3, 6, 0, 9], [10, 6, 10, 10, 10, 9]]
+211133456 alt lift det mod 11 = 5

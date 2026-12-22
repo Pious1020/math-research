@@ -1,0 +1,7 @@
+d=0   log coefficients in pi*E (orders 2..10, even): 0 0 0 0 0
+d=1   log coefficients in pi*E (orders 2..10, even): -1/4 -13/64 -69/256 -7639/16384 -60685/65536
+d=2   log coefficients in pi*E (orders 2..10, even): -1/2 -15/16 -77/32 -7851/1024 -57843/2048
+d=3   log coefficients in pi*E (orders 2..10, even): -3/4 -165/64 -2775/256 -884199/16384 -20075223/65536
+d=4   log coefficients in pi*E (orders 2..10, even): -1 -11/2 -555/16 -15919/64 -63773/32
+d=5   log coefficients in pi*E (orders 2..10, even): -5/4 -645/64 -22945/256 -14403495/16384 -619006545/65536
+d=6   log coefficients in pi*E (orders 2..10, even): -3/2 -267/16 -6393/32 -2642379/1024 -73514865/2048

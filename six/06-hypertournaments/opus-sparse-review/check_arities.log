@@ -1,0 +1,28 @@
+n=3: 3 classes, d-values {0: 2, 1: 1, 2: 0}, PC [2]
+   forbid d=[1]  allowed [0, 2]  AP(Thm6.3)=True  no certificate
+   forbid d=[0]  allowed [1, 2]  AP(Thm6.3)=True  no certificate
+   forbid d=[0, 1]  allowed [2]  AP(Thm6.3)=False  no certificate
+n=4: 3 classes, d-values {0: 2, 1: 1, 2: 0}, PC [2]
+   forbid d=[1]  allowed [0, 2]  AP(Thm6.3)=False  no certificate
+   forbid d=[0]  allowed [1, 2]  AP(Thm6.3)=True  no certificate
+   forbid d=[0, 1]  allowed [2]  AP(Thm6.3)=False  no certificate
+n=5: 4 classes, d-values {0: 3, 1: 2, 2: 1, 3: 0}, PC [2, 3]
+   forbid d=[2]  allowed [0, 1, 3]  AP(Thm6.3)=False  no certificate
+   forbid d=[1]  allowed [0, 2, 3]  AP(Thm6.3)=True  no certificate
+   forbid d=[0]  allowed [1, 2, 3]  AP(Thm6.3)=True  no certificate
+   forbid d=[1, 2]  allowed [0, 3]  AP(Thm6.3)=False  no certificate
+   forbid d=[0, 2]  allowed [1, 3]  AP(Thm6.3)=True  no certificate
+   forbid d=[0, 1]  allowed [2, 3]  AP(Thm6.3)=True  no certificate
+   forbid d=[0, 1, 2]  allowed [3]  AP(Thm6.3)=False  no certificate
+n=6: 4 classes, d-values {0: 3, 1: 2, 2: 1, 3: 0}, PC [2, 3]
+   forbid d=[2]  allowed [0, 1, 3]  AP(Thm6.3)=False  no certificate
+   forbid d=[1]  allowed [0, 2, 3]  AP(Thm6.3)=True  no certificate
+   forbid d=[0]  allowed [1, 2, 3]  AP(Thm6.3)=True  no certificate
+   forbid d=[1, 2]  allowed [0, 3]  AP(Thm6.3)=False  no certificate
+   forbid d=[0, 2]  allowed [1, 3]  AP(Thm6.3)=False  no certificate
+   forbid d=[0, 1]  allowed [2, 3]  AP(Thm6.3)=True  no certificate
+   forbid d=[0, 1, 2]  allowed [3]  AP(Thm6.3)=False  no certificate
+contradictions with Theorem 6.3: 0
+n=3,t=5: 12 classes, 1 PC; single non-PC types certified: 2 of 11: [10, 11]
+time 1.1s
+exit 0

@@ -1,0 +1,8 @@
+W_-  : charpoly = x^2 - n x + (n-2)                      OK
+W_+  : charpoly = x (x^2 - n x + n),  (1,1,1) in kernel   OK
+5x5 quotient on (a,u,v,b,H): charpoly = x(x^2-nx+n)(x^2-nx+n-2)   OK
+n=d+2:  n^2-4n+8 = d^2+4,  n^2-4n = d^2-4                OK
+Theorem 2 arithmetic: D_(j+2)(G) = f(n-2) + D_j(H)       OK
+Lemma J: charpoly x(x-h-1) and D_j(K_1 v H) = D_(j-1)(H) OK
+closed form f(d) = 16/((s+t)(d+s)(d+t)) at d=7 (50 digits)  OK
+closed form verified for d in {2,3,5,9,20,100}; d^3 f(d) -> 2     OK

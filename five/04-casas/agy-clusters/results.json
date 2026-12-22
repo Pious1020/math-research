@@ -1,0 +1,805 @@
+{
+  "total_profiles": 48,
+  "killed_2adic_T1": 29,
+  "killed_3adic_T3": 27,
+  "killed_union": 39,
+  "surviving_9": [
+    [
+      3,
+      8
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      5,
+      6,
+      7
+    ],
+    [
+      5,
+      6,
+      9
+    ],
+    [
+      5,
+      6,
+      7,
+      9
+    ]
+  ],
+  "m2_total": 512,
+  "m2_survive": 0,
+  "m3_total": 19171,
+  "m3_survive_T0_T3_mod11": 29,
+  "m3_survive_exact_resultant": 0,
+  "m3_certificates": [
+    {
+      "S": [
+        3,
+        8
+      ],
+      "assign": [
+        0,
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "deg_P1": 9,
+      "deg_Pw_red": 10,
+      "resultant_digits": 91,
+      "resultant_sign": 1,
+      "resultant_v11": 13
+    },
+    {
+      "S": [
+        3,
+        8
+      ],
+      "assign": [
+        0,
+        0,
+        2,
+        1,
+        0,
+        2,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "deg_P1": 9,
+      "deg_Pw_red": 10,
+      "resultant_digits": 91,
+      "resultant_sign": 1,
+      "resultant_v11": 13
+    },
+    {
+      "S": [
+        3,
+        8
+      ],
+      "assign": [
+        0,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "deg_P1": 9,
+      "deg_Pw_red": 10,
+      "resultant_digits": 90,
+      "resultant_sign": -1,
+      "resultant_v11": 13
+    },
+    {
+      "S": [
+        3,
+        8
+      ],
+      "assign": [
+        0,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "deg_P1": 9,
+      "deg_Pw_red": 10,
+      "resultant_digits": 85,
+      "resultant_sign": -1,
+      "resultant_v11": 13
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "deg_P1": 8,
+      "deg_Pw_red": 10,
+      "resultant_digits": 82,
+      "resultant_sign": -1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "deg_P1": 8,
+      "deg_Pw_red": 10,
+      "resultant_digits": 88,
+      "resultant_sign": -1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "deg_P1": 8,
+      "deg_Pw_red": 10,
+      "resultant_digits": 86,
+      "resultant_sign": -1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "deg_P1": 8,
+      "deg_Pw_red": 10,
+      "resultant_digits": 87,
+      "resultant_sign": -1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 95,
+      "resultant_sign": 1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 100,
+      "resultant_sign": 1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 97,
+      "resultant_sign": -1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 97,
+      "resultant_sign": 1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 104,
+      "resultant_sign": -1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 106,
+      "resultant_sign": 1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 100,
+      "resultant_sign": 1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 96,
+      "resultant_sign": 1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        7,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 101,
+      "resultant_sign": 1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        7,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 90,
+      "resultant_sign": -1,
+      "resultant_v11": 12
+    },
+    {
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "assign": [
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "deg_P1": 9,
+      "deg_Pw_red": 10,
+      "resultant_digits": 79,
+      "resultant_sign": 1,
+      "resultant_v11": 17
+    },
+    {
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "assign": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "deg_P1": 9,
+      "deg_Pw_red": 10,
+      "resultant_digits": 65,
+      "resultant_sign": 1,
+      "resultant_v11": 19
+    },
+    {
+      "S": [
+        5,
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "deg_P1": 8,
+      "deg_Pw_red": 10,
+      "resultant_digits": 86,
+      "resultant_sign": -1,
+      "resultant_v11": 14
+    },
+    {
+      "S": [
+        5,
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "deg_P1": 8,
+      "deg_Pw_red": 10,
+      "resultant_digits": 87,
+      "resultant_sign": -1,
+      "resultant_v11": 16
+    },
+    {
+      "S": [
+        5,
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 98,
+      "resultant_sign": 1,
+      "resultant_v11": 18
+    },
+    {
+      "S": [
+        5,
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 98,
+      "resultant_sign": 1,
+      "resultant_v11": 16
+    },
+    {
+      "S": [
+        5,
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 103,
+      "resultant_sign": -1,
+      "resultant_v11": 14
+    },
+    {
+      "S": [
+        5,
+        6,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 100,
+      "resultant_sign": -1,
+      "resultant_v11": 14
+    },
+    {
+      "S": [
+        5,
+        6,
+        7,
+        9
+      ],
+      "assign": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "deg_P1": 8,
+      "deg_Pw_red": 10,
+      "resultant_digits": 82,
+      "resultant_sign": 1,
+      "resultant_v11": 15
+    },
+    {
+      "S": [
+        5,
+        6,
+        7,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 93,
+      "resultant_sign": 1,
+      "resultant_v11": 17
+    },
+    {
+      "S": [
+        5,
+        6,
+        7,
+        9
+      ],
+      "assign": [
+        0,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "deg_P1": 10,
+      "deg_Pw_red": 10,
+      "resultant_digits": 93,
+      "resultant_sign": -1,
+      "resultant_v11": 15
+    }
+  ],
+  "m4_counts": {
+    "(3, 8)": {
+      "total": 966,
+      "survive": 72
+    },
+    "(5, 6)": {
+      "total": 966,
+      "survive": 36
+    },
+    "(6, 8)": {
+      "total": 966,
+      "survive": 72
+    },
+    "(6, 9)": {
+      "total": 966,
+      "survive": 222
+    },
+    "(7, 9)": {
+      "total": 966,
+      "survive": 103
+    },
+    "(3, 4, 5)": {
+      "total": 301,
+      "survive": 24
+    },
+    "(5, 6, 7)": {
+      "total": 301,
+      "survive": 12
+    },
+    "(5, 6, 9)": {
+      "total": 301,
+      "survive": 72
+    },
+    "(5, 6, 7, 9)": {
+      "total": 90,
+      "survive": 23
+    }
+  },
+  "elapsed_sec": 0.87
+}

@@ -1,0 +1,19 @@
+edges=49 graphs=7738587
+edges=50 graphs=2910745
+edges=51 graphs=1043656
+edges=52 graphs=359264
+edges=53 graphs=119874
+edges=54 graphs=39237
+edges=55 graphs=12760
+edges=56 graphs=4190
+edges=57 graphs=1405
+edges=58 graphs=485
+edges=59 graphs=175
+edges=60 graphs=68
+edges=61 graphs=26
+edges=62 graphs=11
+edges=63 graphs=5
+edges=64 graphs=2
+edges=65 graphs=1
+edges=66 graphs=1
+PASS n=12 edges>=49 min-degree>=2 marked-degree>=6 graphs=12230492

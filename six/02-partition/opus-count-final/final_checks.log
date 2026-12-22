@@ -1,0 +1,6 @@
+1  upper a<=14 (switch lemma, a=9 by 3 witnesses): 50 (a,P) cases pass
+2  near rows at concrete (R,P): {'switch y=R': 75, 'witness': 20, 'GN(c) + Sec.3': 15, 'switch 3R-triple': 40}
+3  lower j in (4,6,7) via [T-1-j] + L1(T+[-j,j]): 18 (T,j) cases pass
+4  every 27<=n<177147 gets a method: {'S2-exact': 40, 'low-reduction': 24, 'hard (unchanged)': 14740, 'S3': 29480, 'reflect': 132356, 'GN(c)+S3': 24, 'witness-near': 44, 'switch y=R': 180, 'switch-small': 72, 'witness-a9': 8, 'S1-exact': 40, 'switch 3R-triple': 112}
+ALL FINAL CHECKS PASS (2.2s)
+python3 -I final_checks.py  2.15s user 0.02s system 99% cpu 2.176 total

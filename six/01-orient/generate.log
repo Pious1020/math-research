@@ -1,0 +1,30 @@
+n=7 d=3 m=14
+SUMMARY total=59 bl=59 tested=59 ok=59 fail=0 abort=0
+59 records
+n=7 d=4 m=11
+SUMMARY total=89 bl=89 tested=89 ok=89 fail=0 abort=0
+89 records
+n=8 d=3 m=19
+SUMMARY total=386 bl=386 tested=386 ok=386 fail=0 abort=0
+386 records
+n=8 d=4 m=15
+SUMMARY total=1214 bl=1214 tested=1214 ok=1214 fail=0 abort=0
+1214 records
+n=9 d=3 m=25
+SUMMARY total=3210 bl=3210 tested=3210 ok=3210 fail=0 abort=0
+3210 records
+n=9 d=4 m=20
+SUMMARY total=25390 bl=25390 tested=25390 ok=25390 fail=0 abort=0
+25390 records
+n=10 d=3 m=32
+SUMMARY total=34548 bl=34548 tested=34548 ok=34548 fail=0 abort=0
+34548 records
+n=10 d=4 m=26
+SUMMARY total=803240 bl=803240 tested=803240 ok=803240 fail=0 abort=0
+803240 records
+n=11 d=3 m=40
+SUMMARY total=467472 bl=467472 tested=467472 ok=467472 fail=0 abort=0
+467472 records
+n=12 d=3 m=49
+SUMMARY total=7738587 bl=7738587 tested=7738587 ok=7738587 fail=0 abort=0
+7738587 records

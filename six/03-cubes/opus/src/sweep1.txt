@@ -1,0 +1,63 @@
+d=4 N=8 conj3_counterexample=0 conj2: N=8 d=4 mode=0 budget=1: solutions found=0 nodes=1
+d=4 N=12 conj3_counterexample=0 conj2: N=12 d=4 mode=0 budget=2: solutions found=0 nodes=5
+d=4 N=16 conj3_counterexample=0 conj2: N=16 d=4 mode=0 budget=3: solutions found=0 nodes=21
+d=4 N=20 conj3_counterexample=0 conj2: N=20 d=4 mode=0 budget=4: solutions found=0 nodes=63
+d=4 N=24 conj3_counterexample=0 conj2: N=24 d=4 mode=0 budget=5: solutions found=0 nodes=178
+d=4 N=28 conj3_counterexample=0 conj2: N=28 d=4 mode=0 budget=6: solutions found=0 nodes=838
+d=4 N=32 conj3_counterexample=0 conj2: N=32 d=4 mode=0 budget=7: solutions found=0 nodes=2261
+d=4 N=36 conj3_counterexample=0 conj2: N=36 d=4 mode=0 budget=8: solutions found=0 nodes=5899
+d=4 N=40 conj3_counterexample=0 conj2: N=40 d=4 mode=0 budget=9: solutions found=0 nodes=27630
+d=4 N=44 conj3_counterexample=0 conj2: N=44 d=4 mode=0 budget=10: solutions found=0 nodes=54929
+d=4 N=48 conj3_counterexample=0 conj2: N=48 d=4 mode=0 budget=11: solutions found=0 nodes=209326
+d=4 N=52 conj3_counterexample=0 conj2: N=52 d=4 mode=0 budget=12: solutions found=0 nodes=1487600
+d=4 N=56 conj3_counterexample=0 conj2: N=56 d=4 mode=0 budget=13: solutions found=0 nodes=5006455
+d=4 N=60 conj3_counterexample=0 conj2: N=60 d=4 mode=0 budget=14: solutions found=0 nodes=9578747
+d=4 N=64 conj3_counterexample=0 conj2: N=64 d=4 mode=0 budget=15: solutions found=0 nodes=26846811
+d=4 N=68 conj3_counterexample=0 conj2: N=68 d=4 mode=0 budget=16: solutions found=0 nodes=133092371
+d=4 N=72 conj3_counterexample=0 conj2: N=72 d=4 mode=0 budget=17: solutions found=0 nodes=291473730
+d=5 N=10 conj3_counterexample=0 conj2: N=10 d=5 mode=0 budget=1: solutions found=0 nodes=1
+d=5 N=15 conj3_counterexample=0 conj2: N=15 d=5 mode=0 budget=2: solutions found=0 nodes=6
+d=5 N=20 conj3_counterexample=0 conj2: N=20 d=5 mode=0 budget=3: solutions found=0 nodes=31
+d=5 N=25 conj3_counterexample=0 conj2: N=25 d=5 mode=0 budget=4: solutions found=0 nodes=148
+d=5 N=30 conj3_counterexample=0 conj2: N=30 d=5 mode=0 budget=5: solutions found=0 nodes=477
+d=5 N=35 conj3_counterexample=0 conj2: N=35 d=5 mode=0 budget=6: solutions found=0 nodes=2128
+d=5 N=40 conj3_counterexample=1 conj2: N=40 d=5 mode=0 budget=7: solutions found=0 nodes=10172
+d=5 N=45 conj3_counterexample=0 conj2: N=45 d=5 mode=0 budget=8: solutions found=0 nodes=36867
+d=5 N=50 conj3_counterexample=0 conj2: N=50 d=5 mode=0 budget=9: solutions found=0 nodes=153819
+d=5 N=55 conj3_counterexample=0 conj2: N=55 d=5 mode=0 budget=10: solutions found=0 nodes=450686
+d=5 N=60 conj3_counterexample=0 conj2: N=60 d=5 mode=0 budget=11: solutions found=0 nodes=2266553
+d=5 N=65 conj3_counterexample=0 conj2: N=65 d=5 mode=0 budget=12: solutions found=0 nodes=10928137
+d=5 N=70 conj3_counterexample=0 conj2: N=70 d=5 mode=0 budget=13: solutions found=0 nodes=38011616
+d=6 N=12 conj3_counterexample=0 conj2: N=12 d=6 mode=0 budget=1: solutions found=0 nodes=1
+d=6 N=18 conj3_counterexample=0 conj2: N=18 d=6 mode=0 budget=2: solutions found=0 nodes=7
+d=6 N=24 conj3_counterexample=0 conj2: N=24 d=6 mode=0 budget=3: solutions found=0 nodes=40
+d=6 N=30 conj3_counterexample=0 conj2: N=30 d=6 mode=0 budget=4: solutions found=0 nodes=208
+d=6 N=36 conj3_counterexample=0 conj2: N=36 d=6 mode=0 budget=5: solutions found=0 nodes=1060
+d=6 N=42 conj3_counterexample=0 conj2: N=42 d=6 mode=0 budget=6: solutions found=0 nodes=4255
+d=6 N=48 conj3_counterexample=0 conj2: N=48 d=6 mode=0 budget=7: solutions found=0 nodes=21149
+d=6 N=54 conj3_counterexample=0 conj2: N=54 d=6 mode=0 budget=8: solutions found=0 nodes=76620
+d=6 N=60 conj3_counterexample=0 conj2: TIMEOUT
+d=6 N=66 conj3_counterexample=0 conj2: TIMEOUT
+d=6 N=72 conj3_counterexample=0 conj2: TIMEOUT
+d=7 N=14 conj3_counterexample=0 conj2: N=14 d=7 mode=0 budget=1: solutions found=0 nodes=1
+d=7 N=21 conj3_counterexample=0 conj2: N=21 d=7 mode=0 budget=2: solutions found=0 nodes=8
+d=7 N=28 conj3_counterexample=0 conj2: N=28 d=7 mode=0 budget=3: solutions found=0 nodes=56
+d=7 N=35 conj3_counterexample=0 conj2: N=35 d=7 mode=0 budget=4: solutions found=0 nodes=296
+d=7 N=42 conj3_counterexample=0 conj2: N=42 d=7 mode=0 budget=5: solutions found=0 nodes=1828
+d=7 N=49 conj3_counterexample=0 conj2: N=49 d=7 mode=0 budget=6: solutions found=0 nodes=9535
+d=7 N=56 conj3_counterexample=0 conj2: N=56 d=7 mode=0 budget=7: solutions found=0 nodes=57872
+d=7 N=63 conj3_counterexample=0 conj2: TIMEOUT
+d=7 N=70 conj3_counterexample=0 conj2: TIMEOUT
+d=8 N=16 conj3_counterexample=0 conj2: N=16 d=8 mode=0 budget=1: solutions found=0 nodes=1
+d=8 N=24 conj3_counterexample=0 conj2: N=24 d=8 mode=0 budget=2: solutions found=0 nodes=9
+d=8 N=32 conj3_counterexample=0 conj2: N=32 d=8 mode=0 budget=3: solutions found=0 nodes=68
+d=8 N=40 conj3_counterexample=0 conj2: N=40 d=8 mode=0 budget=4: solutions found=0 nodes=395
+d=8 N=48 conj3_counterexample=1 conj2: N=48 d=8 mode=0 budget=5: solutions found=0 nodes=2875
+d=8 N=56 conj3_counterexample=0 conj2: N=56 d=8 mode=0 budget=6: solutions found=0 nodes=18404
+d=8 N=64 conj3_counterexample=0 conj2: TIMEOUT
+d=8 N=72 conj3_counterexample=1 conj2: TIMEOUT
+d=9 N=18 conj3_counterexample=0 conj2: N=18 d=9 mode=0 budget=1: solutions found=0 nodes=1
+d=9 N=27 conj3_counterexample=0 conj2: N=27 d=9 mode=0 budget=2: solutions found=0 nodes=10
+d=9 N=36 conj3_counterexample=0 conj2: N=36 d=9 mode=0 budget=3: solutions found=0 nodes=84
+d=9 N=45 conj3_counterexample=0 conj2: N=45 d=9 mode=0 budget=4: solutions found=0 nodes=548
+d=9 N=54 conj3_counterexample=0 conj2: N=54 d=9 mode=0 budget=5: solutions found=0 nodes=4853

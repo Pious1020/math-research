@@ -1,0 +1,7 @@
+geng -u count (-D9 12 0:17):
+>Z 12230492 graphs generated in 2.16 sec
+sampled replay res/mod 7/1500:
+edges=65 graphs=0
+edges=66 graphs=0
+PASS n=12 edges>=49 min-degree>=2 marked-degree>=6 graphs=889224
+real 1.96

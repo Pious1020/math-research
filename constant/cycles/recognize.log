@@ -1,0 +1,7 @@
+https://oeis.org/search?q=6%2C2%2C5%2C7%2C3%2C5%2C8%2C0%2C7%2C2%2C0%2C5%2C2%2C7%2C0%2C0&fmt=json [(93601, "Decimal expansion of constant in Kac's formula.")]
+https://oeis.org/search?q=4%2C1%2C1%2C2%2C6%2C3%2C1%2C9%2C2%2C2%2C8%2C2%2C8%2C5%2C5%2C3&fmt=json no matches
+https://oeis.org/search?q=2%2C3%2C18%2C65%2C360%2C3549%2C25270%2C164961%2C1705410&fmt=json no matches
+https://oeis.org/search?q=2%2C3%2C5%2C8%2C13%2C21%2C34%2C55%2C89%2C144&fmt=json [(45, 'Fibonacci numbers: F(n) = F(n-1) + F(n-2) with F(0) = 0 and F(1) = 1.'), (212804, 'Expansion of (1 - x)/(1 - x - x^2).')]
+degree up to 10 None
+C in usual basis None
+log C in usual basis None

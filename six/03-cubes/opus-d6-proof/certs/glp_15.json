@@ -1,0 +1,1 @@
+{"P": 15, "classes": [1, 3, 5, 15], "rows": [{"type": "diag", "data": 1, "rhs": "1", "y": "2"}, {"type": "diag", "data": 3, "rhs": "1", "y": "2/5"}, {"type": "cube", "data": [1, 1, 1, 1, 13, 13], "rhs": "1", "y": "1/5"}], "bound": "13/5"}
